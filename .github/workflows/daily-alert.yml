@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      # 3. Jalankan bot (token bot Andre dari GitHub Secrets)
+      # 3. Jalankan bot (token bot Tony dari GitHub Secrets)
       - name: Run AI News Alert Bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

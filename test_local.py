@@ -2,7 +2,7 @@
 Test Runner untuk Local Testing
 ================================
   python test_local.py --dry-run   -> ambil berita, tampilkan di layar (tanpa .env, tanpa kirim)
-  python test_local.py             -> load .env (token bot Andre), lalu kirim beneran ke Telegram
+  python test_local.py             -> load .env (token bot Tony), lalu kirim beneran ke Telegram
 """
 
 import os
@@ -13,7 +13,7 @@ def load_env_file(filepath: str = ".env") -> int:
     if not os.path.exists(filepath):
         print(f"❌ File '{filepath}' tidak ditemukan!")
         print("   Jalankan: copy .env.example .env")
-        print("   Lalu isi token bot Andre dan chat ID di file .env")
+        print("   Lalu isi token bot Tony dan chat ID di file .env")
         sys.exit(1)
     loaded = 0
     with open(filepath, "r", encoding="utf-8") as f:
@@ -34,7 +34,7 @@ def load_env_file(filepath: str = ".env") -> int:
 
 def validate_config():
     required = {
-        "TELEGRAM_BOT_TOKEN": "Token bot Andre dari @BotFather",
+        "TELEGRAM_BOT_TOKEN": "Token bot Tony dari @BotFather",
         "TELEGRAM_CHAT_ID": "Chat ID kamu (angka)",
     }
     missing = [f"  ❌ {k} — {d}" for k, d in required.items()

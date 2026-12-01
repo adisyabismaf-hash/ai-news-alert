@@ -1,5 +1,5 @@
 """
-AI News Alert Bot (bot Telegram "Andre")
+AI News Alert Bot (bot Telegram "Tony")
 =========================================
 Tiap hari jam 08:00 WIB (lewat GitHub Actions) kirim 2 pesan Telegram:
   Pesan 1: Hugging Face trending (7 model) + top 10 berita AI 24 jam terakhir

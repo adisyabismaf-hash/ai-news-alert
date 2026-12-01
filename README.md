@@ -1,6 +1,6 @@
-# AI News Alert Bot (bot Telegram "Andre")
+# AI News Alert Bot (bot Telegram "Tony")
 
-Bot yang mengirim briefing berita AI ke Telegram setiap hari jam 08:00 WIB, lewat bot **Andre** (terpisah dari bot Crypto Social Alert). Setiap berita diberi **skor viral 1–10** dan judulnya diterjemahkan ke **Bahasa Indonesia**.
+Bot yang mengirim briefing berita AI ke Telegram setiap hari jam 08:00 WIB, lewat bot **Tony** (terpisah dari Andre, bot Crypto Social Alert). Setiap berita diberi **skor viral 1–10** dan judulnya diterjemahkan ke **Bahasa Indonesia**.
 
 Biaya: **$0/bulan** (repo Public + GitHub Actions + API gratis tanpa key).
 
@@ -90,7 +90,7 @@ Skor ini heuristik buatan sendiri, bukan metrik resmi. Kalibrasi ulang setelah 1
 ### 1. Bot Telegram
 - Buka @BotFather → `/newbot` → simpan **token**.
 - Kirim pesan "test" ke bot, buka `https://api.telegram.org/bot<TOKEN>/getUpdates`, ambil angka di `"chat":{"id":...}` → **Chat ID**.
-- Pakai bot **Andre**, bukan bot crypto: token-nya beda. Chat ID boleh sama (chat pribadi kamu), tapi kirim "test" dulu ke Andre supaya bot itu boleh mengirim ke kamu.
+- Pakai bot **Tony**, bukan Andre (bot crypto): token-nya beda. Chat ID boleh sama (chat pribadi kamu), tapi kirim "test" dulu ke Tony supaya bot itu boleh mengirim ke kamu.
 
 ### 2. Repo
 - Buat repo **Public** (repo private bisa kena error billing GitHub Actions).
@@ -101,7 +101,7 @@ Skor ini heuristik buatan sendiri, bukan metrik resmi. Kalibrasi ulang setelah 1
 
 | Name | Value |
 |---|---|
-| `TELEGRAM_BOT_TOKEN` | token bot Andre dari @BotFather |
+| `TELEGRAM_BOT_TOKEN` | token bot Tony dari @BotFather |
 | `TELEGRAM_CHAT_ID` | Chat ID |
 
 Nama harus persis, huruf besar semua.
@@ -147,7 +147,7 @@ python test_local.py --dry-run
 
 Isi pesan tampil di layar. Tidak butuh token.
 
-**Kirim beneran dari komputer:** `copy .env.example .env`, isi token Andre + Chat ID, lalu `python test_local.py`.
+**Kirim beneran dari komputer:** `copy .env.example .env`, isi token Tony + Chat ID, lalu `python test_local.py`.
 
 **Di GitHub:** **Actions → AI News Alert → Run workflow** → tunggu 1–2 menit → cek Telegram.
 
@@ -178,7 +178,7 @@ Cek log: **Actions → run terakhir → `run-alert` → step "Run AI News Alert 
 | `RSS <nama> gagal: HTTP Error 403` / status `GAGAL` di pesan | Situs memblok server GitHub | Hapus/ganti feed itu di `RSS_FEEDS` |
 | `parse error` di satu feed | Feed rusak atau format berubah | Hapus/ganti feed itu |
 | `Hacker News: 0 story AI` | Hari sepi | Turunkan `HN_MIN_POINTS` ke `50` |
-| `Telegram ... chat not found` | Chat ID salah, atau belum pernah kirim pesan ke Andre | Ambil ulang dari `getUpdates`, update secret |
+| `Telegram ... chat not found` | Chat ID salah, atau belum pernah kirim pesan ke Tony | Ambil ulang dari `getUpdates`, update secret |
 | `Telegram HTTP 401 ... Unauthorized` | Token salah | Copy ulang dari @BotFather, update secret |
 | `Telegram ... can't parse entities` | Karakter HTML lolos | Kirim log ke Claude |
 | Judul tetap Bahasa Inggris | Kuota MyMemory harian habis | Tunggu besok, otomatis pakai judul asli |
