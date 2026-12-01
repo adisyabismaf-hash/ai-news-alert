@@ -1,0 +1,39 @@
+# ============================================================
+# AI News Alert — GitHub Actions Workflow
+# ============================================================
+# Jalan otomatis setiap hari jam 08:00 WIB (01:00 UTC)
+# Bisa juga di-trigger manual dari tab Actions di GitHub
+# ============================================================
+
+name: AI News Alert
+
+on:
+  # Jadwal otomatis: 01:00 UTC = 08:00 WIB
+  schedule:
+    - cron: '0 1 * * *'
+
+  # Trigger manual (untuk testing)
+  workflow_dispatch:
+
+jobs:
+  run-alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      # 1. Checkout kode dari repo
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # 2. Setup Python
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # 3. Jalankan bot (token bot Andre dari GitHub Secrets)
+      - name: Run AI News Alert Bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python main.py

@@ -1,0 +1,7 @@
+# Tidak ada dependency eksternal!
+# Bot ini cuma pakai Python standard library:
+# - urllib (HTTP request)
+# - xml.etree (baca RSS)
+# - json, html, re, logging, os
+#
+# Sengaja begini: nol pip install = nol error instalasi.

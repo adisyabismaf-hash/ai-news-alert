@@ -1,0 +1,5 @@
+# PENTING: jangan sampai .env ke-upload ke GitHub!
+.env
+*.pyc
+__pycache__/
+.DS_Store
