@@ -454,9 +454,21 @@ def collect(now=None):
     return news, hn, hf, status, now
 
 
+def write_latest(news, hn, hf, status, now, path="latest.json"):
+    """Simpan daftar berita bernomor ke latest.json supaya bot komando (Caesar) bisa baca nomor N."""
+    keys = ("no", "score", "title", "title_id", "url", "hn_url", "source", "outlets", "points", "comments")
+    items = [{k: it[k] for k in keys if it.get(k) not in (None, "", [])} for it in news + hn]
+    data = {"bot": "Tony", "track": "ai",
+            "sent": now.astimezone(WIB).strftime("%Y-%m-%d %H:%M WIB"),
+            "status": status, "huggingface": [m["id"] for m in hf], "items": items}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+
+
 def main(dry_run: bool = False) -> int:
     news, hn, hf, status, now = collect()
     messages = format_messages(news, hn, hf, status, now)
+    write_latest(news, hn, hf, status, now)
     if dry_run:
         sys.stdout.reconfigure(encoding="utf-8")
         for i, m in enumerate(messages, 1):
