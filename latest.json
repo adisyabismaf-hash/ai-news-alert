@@ -1,0 +1,213 @@
+{
+ "bot": "Tony",
+ "track": "ai",
+ "sent": "2026-12-02 01:15 WIB",
+ "status": [
+  "Hugging Face: 7 model",
+  "TechCrunch: 9 berita",
+  "The Verge: 7 berita",
+  "Ars Technica: 3 berita",
+  "MIT Tech Review: 5 berita",
+  "The Decoder: 9 berita",
+  "Hacker News: 7 cerita AI >= 100 poin"
+ ],
+ "huggingface": [
+  "thinkingmachines/Inkling-2-Mini",
+  "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "baidu/Unlimited-SVG",
+  "SulphurAI/Sulphur-3",
+  "kandinskylab/Kandinsky-ImageSR-2.0",
+  "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "Lightricks/LTX-2.5"
+ ],
+ "items": [
+  {
+   "no": 1,
+   "score": 8,
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "title_id": "Nvidia meluncurkan Kyber Galaxy untuk memasang 72 GPU Rubin pada satelit SpaceX bertenaga surya, sementara pemberi pinjaman keberatan dengan jaminan orbital",
+   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder",
+    "The Verge"
+   ]
+  },
+  {
+   "no": 2,
+   "score": 7,
+   "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+   "title_id": "OpenAI berupaya keras untuk menutup putaran pendanaan senilai $20 miliar karena para investor keberatan dengan valuasi dan kerugiannya sebesar $13,5 miliar",
+   "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 3,
+   "score": 7,
+   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "title_id": "SpaceXSI menggabungkan Cursor ke dalam Grok Build, menghentikan penggunaan merek yang dibelinya seharga $60 miliar pada bulan Agustus",
+   "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 4,
+   "score": 6,
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "title_id": "Amazon merilis model open-weight pertamanya, Ergo, untuk melindungi ‘limbah’ perusahaan",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 5,
+   "score": 6,
+   "title": "Muse Charm launches this week, and it’s going on sale today",
+   "title_id": "Muse Charm diluncurkan minggu ini, dan mulai dijual hari ini",
+   "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 6,
+   "score": 5,
+   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+   "title_id": "FoodMarble mengumpulkan dana sebesar $8,9 juta untuk menggunakan tes napas dan AI guna menguraikan mikrobioma usus",
+   "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 7,
+   "score": 5,
+   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+   "title_id": "Startup rollup AI Aries Global mendapatkan pendanaan nondilutif sebesar $500 juta dari General Catalyst",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 8,
+   "score": 4,
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "title_id": "Hakim AS menegur pengacara yang ‘hampir sepenuhnya bergantung’ pada penggunaan AI secara real-time di pengadilan",
+   "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 9,
+   "score": 4,
+   "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+   "title_id": "Nvidia bekerja sama dengan lab AI dan perusahaan keamanan siber untuk membangun model AI terbuka generasi berikutnya",
+   "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 10,
+   "score": 4,
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "title_id": "Huang membela strategi chip Tiongkok, membantah pelanggaran keamanan nasional",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 11,
+   "score": 10,
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "title_id": "Penilaian Awal atas Temuan Anthropic tentang Kriptografi Lattice",
+   "url": "https://cirg.org/statements/1/",
+   "hn_url": "https://news.ycombinator.com/item?id=50707834",
+   "source": "Hacker News",
+   "points": 775,
+   "comments": 420
+  },
+  {
+   "no": 12,
+   "score": 10,
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "title_id": "CrowdGPT – AI yang Dilatih Secara Kolaboratif",
+   "url": "https://www.crowdgpt.net/",
+   "hn_url": "https://news.ycombinator.com/item?id=50705136",
+   "source": "Hacker News",
+   "points": 574,
+   "comments": 230
+  },
+  {
+   "no": 13,
+   "score": 8,
+   "title": "Hetzner Inference API",
+   "title_id": "API Inferensi Hetzner",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "hn_url": "https://news.ycombinator.com/item?id=50712416",
+   "source": "Hacker News",
+   "points": 481,
+   "comments": 157
+  },
+  {
+   "no": 14,
+   "score": 7,
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "title_id": "Llama 3.1 8B terenkripsi homomorfik pada 1,7 token per detik",
+   "url": "https://bel.belfortlabs.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50707490",
+   "source": "Hacker News",
+   "points": 248,
+   "comments": 94
+  },
+  {
+   "no": 15,
+   "score": 7,
+   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "title_id": "Squashfs: Memperbaiki banyak masalah AI dan masalah gaya AI",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50713966",
+   "source": "Hacker News",
+   "points": 207,
+   "comments": 165
+  },
+  {
+   "no": 16,
+   "score": 6,
+   "title": "Anthropic suspended us in the most critical time of the year",
+   "title_id": "Anthropic menangguhkan kami pada waktu paling krusial di tahun ini",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "hn_url": "https://news.ycombinator.com/item?id=50716345",
+   "source": "Hacker News",
+   "points": 193,
+   "comments": 138
+  },
+  {
+   "no": 17,
+   "score": 6,
+   "title": "Show HN: A GUI for polishing the text your coding agent writes",
+   "title_id": "Tampilkan HN: GUI untuk memoles teks yang ditulis oleh agen pengodean Anda",
+   "url": "https://draftmux.raine.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=50713581",
+   "source": "Hacker News",
+   "points": 159,
+   "comments": 70
+  }
+ ]
+}
