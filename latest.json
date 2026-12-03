@@ -1,21 +1,21 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-02 01:15 WIB",
+ "sent": "2026-12-03 20:41 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 9 berita",
-  "The Verge: 7 berita",
-  "Ars Technica: 3 berita",
-  "MIT Tech Review: 5 berita",
-  "The Decoder: 9 berita",
-  "Hacker News: 7 cerita AI >= 100 poin"
+  "TechCrunch: 8 berita",
+  "The Verge: 4 berita",
+  "Ars Technica: 1 berita",
+  "MIT Tech Review: 0 berita",
+  "The Decoder: 5 berita",
+  "Hacker News: 13 cerita AI >= 100 poin"
  ],
  "huggingface": [
+  "Amazon-FMR/Ergo",
+  "baidu/Unlimited-SVG",
   "thinkingmachines/Inkling-2-Mini",
   "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-  "baidu/Unlimited-SVG",
-  "SulphurAI/Sulphur-3",
   "kandinskylab/Kandinsky-ImageSR-2.0",
   "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
   "Lightricks/LTX-2.5"
@@ -24,32 +24,33 @@
   {
    "no": 1,
    "score": 8,
-   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-   "title_id": "Nvidia meluncurkan Kyber Galaxy untuk memasang 72 GPU Rubin pada satelit SpaceX bertenaga surya, sementara pemberi pinjaman keberatan dengan jaminan orbital",
-   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+   "title_id": "Google meluncurkan model audio real-time Gemini 4 Live dan Gemini 4 Live Translate",
+   "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
    "source": "The Decoder",
    "outlets": [
-    "The Decoder",
-    "The Verge"
+    "Ars Technica",
+    "The Decoder"
    ]
   },
   {
    "no": 2,
    "score": 7,
-   "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-   "title_id": "OpenAI berupaya keras untuk menutup putaran pendanaan senilai $20 miliar karena para investor keberatan dengan valuasi dan kerugiannya sebesar $13,5 miliar",
-   "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-   "source": "The Decoder",
+   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+   "title_id": "Instagram melarang ‘konten AI realistis tanpa label’ dari rekomendasi",
+   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+   "source": "The Verge",
    "outlets": [
-    "The Decoder"
+    "TechCrunch",
+    "The Verge"
    ]
   },
   {
    "no": 3,
-   "score": 7,
-   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-   "title_id": "SpaceXSI menggabungkan Cursor ke dalam Grok Build, menghentikan penggunaan merek yang dibelinya seharga $60 miliar pada bulan Agustus",
-   "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+   "score": 5,
+   "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+   "title_id": "Aturan hadiah pra-AI membuat Clay Mathematics Institute tidak yakin siapa yang akan mendapatkan $1 juta untuk pembuktian Riemann",
+   "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -57,10 +58,10 @@
   },
   {
    "no": 4,
-   "score": 6,
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "title_id": "Amazon merilis model open-weight pertamanya, Ergo, untuk melindungi ‘limbah’ perusahaan",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "score": 4,
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "title_id": "OpenAI membatalkan penghentian Cursor setelah kesepakatan baru dengan SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -68,21 +69,21 @@
   },
   {
    "no": 5,
-   "score": 6,
-   "title": "Muse Charm launches this week, and it’s going on sale today",
-   "title_id": "Muse Charm diluncurkan minggu ini, dan mulai dijual hari ini",
-   "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-   "source": "The Verge",
+   "score": 4,
+   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+   "title_id": "Peretas terkenal George Hotz mengakui bahwa AI kini lebih pintar darinya, enam bulan setelah menyebut agen pengodean sebagai kesalahan mahal",
+   "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+   "source": "The Decoder",
    "outlets": [
-    "The Verge"
+    "The Decoder"
    ]
   },
   {
    "no": 6,
-   "score": 5,
-   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-   "title_id": "FoodMarble mengumpulkan dana sebesar $8,9 juta untuk menggunakan tes napas dan AI guna menguraikan mikrobioma usus",
-   "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "score": 4,
+   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+   "title_id": "Sidang dengar pendapat CEO Nvidia, Jensen Huang, dalam satu kata: Astaga",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -90,10 +91,10 @@
   },
   {
    "no": 7,
-   "score": 5,
-   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-   "title_id": "Startup rollup AI Aries Global mendapatkan pendanaan nondilutif sebesar $500 juta dari General Catalyst",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "score": 4,
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "title_id": "OpenAI meluncurkan agen Dots ke ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -101,113 +102,124 @@
   },
   {
    "no": 8,
-   "score": 4,
-   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-   "title_id": "Hakim AS menegur pengacara yang ‘hampir sepenuhnya bergantung’ pada penggunaan AI secara real-time di pengadilan",
-   "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-   "source": "TechCrunch",
+   "score": 3,
+   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "title_id": "Google mengatakan model suara Gemini 4 terbarunya lebih cepat — dan bisa berbicara sebelum Anda berbicara",
+   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "source": "The Verge",
    "outlets": [
-    "TechCrunch"
+    "The Verge"
    ]
   },
   {
    "no": 9,
-   "score": 4,
-   "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-   "title_id": "Nvidia bekerja sama dengan lab AI dan perusahaan keamanan siber untuk membangun model AI terbuka generasi berikutnya",
-   "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
-   "source": "The Decoder",
+   "score": 3,
+   "title": "OpenAI just dropped the cost of Dots by $80 a month",
+   "title_id": "OpenAI baru saja menurunkan biaya Dots sebesar $80 per bulan",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+   "source": "The Verge",
    "outlets": [
-    "The Decoder"
+    "The Verge"
    ]
   },
   {
    "no": 10,
-   "score": 4,
-   "title": "Huang defends China chip strategy, denies national security violations",
-   "title_id": "Huang membela strategi chip Tiongkok, membantah pelanggaran keamanan nasional",
-   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-   "source": "TechCrunch",
+   "score": 2,
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "title_id": "Anthropic, OpenAI, dan lainnya mendorong peningkatan segera ke enkripsi tingkat lanjut",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "source": "The Verge",
    "outlets": [
-    "TechCrunch"
+    "The Verge"
    ]
   },
   {
    "no": 11,
    "score": 10,
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "title_id": "Penilaian Awal atas Temuan Anthropic tentang Kriptografi Lattice",
-   "url": "https://cirg.org/statements/1/",
-   "hn_url": "https://news.ycombinator.com/item?id=50707834",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "title_id": "Anthropic dan OpenAI harus merilis model internal rahasia mereka",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "hn_url": "https://news.ycombinator.com/item?id=50735572",
    "source": "Hacker News",
-   "points": 775,
-   "comments": 420
+   "points": 799,
+   "comments": 511
   },
   {
    "no": 12,
    "score": 10,
-   "title": "CrowdGPT – A Collaboratively Trained AI",
-   "title_id": "CrowdGPT – AI yang Dilatih Secara Kolaboratif",
-   "url": "https://www.crowdgpt.net/",
-   "hn_url": "https://news.ycombinator.com/item?id=50705136",
+   "title": "Nvidia partners with SpaceX to launch datacenters into space",
+   "title_id": "Nvidia bermitra dengan SpaceX untuk meluncurkan pusat data ke luar angkasa",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "hn_url": "https://news.ycombinator.com/item?id=50730556",
    "source": "Hacker News",
-   "points": 574,
-   "comments": 230
+   "points": 507,
+   "comments": 1444
   },
   {
    "no": 13,
-   "score": 8,
-   "title": "Hetzner Inference API",
-   "title_id": "API Inferensi Hetzner",
-   "url": "https://www.hetzner.com/ai/inference-api/",
-   "hn_url": "https://news.ycombinator.com/item?id=50712416",
+   "score": 9,
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "title_id": "WireGuard Post-Kuantum, WireGuard v2, penemuan AI yang sedang berlangsung, dan sebagainya",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50736464",
    "source": "Hacker News",
-   "points": 481,
-   "comments": 157
+   "points": 890,
+   "comments": 199
   },
   {
    "no": 14,
-   "score": 7,
-   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-   "title_id": "Llama 3.1 8B terenkripsi homomorfik pada 1,7 token per detik",
-   "url": "https://bel.belfortlabs.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=50707490",
+   "score": 9,
+   "title": "Objections to \"AI\"",
+   "title_id": "Keberatan terhadap \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "hn_url": "https://news.ycombinator.com/item?id=50729515",
    "source": "Hacker News",
-   "points": 248,
-   "comments": 94
+   "points": 486,
+   "comments": 698
   },
   {
    "no": 15,
-   "score": 7,
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "title_id": "Squashfs: Memperbaiki banyak masalah AI dan masalah gaya AI",
-   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50713966",
+   "score": 9,
+   "title": "Anatomy of an AI Kill Chain",
+   "title_id": "Anatomi Rantai Pembunuhan AI",
+   "url": "https://ai-killchain.airwars.org",
+   "hn_url": "https://news.ycombinator.com/item?id=50742477",
    "source": "Hacker News",
-   "points": 207,
-   "comments": 165
+   "points": 320,
+   "comments": 228
   },
   {
    "no": 16,
-   "score": 6,
-   "title": "Anthropic suspended us in the most critical time of the year",
-   "title_id": "Anthropic menangguhkan kami pada waktu paling krusial di tahun ini",
-   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-   "hn_url": "https://news.ycombinator.com/item?id=50716345",
+   "score": 8,
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "title_id": "GameMaker mengadopsi kebijakan AI Godot, dengan harapan dapat menciptakan konsistensi",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "hn_url": "https://news.ycombinator.com/item?id=50729675",
    "source": "Hacker News",
-   "points": 193,
-   "comments": 138
+   "points": 230,
+   "comments": 255
   },
   {
    "no": 17,
-   "score": 6,
-   "title": "Show HN: A GUI for polishing the text your coding agent writes",
-   "title_id": "Tampilkan HN: GUI untuk memoles teks yang ditulis oleh agen pengodean Anda",
-   "url": "https://draftmux.raine.dev/",
-   "hn_url": "https://news.ycombinator.com/item?id=50713581",
+   "score": 7,
+   "title": "Agent harnesses need their eBPF",
+   "title_id": "Harness agen memerlukan eBPF mereka",
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "hn_url": "https://news.ycombinator.com/item?id=50740535",
    "source": "Hacker News",
-   "points": 159,
-   "comments": 70
+   "points": 212,
+   "comments": 52
+  },
+  {
+   "no": 18,
+   "score": 6,
+   "title": "AI adoption is an org design problem",
+   "title_id": "Adopsi AI adalah masalah desain organisasi",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "hn_url": "https://news.ycombinator.com/item?id=50733215",
+   "source": "Hacker News",
+   "points": 177,
+   "comments": 159
   }
  ]
 }
