@@ -1,22 +1,22 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-04 17:43 WIB",
+ "sent": "2026-12-04 20:26 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 11 berita",
   "The Verge: 9 berita",
   "Ars Technica: 2 berita",
   "MIT Tech Review: 2 berita",
-  "The Decoder: 7 berita",
+  "The Decoder: 10 berita",
   "Hacker News: 10 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
   "Amazon-FMR/Ergo",
   "baidu/Unlimited-SVG",
-  "thinkingmachines/Inkling-2-Mini",
   "unsloth/Qwen4-35B-A3B-GGUF",
+  "thinkingmachines/Inkling-2-Mini",
   "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
   "kandinskylab/Kandinsky-ImageSR-2.0"
  ],
@@ -36,7 +36,7 @@
    "no": 2,
    "score": 7,
    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "title_id": "Microsoft digugat oleh keluarga-keluarga yang sudah muak dengan kebisingan 24/7 dan suara berdecit tinggi dari pusat data",
+   "title_id": "Microsoft digugat oleh keluarga-keluarga yang terganggu oleh kebisingan 24/7 dan suara berdecit tinggi dari pusat data",
    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
    "source": "Ars Technica",
    "outlets": [
@@ -69,6 +69,17 @@
   {
    "no": 5,
    "score": 5,
+   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+   "title_id": "OpenAI gagal mencapai hampir 20 persen dari perkiraan pendapatannya sendiri menjelang kemungkinan IPO, demikian menurut laporan",
+   "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 6,
+   "score": 5,
    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
    "title_id": "Aikido melipatempatkan valuasinya menjadi $4 miliar, menjadi startup keamanan dunia maya paling bernilai di Eropa",
    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
@@ -78,7 +89,7 @@
    ]
   },
   {
-   "no": 6,
+   "no": 7,
    "score": 4,
    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "title_id": "Kredibilitas CEO Nvidia, Jensen Huang, mendapat pukulan di Senat",
@@ -89,7 +100,7 @@
    ]
   },
   {
-   "no": 7,
+   "no": 8,
    "score": 4,
    "title": "My AI shopping agent failed me on Black Friday",
    "title_id": "Agen belanja AI saya mengecewakan saya di Black Friday",
@@ -100,10 +111,10 @@
    ]
   },
   {
-   "no": 8,
+   "no": 9,
    "score": 4,
    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "title_id": "Warren menyerang Huang dari Nvidia terkait penjualan chip ke Tiongkok dan hubungan dengan Trump",
+   "title_id": "Warren menyerang Huang dari Nvidia terkait penjualan chip ke Tiongkok dan hubungannya dengan Trump",
    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
    "source": "TechCrunch",
    "outlets": [
@@ -111,7 +122,7 @@
    ]
   },
   {
-   "no": 9,
+   "no": 10,
    "score": 4,
    "title": "Dew’s new web browser is an Arc alternative with AI agents",
    "title_id": "Browser web baru Dew adalah alternatif Arc dengan agen AI",
@@ -122,17 +133,6 @@
    ]
   },
   {
-   "no": 10,
-   "score": 3,
-   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-   "title_id": "Model Qwen terbuka baru Alibaba menjalankan tugas seharga $0,55, sekitar 6x lebih murah dari pendahulunya",
-   "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
    "no": 11,
    "score": 10,
    "title": "I quit big tech to build with AI",
@@ -140,8 +140,8 @@
    "url": "https://drawsolve.com/blog/building-with-ai",
    "hn_url": "https://news.ycombinator.com/item?id=50754860",
    "source": "Hacker News",
-   "points": 609,
-   "comments": 295
+   "points": 686,
+   "comments": 331
   },
   {
    "no": 12,
@@ -150,8 +150,8 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "hn_url": "https://news.ycombinator.com/item?id=50755448",
    "source": "Hacker News",
-   "points": 728,
-   "comments": 164
+   "points": 799,
+   "comments": 181
   },
   {
    "no": 13,
@@ -161,41 +161,41 @@
    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
    "hn_url": "https://news.ycombinator.com/item?id=50751970",
    "source": "Hacker News",
-   "points": 341,
-   "comments": 72
+   "points": 356,
+   "comments": 86
   },
   {
    "no": 14,
+   "score": 8,
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "title_id": "OpenAI Berjuang untuk Menggalang Modal: \"Gelembungnya sudah kempes\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "hn_url": "https://news.ycombinator.com/item?id=50756365",
+   "source": "Hacker News",
+   "points": 288,
+   "comments": 241
+  },
+  {
+   "no": 15,
    "score": 8,
    "title": "Redmond WA Police secretly implemented AI mass surveillance",
    "title_id": "Polisi Redmond WA diam-diam menerapkan pengawasan massal berbasis AI",
    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
    "hn_url": "https://news.ycombinator.com/item?id=50752383",
    "source": "Hacker News",
-   "points": 249,
-   "comments": 228
-  },
-  {
-   "no": 15,
-   "score": 7,
-   "title": "Transferring Human Thoughts into Qwen",
-   "title_id": "Mentransfer Pemikiran Manusia ke Qwen",
-   "url": "https://ruxytrace.com/research/thought-transfer/",
-   "hn_url": "https://news.ycombinator.com/item?id=50745210",
-   "source": "Hacker News",
-   "points": 230,
-   "comments": 123
+   "points": 252,
+   "comments": 229
   },
   {
    "no": 16,
    "score": 7,
-   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-   "title_id": "OpenAI Berjuang untuk Menggalang Modal: \"Gelembungnya sudah kempes\"",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "hn_url": "https://news.ycombinator.com/item?id=50756365",
+   "title": "Intellectual Debt After Generative AI",
+   "title_id": "Utang Intelektual Setelah AI Generatif",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "hn_url": "https://news.ycombinator.com/item?id=50757517",
    "source": "Hacker News",
-   "points": 218,
-   "comments": 187
+   "points": 235,
+   "comments": 199
   },
   {
    "no": 17,
@@ -205,19 +205,19 @@
    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
    "hn_url": "https://news.ycombinator.com/item?id=50754549",
    "source": "Hacker News",
-   "points": 173,
-   "comments": 167
+   "points": 184,
+   "comments": 180
   },
   {
    "no": 18,
    "score": 6,
-   "title": "Intellectual Debt After Generative AI",
-   "title_id": "Utang Intelektual Setelah AI Generatif",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "hn_url": "https://news.ycombinator.com/item?id=50757517",
+   "title": "Mistral Crash Dynamics, aka Crashtral",
+   "title_id": "Mistral Crash Dynamics, alias Crashtral",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "hn_url": "https://news.ycombinator.com/item?id=50745806",
    "source": "Hacker News",
-   "points": 170,
-   "comments": 146
+   "points": 166,
+   "comments": 16
   }
  ]
 }
