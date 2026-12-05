@@ -1,15 +1,15 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-04 20:26 WIB",
+ "sent": "2026-12-05 14:42 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 11 berita",
-  "The Verge: 9 berita",
+  "TechCrunch: 6 berita",
+  "The Verge: 3 berita",
   "Ars Technica: 2 berita",
-  "MIT Tech Review: 2 berita",
+  "MIT Tech Review: 0 berita",
   "The Decoder: 10 berita",
-  "Hacker News: 10 cerita AI >= 100 poin"
+  "Hacker News: 9 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
@@ -24,9 +24,9 @@
   {
    "no": 1,
    "score": 7,
-   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-   "title_id": "Google merilis MedGemma 2 sebagai AI kesehatan terbuka yang berjalan secara offline di ponsel dan komputer lokal",
-   "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+   "title_id": "Black Forest Labs meluncurkan FLUX 3.1 Image dengan pengeditan 1 megapiksel dalam tiga detik mulai dari $0,015",
+   "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -34,21 +34,21 @@
   },
   {
    "no": 2,
-   "score": 7,
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "title_id": "Microsoft digugat oleh keluarga-keluarga yang terganggu oleh kebisingan 24/7 dan suara berdecit tinggi dari pusat data",
-   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-   "source": "Ars Technica",
+   "score": 6,
+   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+   "title_id": "Uni Eropa dan delapan perusahaan besar meluncurkan inisiatif chip dan AI industri untuk mengejar ketertinggalan dari AS dan Tiongkok",
+   "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+   "source": "The Decoder",
    "outlets": [
-    "Ars Technica"
+    "The Decoder"
    ]
   },
   {
    "no": 3,
-   "score": 7,
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "title_id": "Huang menjelaskan mengapa Nvidia melarang Megaspeed pada Juni 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "score": 5,
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "title_id": "TSMC menambah investasi $100 miliar untuk pabrik di Arizona karena semua orang sangat membutuhkan chip",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -56,18 +56,6 @@
   },
   {
    "no": 4,
-   "score": 7,
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "title_id": "Amazon melarang mainan AI yang mengajarkan anak-anak tentang bondage dan mencari pisau",
-   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "source": "The Verge",
-   "outlets": [
-    "Ars Technica",
-    "The Verge"
-   ]
-  },
-  {
-   "no": 5,
    "score": 5,
    "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
    "title_id": "OpenAI gagal mencapai hampir 20 persen dari perkiraan pendapatannya sendiri menjelang kemungkinan IPO, demikian menurut laporan",
@@ -78,11 +66,22 @@
    ]
   },
   {
+   "no": 5,
+   "score": 4,
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "title_id": "Dalam laporan baru ke SEC, Nvidia menyalahkan para petingginya sendiri seiring berlanjutnya penyelidikan terhadap Huang",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
    "no": 6,
-   "score": 5,
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "title_id": "Aikido melipatempatkan valuasinya menjadi $4 miliar, menjadi startup keamanan dunia maya paling bernilai di Eropa",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "score": 4,
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "title_id": "Kesaksian Jensen Huang telah membuat masalah Nvidia jauh lebih besar",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -90,10 +89,10 @@
   },
   {
    "no": 7,
-   "score": 4,
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "title_id": "Kredibilitas CEO Nvidia, Jensen Huang, mendapat pukulan di Senat",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "score": 3,
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "title_id": "Pendapatan tahunan OpenAI dilaporkan mencapai $50 miliar",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -101,123 +100,124 @@
   },
   {
    "no": 8,
-   "score": 4,
-   "title": "My AI shopping agent failed me on Black Friday",
-   "title_id": "Agen belanja AI saya mengecewakan saya di Black Friday",
-   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-   "source": "The Verge",
+   "score": 3,
+   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+   "title_id": "Qwen3.8-27B Alibaba menjadi model yang paling disukai di Hugging Face",
+   "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+   "source": "The Decoder",
    "outlets": [
-    "The Verge"
+    "The Decoder"
    ]
   },
   {
    "no": 9,
-   "score": 4,
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "title_id": "Warren menyerang Huang dari Nvidia terkait penjualan chip ke Tiongkok dan hubungannya dengan Trump",
-   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-   "source": "TechCrunch",
+   "score": 3,
+   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+   "title_id": "Google memaksa situs web untuk meningkatkan enkripsi mereka paling lambat pada Maret 2027 atau akan menghadapi peringatan layar penuh di Chrome",
+   "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 10,
-   "score": 4,
-   "title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "title_id": "Browser web baru Dew adalah alternatif Arc dengan agen AI",
-   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-   "source": "TechCrunch",
+   "score": 3,
+   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+   "title_id": "Model Qwen terbuka baru Alibaba menjalankan tugas seharga $0,55, sekitar 6x lebih murah dari pendahulunya",
+   "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 11,
    "score": 10,
-   "title": "I quit big tech to build with AI",
-   "title_id": "Saya keluar dari perusahaan teknologi besar untuk membangun dengan AI",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "hn_url": "https://news.ycombinator.com/item?id=50754860",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "title_id": "Apakah AI menemukan kembali serangan kriptografi yang sudah diketahui NSA sejak 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50762585",
    "source": "Hacker News",
-   "points": 686,
-   "comments": 331
+   "points": 859,
+   "comments": 597
   },
   {
    "no": 12,
-   "score": 9,
-   "title": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "hn_url": "https://news.ycombinator.com/item?id=50755448",
+   "score": 10,
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "title_id": "Google mengirim saya ke bagian penagihan: Peringatan AI 20 menit GCP dikirim 10 jam terlambat (tagihan $76 ribu)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "hn_url": "https://news.ycombinator.com/item?id=50760520",
    "source": "Hacker News",
-   "points": 799,
-   "comments": 181
+   "points": 589,
+   "comments": 328
   },
   {
    "no": 13,
-   "score": 8,
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "title_id": "748B DeepSeek-v4.1-Flash yang tidak dimodifikasi pada satu RTX 4090",
-   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "hn_url": "https://news.ycombinator.com/item?id=50751970",
+   "score": 9,
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "title_id": "OpenAI Dot saya membuat penemuan tanpa saya minta",
+   "url": "https://echo.ls/dots-cwc/",
+   "hn_url": "https://news.ycombinator.com/item?id=50768834",
    "source": "Hacker News",
-   "points": 356,
-   "comments": 86
+   "points": 491,
+   "comments": 204
   },
   {
    "no": 14,
    "score": 8,
-   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-   "title_id": "OpenAI Berjuang untuk Menggalang Modal: \"Gelembungnya sudah kempes\"",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "hn_url": "https://news.ycombinator.com/item?id=50756365",
+   "title": "Claude still falls for old jailbreak exploits",
+   "title_id": "Claude masih tertipu oleh eksploit jailbreak lama",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "hn_url": "https://news.ycombinator.com/item?id=50764475",
    "source": "Hacker News",
-   "points": 288,
-   "comments": 241
+   "points": 346,
+   "comments": 197
   },
   {
    "no": 15,
-   "score": 8,
-   "title": "Redmond WA Police secretly implemented AI mass surveillance",
-   "title_id": "Polisi Redmond WA diam-diam menerapkan pengawasan massal berbasis AI",
-   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "hn_url": "https://news.ycombinator.com/item?id=50752383",
+   "score": 7,
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "title_id": "Kekhawatiran OpenAI tidak mencapai target pendapatan memicu aksi jual saham teknologi",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "hn_url": "https://news.ycombinator.com/item?id=50760716",
    "source": "Hacker News",
-   "points": 252,
-   "comments": 229
+   "points": 258,
+   "comments": 148
   },
   {
    "no": 16,
-   "score": 7,
-   "title": "Intellectual Debt After Generative AI",
-   "title_id": "Utang Intelektual Setelah AI Generatif",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "hn_url": "https://news.ycombinator.com/item?id=50757517",
+   "score": 6,
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "title_id": "Nvidia Menunda Laporan Triwulanan karena Kelemahan Material dalam Pengendalian Internal",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "hn_url": "https://news.ycombinator.com/item?id=50767641",
    "source": "Hacker News",
-   "points": 235,
-   "comments": 199
+   "points": 181,
+   "comments": 133
   },
   {
    "no": 17,
    "score": 6,
-   "title": "Personal Finance in Claude",
-   "title_id": "Keuangan Pribadi di Claude",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "hn_url": "https://news.ycombinator.com/item?id=50754549",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "title_id": "OpenAI: Konjektur Poincaré empat dimensi halus dibantah [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "hn_url": "https://news.ycombinator.com/item?id=50769342",
    "source": "Hacker News",
-   "points": 184,
-   "comments": 180
+   "points": 172,
+   "comments": 93
   },
   {
    "no": 18,
    "score": 6,
-   "title": "Mistral Crash Dynamics, aka Crashtral",
-   "title_id": "Mistral Crash Dynamics, alias Crashtral",
-   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-   "hn_url": "https://news.ycombinator.com/item?id=50745806",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "title_id": "Artikel perkalian matriks OpenAI memecahkan masalah yang lebih sulit dalam ilmu komputer",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "hn_url": "https://news.ycombinator.com/item?id=50767519",
    "source": "Hacker News",
-   "points": 166,
-   "comments": 16
+   "points": 170,
+   "comments": 25
   }
  ]
 }
