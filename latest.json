@@ -1,31 +1,30 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-06 07:47 WIB",
+ "sent": "2026-12-06 14:28 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 4 berita",
+  "TechCrunch: 3 berita",
   "The Verge: 3 berita",
   "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 10 berita",
-  "Hacker News: 8 cerita AI >= 100 poin"
+  "Hacker News: 10 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
   "Amazon-FMR/Ergo",
   "unsloth/Qwen4-35B-A3B-GGUF",
   "baidu/Unlimited-SVG",
-  "thinkingmachines/Inkling-2-Mini",
   "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-  "ibm-granite/granite-docling-v2-2b"
+  "ibm-granite/granite-docling-v2-2b",
+  "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
  ],
  "items": [
   {
    "no": 1,
    "score": 6,
    "title": "Jensen Huang does not recall",
-   "title_id": "Jensen Huang tidak ingat",
    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
    "source": "TechCrunch",
    "outlets": [
@@ -36,7 +35,6 @@
    "no": 2,
    "score": 6,
    "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "title_id": "Doordash mengonfirmasi bahwa peretas menggunakan alat AI untuk membobol data pelanggan di empat negara",
    "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
    "source": "The Decoder",
    "outlets": [
@@ -47,7 +45,6 @@
    "no": 3,
    "score": 5,
    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "title_id": "OpenAI dan Anthropic menemukan ‘kelemahan’ dalam kriptografi internet",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
    "source": "The Verge",
    "outlets": [
@@ -60,7 +57,6 @@
    "no": 4,
    "score": 4,
    "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-   "title_id": "\"Pelajaran Pahit\" kini berlaku untuk perangkat lunak yang menjalankan agen AI",
    "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
    "source": "The Decoder",
    "outlets": [
@@ -69,20 +65,8 @@
   },
   {
    "no": 5,
-   "score": 4,
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "title_id": "Dalam laporan SEC terbaru, Nvidia menyalahkan para bosnya sendiri seiring berlanjutnya penyelidikan terhadap Huang",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 6,
    "score": 3,
    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "title_id": "YouTube mengatakan akan menghentikan pembayaran langganan untuk lagu ‘sepenuhnya buatan AI’",
    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
    "source": "TechCrunch",
    "outlets": [
@@ -91,10 +75,9 @@
    ]
   },
   {
-   "no": 7,
+   "no": 6,
    "score": 3,
    "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-   "title_id": "Pengembang AI Tiongkok menargetkan Gemini 4 milik Google untuk distilasi setelah Anthropic dan OpenAI menutup akses ke model mereka",
    "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
    "source": "The Decoder",
    "outlets": [
@@ -102,10 +85,9 @@
    ]
   },
   {
-   "no": 8,
+   "no": 7,
    "score": 3,
    "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-   "title_id": "Minimax M4 menyamai Kimi K3.1 Pro sebagai model AI terbuka terbaik di Tiongkok sekaligus memangkas biaya tugas lebih dari separuh",
    "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
    "source": "The Decoder",
    "outlets": [
@@ -113,11 +95,20 @@
    ]
   },
   {
-   "no": 9,
+   "no": 8,
    "score": 2,
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "title_id": "Ruang seni Brooklyn mendapat kecaman setelah menjadi tuan rumah pesta liburan Palantir",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 9,
+   "score": 2,
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
    "source": "The Verge",
    "outlets": [
     "The Verge"
@@ -126,101 +117,92 @@
   {
    "no": 10,
    "score": 2,
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "title_id": "Cara melatih robot Anda, bersama CEO Odyssey, Oliver Cameron",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge",
+   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+   "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+   "source": "The Decoder",
    "outlets": [
-    "The Verge"
+    "The Decoder"
    ]
   },
   {
    "no": 11,
    "score": 10,
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "title_id": "Pernyataan bersama dari Anthropic dan OpenAI tentang kemajuan terbaru dalam kriptografi",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "hn_url": "https://news.ycombinator.com/item?id=50775641",
    "source": "Hacker News",
-   "points": 855,
-   "comments": 632
+   "points": 1059,
+   "comments": 719
   },
   {
    "no": 12,
-   "score": 8,
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "title_id": "Mistral Vibe: Agen pengodean untuk basis kode yang besar",
-   "url": "https://mistral.ai/products/vibe/",
-   "hn_url": "https://news.ycombinator.com/item?id=50774578",
+   "score": 9,
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "hn_url": "https://news.ycombinator.com/item?id=50777628",
    "source": "Hacker News",
-   "points": 312,
-   "comments": 115
+   "points": 341,
+   "comments": 230
   },
   {
    "no": 13,
-   "score": 7,
-   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-   "title_id": "OpenAI: Konjektur Poincaré empat dimensi halus dibantah [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "hn_url": "https://news.ycombinator.com/item?id=50769342",
+   "score": 8,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "hn_url": "https://news.ycombinator.com/item?id=50774578",
    "source": "Hacker News",
-   "points": 252,
-   "comments": 157
+   "points": 380,
+   "comments": 131
   },
   {
    "no": 14,
    "score": 7,
-   "title": "Anthropic is not living up to its ideals",
-   "title_id": "Anthropic tidak memenuhi cita-citanya",
-   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "hn_url": "https://news.ycombinator.com/item?id=50777628",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "hn_url": "https://news.ycombinator.com/item?id=50779419",
    "source": "Hacker News",
-   "points": 249,
-   "comments": 161
+   "points": 259,
+   "comments": 85
   },
   {
    "no": 15,
    "score": 6,
-   "title": "Claude refuses to share information on Dario Amodei's wife",
-   "title_id": "Claude menolak untuk membagikan informasi tentang istri Dario Amodei",
-   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-   "hn_url": "https://news.ycombinator.com/item?id=50773686",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "hn_url": "https://news.ycombinator.com/item?id=50777949",
    "source": "Hacker News",
-   "points": 152,
-   "comments": 81
+   "points": 179,
+   "comments": 70
   },
   {
    "no": 16,
    "score": 6,
-   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "title_id": "Brasil Mengirimkan Tagihan kepada Google atas Dokter AI Palsu YouTube",
-   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "hn_url": "https://news.ycombinator.com/item?id=50777949",
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "hn_url": "https://news.ycombinator.com/item?id=50773686",
    "source": "Hacker News",
-   "points": 140,
-   "comments": 43
+   "points": 156,
+   "comments": 82
   },
   {
    "no": 17,
    "score": 6,
-   "title": "OpenAI mcpfs: MCP Filesystem Tools",
-   "title_id": "OpenAI mcpfs: Alat Sistem File MCP",
-   "url": "https://github.com/openai/mcpfs",
-   "hn_url": "https://news.ycombinator.com/item?id=50773105",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "hn_url": "https://news.ycombinator.com/item?id=50778976",
    "source": "Hacker News",
-   "points": 113,
-   "comments": 57
+   "points": 153,
+   "comments": 48
   },
   {
    "no": 18,
    "score": 6,
    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "title_id": "Ekonomi Penipuan Berbasis AI: Pengetahuan Persuasi, Pemberdayaan Kerentanan Konsumen",
    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
    "hn_url": "https://news.ycombinator.com/item?id=50773867",
    "source": "Hacker News",
-   "points": 109,
-   "comments": 43
+   "points": 134,
+   "comments": 52
   }
  ]
 }
