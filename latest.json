@@ -1,43 +1,43 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-05 14:42 WIB",
+ "sent": "2026-12-06 07:47 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 6 berita",
+  "TechCrunch: 4 berita",
   "The Verge: 3 berita",
-  "Ars Technica: 2 berita",
+  "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 10 berita",
-  "Hacker News: 9 cerita AI >= 100 poin"
+  "Hacker News: 8 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
   "Amazon-FMR/Ergo",
-  "baidu/Unlimited-SVG",
   "unsloth/Qwen4-35B-A3B-GGUF",
+  "baidu/Unlimited-SVG",
   "thinkingmachines/Inkling-2-Mini",
   "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-  "kandinskylab/Kandinsky-ImageSR-2.0"
+  "ibm-granite/granite-docling-v2-2b"
  ],
  "items": [
   {
    "no": 1,
-   "score": 7,
-   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-   "title_id": "Black Forest Labs meluncurkan FLUX 3.1 Image dengan pengeditan 1 megapiksel dalam tiga detik mulai dari $0,015",
-   "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-   "source": "The Decoder",
+   "score": 6,
+   "title": "Jensen Huang does not recall",
+   "title_id": "Jensen Huang tidak ingat",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 2,
    "score": 6,
-   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-   "title_id": "Uni Eropa dan delapan perusahaan besar meluncurkan inisiatif chip dan AI industri untuk mengejar ketertinggalan dari AS dan Tiongkok",
-   "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+   "title_id": "Doordash mengonfirmasi bahwa peretas menggunakan alat AI untuk membobol data pelanggan di empat negara",
+   "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -46,20 +46,22 @@
   {
    "no": 3,
    "score": 5,
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "title_id": "TSMC menambah investasi $100 miliar untuk pabrik di Arizona karena semua orang sangat membutuhkan chip",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-   "source": "TechCrunch",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "title_id": "OpenAI dan Anthropic menemukan ‘kelemahan’ dalam kriptografi internet",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge",
    "outlets": [
-    "TechCrunch"
+    "TechCrunch",
+    "The Decoder",
+    "The Verge"
    ]
   },
   {
    "no": 4,
-   "score": 5,
-   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-   "title_id": "OpenAI gagal mencapai hampir 20 persen dari perkiraan pendapatannya sendiri menjelang kemungkinan IPO, demikian menurut laporan",
-   "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+   "score": 4,
+   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+   "title_id": "\"Pelajaran Pahit\" kini berlaku untuk perangkat lunak yang menjalankan agen AI",
+   "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -69,7 +71,7 @@
    "no": 5,
    "score": 4,
    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "title_id": "Dalam laporan baru ke SEC, Nvidia menyalahkan para petingginya sendiri seiring berlanjutnya penyelidikan terhadap Huang",
+   "title_id": "Dalam laporan SEC terbaru, Nvidia menyalahkan para bosnya sendiri seiring berlanjutnya penyelidikan terhadap Huang",
    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
    "source": "TechCrunch",
    "outlets": [
@@ -78,32 +80,33 @@
   },
   {
    "no": 6,
-   "score": 4,
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "title_id": "Kesaksian Jensen Huang telah membuat masalah Nvidia jauh lebih besar",
-   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "score": 3,
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "title_id": "YouTube mengatakan akan menghentikan pembayaran langganan untuk lagu ‘sepenuhnya buatan AI’",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
    "source": "TechCrunch",
    "outlets": [
-    "TechCrunch"
+    "TechCrunch",
+    "The Decoder"
    ]
   },
   {
    "no": 7,
    "score": 3,
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "title_id": "Pendapatan tahunan OpenAI dilaporkan mencapai $50 miliar",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "source": "TechCrunch",
+   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+   "title_id": "Pengembang AI Tiongkok menargetkan Gemini 4 milik Google untuk distilasi setelah Anthropic dan OpenAI menutup akses ke model mereka",
+   "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 8,
    "score": 3,
-   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-   "title_id": "Qwen3.8-27B Alibaba menjadi model yang paling disukai di Hugging Face",
-   "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+   "title_id": "Minimax M4 menyamai Kimi K3.1 Pro sebagai model AI terbuka terbaik di Tiongkok sekaligus memangkas biaya tugas lebih dari separuh",
+   "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -111,113 +114,113 @@
   },
   {
    "no": 9,
-   "score": 3,
-   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-   "title_id": "Google memaksa situs web untuk meningkatkan enkripsi mereka paling lambat pada Maret 2027 atau akan menghadapi peringatan layar penuh di Chrome",
-   "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
-   "source": "The Decoder",
+   "score": 2,
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "title_id": "Ruang seni Brooklyn mendapat kecaman setelah menjadi tuan rumah pesta liburan Palantir",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge",
    "outlets": [
-    "The Decoder"
+    "The Verge"
    ]
   },
   {
    "no": 10,
-   "score": 3,
-   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-   "title_id": "Model Qwen terbuka baru Alibaba menjalankan tugas seharga $0,55, sekitar 6x lebih murah dari pendahulunya",
-   "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-   "source": "The Decoder",
+   "score": 2,
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "title_id": "Cara melatih robot Anda, bersama CEO Odyssey, Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge",
    "outlets": [
-    "The Decoder"
+    "The Verge"
    ]
   },
   {
    "no": 11,
    "score": 10,
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "title_id": "Apakah AI menemukan kembali serangan kriptografi yang sudah diketahui NSA sejak 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50762585",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "title_id": "Pernyataan bersama dari Anthropic dan OpenAI tentang kemajuan terbaru dalam kriptografi",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "hn_url": "https://news.ycombinator.com/item?id=50775641",
    "source": "Hacker News",
-   "points": 859,
-   "comments": 597
+   "points": 855,
+   "comments": 632
   },
   {
    "no": 12,
-   "score": 10,
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "title_id": "Google mengirim saya ke bagian penagihan: Peringatan AI 20 menit GCP dikirim 10 jam terlambat (tagihan $76 ribu)",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "hn_url": "https://news.ycombinator.com/item?id=50760520",
+   "score": 8,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "title_id": "Mistral Vibe: Agen pengodean untuk basis kode yang besar",
+   "url": "https://mistral.ai/products/vibe/",
+   "hn_url": "https://news.ycombinator.com/item?id=50774578",
    "source": "Hacker News",
-   "points": 589,
-   "comments": 328
+   "points": 312,
+   "comments": 115
   },
   {
    "no": 13,
-   "score": 9,
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "title_id": "OpenAI Dot saya membuat penemuan tanpa saya minta",
-   "url": "https://echo.ls/dots-cwc/",
-   "hn_url": "https://news.ycombinator.com/item?id=50768834",
-   "source": "Hacker News",
-   "points": 491,
-   "comments": 204
-  },
-  {
-   "no": 14,
-   "score": 8,
-   "title": "Claude still falls for old jailbreak exploits",
-   "title_id": "Claude masih tertipu oleh eksploit jailbreak lama",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "hn_url": "https://news.ycombinator.com/item?id=50764475",
-   "source": "Hacker News",
-   "points": 346,
-   "comments": 197
-  },
-  {
-   "no": 15,
    "score": 7,
-   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-   "title_id": "Kekhawatiran OpenAI tidak mencapai target pendapatan memicu aksi jual saham teknologi",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "hn_url": "https://news.ycombinator.com/item?id=50760716",
-   "source": "Hacker News",
-   "points": 258,
-   "comments": 148
-  },
-  {
-   "no": 16,
-   "score": 6,
-   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-   "title_id": "Nvidia Menunda Laporan Triwulanan karena Kelemahan Material dalam Pengendalian Internal",
-   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-   "hn_url": "https://news.ycombinator.com/item?id=50767641",
-   "source": "Hacker News",
-   "points": 181,
-   "comments": 133
-  },
-  {
-   "no": 17,
-   "score": 6,
    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "title_id": "OpenAI: Konjektur Poincaré empat dimensi halus dibantah [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "hn_url": "https://news.ycombinator.com/item?id=50769342",
    "source": "Hacker News",
-   "points": 172,
-   "comments": 93
+   "points": 252,
+   "comments": 157
+  },
+  {
+   "no": 14,
+   "score": 7,
+   "title": "Anthropic is not living up to its ideals",
+   "title_id": "Anthropic tidak memenuhi cita-citanya",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "hn_url": "https://news.ycombinator.com/item?id=50777628",
+   "source": "Hacker News",
+   "points": 249,
+   "comments": 161
+  },
+  {
+   "no": 15,
+   "score": 6,
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "title_id": "Claude menolak untuk membagikan informasi tentang istri Dario Amodei",
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "hn_url": "https://news.ycombinator.com/item?id=50773686",
+   "source": "Hacker News",
+   "points": 152,
+   "comments": 81
+  },
+  {
+   "no": 16,
+   "score": 6,
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "title_id": "Brasil Mengirimkan Tagihan kepada Google atas Dokter AI Palsu YouTube",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "hn_url": "https://news.ycombinator.com/item?id=50777949",
+   "source": "Hacker News",
+   "points": 140,
+   "comments": 43
+  },
+  {
+   "no": 17,
+   "score": 6,
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "title_id": "OpenAI mcpfs: Alat Sistem File MCP",
+   "url": "https://github.com/openai/mcpfs",
+   "hn_url": "https://news.ycombinator.com/item?id=50773105",
+   "source": "Hacker News",
+   "points": 113,
+   "comments": 57
   },
   {
    "no": 18,
    "score": 6,
-   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-   "title_id": "Artikel perkalian matriks OpenAI memecahkan masalah yang lebih sulit dalam ilmu komputer",
-   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-   "hn_url": "https://news.ycombinator.com/item?id=50767519",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "title_id": "Ekonomi Penipuan Berbasis AI: Pengetahuan Persuasi, Pemberdayaan Kerentanan Konsumen",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "hn_url": "https://news.ycombinator.com/item?id=50773867",
    "source": "Hacker News",
-   "points": 170,
-   "comments": 25
+   "points": 109,
+   "comments": 43
   }
  ]
 }
