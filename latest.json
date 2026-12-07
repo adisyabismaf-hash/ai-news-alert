@@ -1,7 +1,7 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-07 07:50 WIB",
+ "sent": "2026-12-07 15:04 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 4 berita",
@@ -9,7 +9,7 @@
   "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 7 berita",
-  "Hacker News: 5 cerita AI >= 100 poin"
+  "Hacker News: 6 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
@@ -18,7 +18,7 @@
   "baidu/Unlimited-SVG",
   "thinkingmachines/Inkling-2-Mini",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "google/cellgemma-e4b"
+  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
  ],
  "items": [
   {
@@ -128,47 +128,57 @@
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "hn_url": "https://news.ycombinator.com/item?id=50783703",
    "source": "Hacker News",
-   "points": 683,
-   "comments": 277
+   "points": 916,
+   "comments": 301
   },
   {
    "no": 12,
-   "score": 9,
+   "score": 10,
    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
    "hn_url": "https://news.ycombinator.com/item?id=50787332",
    "source": "Hacker News",
-   "points": 397,
-   "comments": 241
+   "points": 622,
+   "comments": 351
   },
   {
    "no": 13,
+   "score": 8,
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "hn_url": "https://news.ycombinator.com/item?id=50788769",
+   "source": "Hacker News",
+   "points": 346,
+   "comments": 90
+  },
+  {
+   "no": 14,
    "score": 8,
    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
    "hn_url": "https://news.ycombinator.com/item?id=50784182",
    "source": "Hacker News",
-   "points": 335,
-   "comments": 192
-  },
-  {
-   "no": 14,
-   "score": 6,
-   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-   "hn_url": "https://news.ycombinator.com/item?id=50780294",
-   "source": "Hacker News",
-   "points": 109,
-   "comments": 35
+   "points": 344,
+   "comments": 196
   },
   {
    "no": 15,
+   "score": 8,
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "hn_url": "https://news.ycombinator.com/item?id=50787397",
+   "source": "Hacker News",
+   "points": 287,
+   "comments": 281
+  },
+  {
+   "no": 16,
    "score": 6,
    "title": "StudyBolt – Every AI study tool combined into one platform",
    "url": "https://studybolt.ai/",
    "hn_url": "https://news.ycombinator.com/item?id=50787683",
    "source": "Hacker News",
-   "points": 101,
+   "points": 102,
    "comments": 0
   }
  ]
