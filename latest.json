@@ -1,7 +1,7 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-08 07:48 WIB",
+ "sent": "2026-12-08 17:54 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 7 berita",
@@ -9,7 +9,7 @@
   "Ars Technica: 4 berita",
   "MIT Tech Review: 2 berita",
   "The Decoder: 8 berita",
-  "Hacker News: 6 cerita AI >= 100 poin"
+  "Hacker News: 4 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
@@ -18,7 +18,7 @@
   "baidu/Unlimited-SVG",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-  "google/cellgemma-e4b"
+  "thinkingmachines/Inkling-2-Mini"
  ],
  "items": [
   {
@@ -36,7 +36,7 @@
    "no": 2,
    "score": 6,
    "title": "Cohere updates its open source transcription model, launches a nano version",
-   "title_id": "Cohere memperbarui model transkripsi sumber terbuka miliknya, meluncurkan versi nano",
+   "title_id": "Cohere memperbarui model transkripsi sumber terbuka dan meluncurkan versi nano",
    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
    "source": "TechCrunch",
    "outlets": [
@@ -58,7 +58,7 @@
    "no": 4,
    "score": 5,
    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-   "title_id": "QIZ Security mengumpulkan dana Seri A sebesar $19 juta, menjanjikan enkripsi yang lebih baik di masa kecemasan dunia maya",
+   "title_id": "QIZ Security menggalang dana Seri A sebesar $19 juta, menjanjikan enkripsi yang lebih baik di tengah kekhawatiran dunia maya",
    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
    "source": "TechCrunch",
    "outlets": [
@@ -123,79 +123,58 @@
   {
    "no": 10,
    "score": 3,
-   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-   "title_id": "Iran mengklaim telah menangkap kapal drone AS yang menyelamatkan pilot F-16 di dekat Selat Hormuz",
-   "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-   "source": "Ars Technica",
+   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+   "title_id": "Suno ingin memberi label musik AI dengan upaya manusia, tetapi tidak mau menjelaskan cara mereka mengukur kreativitas",
+   "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+   "source": "The Decoder",
    "outlets": [
-    "Ars Technica"
+    "TechCrunch",
+    "The Decoder"
    ]
   },
   {
    "no": 11,
-   "score": 7,
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "title_id": "Seperti apa matematika AI itu: meninjau algoritma perkalian sub-n-log-n",
-   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50792109",
-   "source": "Hacker News",
-   "points": 235,
-   "comments": 96
-  },
-  {
-   "no": 12,
-   "score": 6,
-   "title": "The Flattening of Culture Enters the A.I. Era",
-   "title_id": "Perataan Budaya Memasuki Era AI",
-   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-   "hn_url": "https://news.ycombinator.com/item?id=50795092",
-   "source": "Hacker News",
-   "points": 151,
-   "comments": 125
-  },
-  {
-   "no": 13,
-   "score": 6,
-   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-   "title_id": "Agen Berdaulat: Jalan Menuju Kehilangan Kendali yang Tidak Dapat Dipulihkan",
-   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-   "hn_url": "https://news.ycombinator.com/item?id=50790538",
-   "source": "Hacker News",
-   "points": 149,
-   "comments": 122
-  },
-  {
-   "no": 14,
-   "score": 6,
+   "score": 9,
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "title_id": "Tanya HN: Apakah \"Keterampilan\" AI Tidak Relevan?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "hn_url": "https://news.ycombinator.com/item?id=50796504",
    "source": "Hacker News",
-   "points": 140,
-   "comments": 130
+   "points": 375,
+   "comments": 338
   },
   {
-   "no": 15,
+   "no": 12,
+   "score": 6,
+   "title": "The Flattening of Culture Enters the A.I. Era",
+   "title_id": "Perataan Budaya Memasuki Era Kecerdasan Buatan",
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "hn_url": "https://news.ycombinator.com/item?id=50795092",
+   "source": "Hacker News",
+   "points": 164,
+   "comments": 132
+  },
+  {
+   "no": 13,
+   "score": 6,
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "title_id": "Neural Deformable Optimizer: pemecah iteratif yang dipelajari untuk simulasi kain",
+   "url": "https://zhoujingyu.com/nedo/",
+   "hn_url": "https://news.ycombinator.com/item?id=50803387",
+   "source": "Hacker News",
+   "points": 125,
+   "comments": 14
+  },
+  {
+   "no": 14,
    "score": 6,
    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
    "title_id": "Sekolah-Sekolah di New York City Menonaktifkan Fitur AI di Google Search: 'Kami Mengambil Sikap'",
    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
    "hn_url": "https://news.ycombinator.com/item?id=50798847",
    "source": "Hacker News",
-   "points": 111,
-   "comments": 73
-  },
-  {
-   "no": 16,
-   "score": 6,
-   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-   "title_id": "Maxwell membuat DeepSeek-v4.1-Flash di B200s lebih cepat daripada GB300s yang sebanding",
-   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-   "hn_url": "https://news.ycombinator.com/item?id=50792703",
-   "source": "Hacker News",
-   "points": 106,
-   "comments": 34
+   "points": 117,
+   "comments": 77
   }
  ]
 }
