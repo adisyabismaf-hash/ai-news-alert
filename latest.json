@@ -1,41 +1,43 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-07 15:04 WIB",
+ "sent": "2026-12-08 07:48 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 4 berita",
+  "TechCrunch: 7 berita",
   "The Verge: 2 berita",
-  "Ars Technica: 0 berita",
-  "MIT Tech Review: 0 berita",
-  "The Decoder: 7 berita",
+  "Ars Technica: 4 berita",
+  "MIT Tech Review: 2 berita",
+  "The Decoder: 8 berita",
   "Hacker News: 6 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
-  "Amazon-FMR/Ergo",
   "unsloth/Qwen4-35B-A3B-GGUF",
+  "Amazon-FMR/Ergo",
   "baidu/Unlimited-SVG",
-  "thinkingmachines/Inkling-2-Mini",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "google/cellgemma-e4b"
  ],
  "items": [
   {
    "no": 1,
-   "score": 7,
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "source": "TechCrunch",
+   "score": 6,
+   "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+   "title_id": "Semakin banyak perusahaan AS yang menyalahkan AI atas PHK, meskipun kondisi ekonomi tetap menjadi pendorong utama",
+   "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 2,
-   "score": 4,
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "score": 6,
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "title_id": "Cohere memperbarui model transkripsi sumber terbuka miliknya, meluncurkan versi nano",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -43,29 +45,32 @@
   },
   {
    "no": 3,
-   "score": 4,
-   "title": "Apple could build an App Store for AI agents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-   "source": "The Verge",
+   "score": 5,
+   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "title_id": "Tidal akan menghapus 29 juta lagu AI yang tidak diinginkan siapa pun",
+   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "source": "Ars Technica",
    "outlets": [
-    "The Verge"
+    "Ars Technica"
    ]
   },
   {
    "no": 4,
-   "score": 3,
-   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-   "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-   "source": "The Decoder",
+   "score": 5,
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "title_id": "QIZ Security mengumpulkan dana Seri A sebesar $19 juta, menjanjikan enkripsi yang lebih baik di masa kecemasan dunia maya",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 5,
-   "score": 2,
-   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "score": 4,
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "title_id": "Instinct dan DoorDash bekerja sama untuk layanan pengantaran yang dikelola agen",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -73,113 +78,124 @@
   },
   {
    "no": 6,
-   "score": 2,
-   "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-   "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 7,
-   "score": 2,
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "score": 4,
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "title_id": "Kesepakatan rahasia Nvidia dengan regulator Beijing membantu laboratorium AI Tiongkok mengejar ketertinggalan",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
    ]
   },
   {
-   "no": 8,
-   "score": 2,
-   "title": "YouTube is demonetizing AI music",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "no": 7,
+   "score": 4,
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "title_id": "Nvidia, Microsoft, dan OpenAI bekerja sama untuk menghubungkan agen AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
    "source": "The Verge",
    "outlets": [
     "The Verge"
    ]
   },
   {
-   "no": 9,
-   "score": 2,
-   "title": "Less news coverage pushed Claude users to seek more voting guidance",
-   "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+   "no": 8,
+   "score": 4,
+   "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+   "title_id": "Pembangun Burj Khalifa bertaruh pada agen AI dan memperingatkan para laboratorium bahwa mereka akan menghadapi gugatan hukum jika tidak dapat mengendalikan model mereka",
+   "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
+   ]
+  },
+  {
+   "no": 9,
+   "score": 4,
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "title_id": "Tesla, SpaceX batalkan merger karena perbedaan pendapat terkait valuasi",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
    ]
   },
   {
    "no": 10,
-   "score": 2,
-   "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-   "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-   "source": "The Decoder",
+   "score": 3,
+   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+   "title_id": "Iran mengklaim telah menangkap kapal drone AS yang menyelamatkan pilot F-16 di dekat Selat Hormuz",
+   "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+   "source": "Ars Technica",
    "outlets": [
-    "The Decoder"
+    "Ars Technica"
    ]
   },
   {
    "no": 11,
-   "score": 10,
-   "title": "LLM UI smells and how to avoid them",
-   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "hn_url": "https://news.ycombinator.com/item?id=50783703",
+   "score": 7,
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "title_id": "Seperti apa matematika AI itu: meninjau algoritma perkalian sub-n-log-n",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50792109",
    "source": "Hacker News",
-   "points": 916,
-   "comments": 301
+   "points": 235,
+   "comments": 96
   },
   {
    "no": 12,
-   "score": 10,
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "hn_url": "https://news.ycombinator.com/item?id=50787332",
+   "score": 6,
+   "title": "The Flattening of Culture Enters the A.I. Era",
+   "title_id": "Perataan Budaya Memasuki Era AI",
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "hn_url": "https://news.ycombinator.com/item?id=50795092",
    "source": "Hacker News",
-   "points": 622,
-   "comments": 351
+   "points": 151,
+   "comments": 125
   },
   {
    "no": 13,
-   "score": 8,
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "url": "https://twitter.com/game00dev/status/2129709935953076495",
-   "hn_url": "https://news.ycombinator.com/item?id=50788769",
+   "score": 6,
+   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "title_id": "Agen Berdaulat: Jalan Menuju Kehilangan Kendali yang Tidak Dapat Dipulihkan",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "hn_url": "https://news.ycombinator.com/item?id=50790538",
    "source": "Hacker News",
-   "points": 346,
-   "comments": 90
+   "points": 149,
+   "comments": 122
   },
   {
    "no": 14,
-   "score": 8,
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "hn_url": "https://news.ycombinator.com/item?id=50784182",
+   "score": 6,
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "title_id": "Tanya HN: Apakah \"Keterampilan\" AI Tidak Relevan?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "hn_url": "https://news.ycombinator.com/item?id=50796504",
    "source": "Hacker News",
-   "points": 344,
-   "comments": 196
+   "points": 140,
+   "comments": 130
   },
   {
    "no": 15,
-   "score": 8,
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "hn_url": "https://news.ycombinator.com/item?id=50787397",
+   "score": 6,
+   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "title_id": "Sekolah-Sekolah di New York City Menonaktifkan Fitur AI di Google Search: 'Kami Mengambil Sikap'",
+   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "hn_url": "https://news.ycombinator.com/item?id=50798847",
    "source": "Hacker News",
-   "points": 287,
-   "comments": 281
+   "points": 111,
+   "comments": 73
   },
   {
    "no": 16,
    "score": 6,
-   "title": "StudyBolt – Every AI study tool combined into one platform",
-   "url": "https://studybolt.ai/",
-   "hn_url": "https://news.ycombinator.com/item?id=50787683",
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "title_id": "Maxwell membuat DeepSeek-v4.1-Flash di B200s lebih cepat daripada GB300s yang sebanding",
+   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "hn_url": "https://news.ycombinator.com/item?id=50792703",
    "source": "Hacker News",
-   "points": 102,
-   "comments": 0
+   "points": 106,
+   "comments": 34
   }
  ]
 }
