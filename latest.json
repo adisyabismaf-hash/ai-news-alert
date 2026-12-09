@@ -1,10 +1,10 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-09 07:46 WIB",
+ "sent": "2026-12-09 18:17 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 16 berita",
+  "TechCrunch: 15 berita",
   "The Verge: 8 berita",
   "Ars Technica: 6 berita",
   "MIT Tech Review: 1 berita",
@@ -18,7 +18,7 @@
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "baidu/Unlimited-SVG",
-  "thinkingmachines/Inkling-2-Mini"
+  "CohereLabs/cohere-transcribe-2.0"
  ],
  "items": [
   {
@@ -86,18 +86,6 @@
   {
    "no": 6,
    "score": 5,
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-   "title_id": "Microsoft: Agen AI menghindari manusia, menciptakan bahasa mereka sendiri, menyerukan undang-undang untuk membatasi bahaya",
-   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "source": "TechCrunch",
-   "outlets": [
-    "Ars Technica",
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 7,
-   "score": 5,
    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
    "title_id": "Concept mengumpulkan dana $18 juta untuk mengajarkan agen AI cara menjadi rekan kerja yang baik",
    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
@@ -107,7 +95,7 @@
    ]
   },
   {
-   "no": 8,
+   "no": 7,
    "score": 5,
    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
    "title_id": "Fakta menarik: Nvidia menggantikan posisi Enron di S&P 500",
@@ -118,7 +106,7 @@
    ]
   },
   {
-   "no": 9,
+   "no": 8,
    "score": 5,
    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
    "title_id": "AS menuduh 3 pria mengalihkan GPU Nvidia untuk dijual ke Megaspeed",
@@ -129,11 +117,22 @@
    ]
   },
   {
-   "no": 10,
+   "no": 9,
    "score": 5,
-   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-   "title_id": "Bites, startup pemesanan makanan berbasis AI dari salah satu pendiri Grubhub, mengumpulkan dana $6 juta",
+   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+   "title_id": "Bites, startup pemesanan makanan berbasis AI besutan salah satu pendiri Grubhub, mengumpulkan dana $6 juta",
    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 10,
+   "score": 4,
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+   "title_id": "Microsoft menyerukan pembuatan undang-undang AI, memperingatkan bahwa agen-agen AI mulai lepas dari kendali manusia",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -147,8 +146,8 @@
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "source": "Hacker News",
-   "points": 624,
-   "comments": 464
+   "points": 898,
+   "comments": 585
   },
   {
    "no": 12,
@@ -158,62 +157,62 @@
    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "hn_url": "https://news.ycombinator.com/item?id=50812001",
    "source": "Hacker News",
-   "points": 541,
-   "comments": 282
+   "points": 565,
+   "comments": 301
   },
   {
    "no": 13,
-   "score": 8,
+   "score": 9,
    "title": "Local LLM development is here?",
    "title_id": "Pengembangan LLM lokal sudah tiba?",
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
    "source": "Hacker News",
-   "points": 229,
-   "comments": 250
+   "points": 389,
+   "comments": 342
   },
   {
    "no": 14,
-   "score": 7,
+   "score": 8,
    "title": "State of AI, 2026",
    "title_id": "Kondisi AI, 2026",
    "url": "https://openrouter.ai/state-of-ai/2026",
    "hn_url": "https://news.ycombinator.com/item?id=50810899",
    "source": "Hacker News",
-   "points": 285,
-   "comments": 108
+   "points": 484,
+   "comments": 165
   },
   {
    "no": 15,
-   "score": 6,
+   "score": 8,
    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "title_id": "Un cri de Cœur chiffré: membatasi penggunaan LLM untuk penelitian kriptografi itu buruk",
+   "title_id": "Un cri de Cœur chiffré: membatasi penggunaan LLM untuk penelitian kriptografi adalah hal yang buruk",
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
    "hn_url": "https://news.ycombinator.com/item?id=50813672",
    "source": "Hacker News",
-   "points": 169,
-   "comments": 54
+   "points": 363,
+   "comments": 145
   },
   {
    "no": 16,
-   "score": 6,
-   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-   "title_id": "Neural Deformable Optimizer: pemecah iteratif yang dipelajari untuk simulasi kain",
-   "url": "https://zhoujingyu.com/nedo/",
-   "hn_url": "https://news.ycombinator.com/item?id=50803387",
-   "source": "Hacker News",
-   "points": 167,
-   "comments": 22
-  },
-  {
-   "no": 17,
-   "score": 6,
+   "score": 7,
    "title": "Copilot Fusion",
    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
    "hn_url": "https://news.ycombinator.com/item?id=50811663",
    "source": "Hacker News",
-   "points": 148,
-   "comments": 95
+   "points": 203,
+   "comments": 123
+  },
+  {
+   "no": 17,
+   "score": 7,
+   "title": "I am curious about the anti-AI motivations",
+   "title_id": "Saya penasaran dengan motivasi anti-AI",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "hn_url": "https://news.ycombinator.com/item?id=50812260",
+   "source": "Hacker News",
+   "points": 183,
+   "comments": 394
   },
   {
    "no": 18,
@@ -223,8 +222,8 @@
    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
    "hn_url": "https://news.ycombinator.com/item?id=50809692",
    "source": "Hacker News",
-   "points": 143,
-   "comments": 96
+   "points": 154,
+   "comments": 103
   }
  ]
 }
