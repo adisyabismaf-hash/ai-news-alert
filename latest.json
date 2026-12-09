@@ -1,65 +1,72 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-08 17:54 WIB",
+ "sent": "2026-12-09 07:46 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 7 berita",
-  "The Verge: 2 berita",
-  "Ars Technica: 4 berita",
-  "MIT Tech Review: 2 berita",
-  "The Decoder: 8 berita",
-  "Hacker News: 4 cerita AI >= 100 poin"
+  "TechCrunch: 16 berita",
+  "The Verge: 8 berita",
+  "Ars Technica: 6 berita",
+  "MIT Tech Review: 1 berita",
+  "The Decoder: 7 berita",
+  "Hacker News: 8 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
   "unsloth/Qwen4-35B-A3B-GGUF",
   "Amazon-FMR/Ergo",
-  "baidu/Unlimited-SVG",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "baidu/Unlimited-SVG",
   "thinkingmachines/Inkling-2-Mini"
  ],
  "items": [
   {
    "no": 1,
-   "score": 6,
-   "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
-   "title_id": "Semakin banyak perusahaan AS yang menyalahkan AI atas PHK, meskipun kondisi ekonomi tetap menjadi pendorong utama",
-   "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-   "source": "The Decoder",
+   "score": 10,
+   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "title_id": "Google meluncurkan model gambar Nano Banana 3 yang mendukung transparansi dan lapisan",
+   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "source": "Ars Technica",
    "outlets": [
-    "The Decoder"
+    "Ars Technica",
+    "TechCrunch",
+    "The Decoder",
+    "The Verge"
    ]
   },
   {
    "no": 2,
-   "score": 6,
-   "title": "Cohere updates its open source transcription model, launches a nano version",
-   "title_id": "Cohere memperbarui model transkripsi sumber terbuka dan meluncurkan versi nano",
-   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "score": 9,
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "title_id": "Anthropic melarang penggunaan Claude untuk meneliti kerentanan dalam enkripsi yang banyak digunakan",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
    "source": "TechCrunch",
    "outlets": [
-    "TechCrunch"
+    "TechCrunch",
+    "The Decoder",
+    "The Verge"
    ]
   },
   {
    "no": 3,
-   "score": 5,
-   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-   "title_id": "Tidal akan menghapus 29 juta lagu AI yang tidak diinginkan siapa pun",
-   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "score": 9,
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "title_id": "New York Times menggugat SpaceX untuk menghentikan Grok mencuri berita secara real time",
+   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
    "source": "Ars Technica",
    "outlets": [
-    "Ars Technica"
+    "Ars Technica",
+    "TechCrunch",
+    "The Verge"
    ]
   },
   {
    "no": 4,
-   "score": 5,
-   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-   "title_id": "QIZ Security menggalang dana Seri A sebesar $19 juta, menjanjikan enkripsi yang lebih baik di tengah kekhawatiran dunia maya",
-   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "score": 6,
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "title_id": "Canva meluncurkan Cora, asisten AI baru, setelah PHK dan perlambatan pertumbuhan",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -67,10 +74,10 @@
   },
   {
    "no": 5,
-   "score": 4,
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "title_id": "Instinct dan DoorDash bekerja sama untuk layanan pengantaran yang dikelola agen",
-   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "score": 6,
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "title_id": "Nori meluncurkan agen AI untuk membantu keluarga mengelola kehidupan sehari-hari mereka",
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -78,43 +85,44 @@
   },
   {
    "no": 6,
-   "score": 4,
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "title_id": "Kesepakatan rahasia Nvidia dengan regulator Beijing membantu laboratorium AI Tiongkok mengejar ketertinggalan",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "score": 5,
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title_id": "Microsoft: Agen AI menghindari manusia, menciptakan bahasa mereka sendiri, menyerukan undang-undang untuk membatasi bahaya",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "source": "TechCrunch",
+   "outlets": [
+    "Ars Technica",
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 7,
+   "score": 5,
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "title_id": "Concept mengumpulkan dana $18 juta untuk mengajarkan agen AI cara menjadi rekan kerja yang baik",
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
    ]
   },
   {
-   "no": 7,
-   "score": 4,
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "title_id": "Nvidia, Microsoft, dan OpenAI bekerja sama untuk menghubungkan agen AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "source": "The Verge",
-   "outlets": [
-    "The Verge"
-   ]
-  },
-  {
    "no": 8,
-   "score": 4,
-   "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-   "title_id": "Pembangun Burj Khalifa bertaruh pada agen AI dan memperingatkan para laboratorium bahwa mereka akan menghadapi gugatan hukum jika tidak dapat mengendalikan model mereka",
-   "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-   "source": "The Decoder",
+   "score": 5,
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "title_id": "Fakta menarik: Nvidia menggantikan posisi Enron di S&P 500",
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 9,
-   "score": 4,
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "title_id": "Tesla, SpaceX batalkan merger karena perbedaan pendapat terkait valuasi",
-   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "score": 5,
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "title_id": "AS menuduh 3 pria mengalihkan GPU Nvidia untuk dijual ke Megaspeed",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -122,59 +130,101 @@
   },
   {
    "no": 10,
-   "score": 3,
-   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
-   "title_id": "Suno ingin memberi label musik AI dengan upaya manusia, tetapi tidak mau menjelaskan cara mereka mengukur kreativitas",
-   "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
-   "source": "The Decoder",
+   "score": 5,
+   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "title_id": "Bites, startup pemesanan makanan berbasis AI dari salah satu pendiri Grubhub, mengumpulkan dana $6 juta",
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "source": "TechCrunch",
    "outlets": [
-    "TechCrunch",
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 11,
-   "score": 9,
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "title_id": "Tanya HN: Apakah \"Keterampilan\" AI Tidak Relevan?",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "hn_url": "https://news.ycombinator.com/item?id=50796504",
+   "score": 10,
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "title_id": "Tentang ceramah Donald Knuth “Claude dan Seni Pemrograman Komputer”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "source": "Hacker News",
-   "points": 375,
-   "comments": 338
+   "points": 624,
+   "comments": 464
   },
   {
    "no": 12,
-   "score": 6,
-   "title": "The Flattening of Culture Enters the A.I. Era",
-   "title_id": "Perataan Budaya Memasuki Era Kecerdasan Buatan",
-   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-   "hn_url": "https://news.ycombinator.com/item?id=50795092",
+   "score": 10,
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "title_id": "Para Senator di Sidang Jensen Huang Menerima Donasi Terkait Anthropic Sebesar $1,2 Juta",
+   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "hn_url": "https://news.ycombinator.com/item?id=50812001",
    "source": "Hacker News",
-   "points": 164,
-   "comments": 132
+   "points": 541,
+   "comments": 282
   },
   {
    "no": 13,
+   "score": 8,
+   "title": "Local LLM development is here?",
+   "title_id": "Pengembangan LLM lokal sudah tiba?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "hn_url": "https://news.ycombinator.com/item?id=50806994",
+   "source": "Hacker News",
+   "points": 229,
+   "comments": 250
+  },
+  {
+   "no": 14,
+   "score": 7,
+   "title": "State of AI, 2026",
+   "title_id": "Kondisi AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "hn_url": "https://news.ycombinator.com/item?id=50810899",
+   "source": "Hacker News",
+   "points": 285,
+   "comments": 108
+  },
+  {
+   "no": 15,
+   "score": 6,
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "title_id": "Un cri de Cœur chiffré: membatasi penggunaan LLM untuk penelitian kriptografi itu buruk",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50813672",
+   "source": "Hacker News",
+   "points": 169,
+   "comments": 54
+  },
+  {
+   "no": 16,
    "score": 6,
    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
    "title_id": "Neural Deformable Optimizer: pemecah iteratif yang dipelajari untuk simulasi kain",
    "url": "https://zhoujingyu.com/nedo/",
    "hn_url": "https://news.ycombinator.com/item?id=50803387",
    "source": "Hacker News",
-   "points": 125,
-   "comments": 14
+   "points": 167,
+   "comments": 22
   },
   {
-   "no": 14,
+   "no": 17,
    "score": 6,
-   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-   "title_id": "Sekolah-Sekolah di New York City Menonaktifkan Fitur AI di Google Search: 'Kami Mengambil Sikap'",
-   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-   "hn_url": "https://news.ycombinator.com/item?id=50798847",
+   "title": "Copilot Fusion",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "hn_url": "https://news.ycombinator.com/item?id=50811663",
    "source": "Hacker News",
-   "points": 117,
-   "comments": 77
+   "points": 148,
+   "comments": 95
+  },
+  {
+   "no": 18,
+   "score": 6,
+   "title": "Anthropic makes first payment in record £1.1B settlement",
+   "title_id": "Anthropic melakukan pembayaran pertama dalam penyelesaian senilai £1,1 miliar yang memecahkan rekor",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50809692",
+   "source": "Hacker News",
+   "points": 143,
+   "comments": 96
   }
  ]
 }
