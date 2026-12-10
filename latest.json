@@ -1,35 +1,34 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-09 18:17 WIB",
+ "sent": "2026-12-10 21:27 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 15 berita",
-  "The Verge: 8 berita",
-  "Ars Technica: 6 berita",
+  "TechCrunch: 16 berita",
+  "The Verge: 5 berita",
+  "Ars Technica: 1 berita",
   "MIT Tech Review: 1 berita",
-  "The Decoder: 7 berita",
-  "Hacker News: 8 cerita AI >= 100 poin"
+  "The Decoder: 9 berita",
+  "Hacker News: 9 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
   "unsloth/Qwen4-35B-A3B-GGUF",
-  "Amazon-FMR/Ergo",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "baidu/Unlimited-SVG",
+  "Amazon-FMR/Ergo",
   "CohereLabs/cohere-transcribe-2.0"
  ],
  "items": [
   {
    "no": 1,
-   "score": 10,
-   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "title_id": "Google meluncurkan model gambar Nano Banana 3 yang mendukung transparansi dan lapisan",
-   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-   "source": "Ars Technica",
+   "score": 9,
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "title_id": "Google meluncurkan Gemini Mini, asisten imut seperti Dots dan Muse yang dirancang untuk membantu Anda bekerja",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch",
    "outlets": [
-    "Ars Technica",
     "TechCrunch",
     "The Decoder",
     "The Verge"
@@ -37,36 +36,32 @@
   },
   {
    "no": 2,
-   "score": 9,
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "title_id": "Anthropic melarang penggunaan Claude untuk meneliti kerentanan dalam enkripsi yang banyak digunakan",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "score": 7,
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "title_id": "World Mechanics diluncurkan dengan dana $30 juta untuk meneliti AI yang menjadi tenaga penggerak robot",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
    "source": "TechCrunch",
    "outlets": [
-    "TechCrunch",
-    "The Decoder",
-    "The Verge"
+    "TechCrunch"
    ]
   },
   {
    "no": 3,
-   "score": 9,
-   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-   "title_id": "New York Times menggugat SpaceX untuk menghentikan Grok mencuri berita secara real time",
-   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-   "source": "Ars Technica",
+   "score": 6,
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "title_id": "Mantan kepala produk di X meluncurkan startup infrastruktur kepercayaan bernama Foil",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source": "TechCrunch",
    "outlets": [
-    "Ars Technica",
-    "TechCrunch",
-    "The Verge"
+    "TechCrunch"
    ]
   },
   {
    "no": 4,
-   "score": 6,
-   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "title_id": "Canva meluncurkan Cora, asisten AI baru, setelah PHK dan perlambatan pertumbuhan",
-   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "score": 5,
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "title_id": "Alumni Palantir mencapai valuasi $1,35 miliar dengan bertaruh pada apa yang luput dari perhatian alat pengodean AI",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -74,10 +69,10 @@
   },
   {
    "no": 5,
-   "score": 6,
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "title_id": "Nori meluncurkan agen AI untuk membantu keluarga mengelola kehidupan sehari-hari mereka",
-   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "score": 5,
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "title_id": "Startup penemuan obat berbasis AI, Valkai, mencapai valuasi $1,5 miliar setelah mendapatkan pendanaan dari Sequoia, Index, a16z",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -86,9 +81,9 @@
   {
    "no": 6,
    "score": 5,
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "title_id": "Concept mengumpulkan dana $18 juta untuk mengajarkan agen AI cara menjadi rekan kerja yang baik",
-   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "title_id": "Nvidia telah menurunkan gaji CEO Jensen Huang menjadi $1",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -97,9 +92,9 @@
   {
    "no": 7,
    "score": 5,
-   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-   "title_id": "Fakta menarik: Nvidia menggantikan posisi Enron di S&P 500",
-   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "title_id": "Pendiri yang menjual Fig kepada Amazon mengumpulkan dana $41 juta untuk menghadirkan pengodean vibe ke dunia bisnis",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -108,9 +103,9 @@
   {
    "no": 8,
    "score": 5,
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "title_id": "AS menuduh 3 pria mengalihkan GPU Nvidia untuk dijual ke Megaspeed",
-   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "title_id": "AgentPhone mengumpulkan dana $4,5 juta untuk memberikan nomor telepon sendiri kepada agen AI",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -118,10 +113,10 @@
   },
   {
    "no": 9,
-   "score": 5,
-   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-   "title_id": "Bites, startup pemesanan makanan berbasis AI besutan salah satu pendiri Grubhub, mengumpulkan dana $6 juta",
-   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "score": 4,
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "title_id": "Nvidia baru saja mengeluarkan sejumlah peringatan baru tentang masalah dalam bisnisnya",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -130,100 +125,100 @@
   {
    "no": 10,
    "score": 4,
-   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-   "title_id": "Microsoft menyerukan pembuatan undang-undang AI, memperingatkan bahwa agen-agen AI mulai lepas dari kendali manusia",
-   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "source": "TechCrunch",
+   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "title_id": "Teks yang dibuka menunjukkan dugaan peran Alice Huang dalam menyelundupkan chip Nvidia ke Tiongkok",
+   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "source": "Ars Technica",
    "outlets": [
-    "TechCrunch"
+    "Ars Technica"
    ]
   },
   {
    "no": 11,
-   "score": 10,
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "title_id": "Tentang ceramah Donald Knuth “Claude dan Seni Pemrograman Komputer”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "hn_url": "https://news.ycombinator.com/item?id=50809071",
+   "score": 9,
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "title_id": "Theta – Model dasar yang dilatih langsung pada bobot jaringan saraf",
+   "url": "https://weightspacelabs.ai/theta/",
+   "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "source": "Hacker News",
-   "points": 898,
-   "comments": 585
+   "points": 574,
+   "comments": 185
   },
   {
    "no": 12,
-   "score": 10,
-   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-   "title_id": "Para Senator di Sidang Jensen Huang Menerima Donasi Terkait Anthropic Sebesar $1,2 Juta",
-   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "hn_url": "https://news.ycombinator.com/item?id=50812001",
+   "score": 9,
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "title_id": "RUU untuk mengatur pengawasan federal terhadap AI mutakhir [pdf]",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "hn_url": "https://news.ycombinator.com/item?id=50833479",
    "source": "Hacker News",
-   "points": 565,
-   "comments": 301
+   "points": 388,
+   "comments": 281
   },
   {
    "no": 13,
-   "score": 9,
-   "title": "Local LLM development is here?",
-   "title_id": "Pengembangan LLM lokal sudah tiba?",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "hn_url": "https://news.ycombinator.com/item?id=50806994",
+   "score": 8,
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "title_id": "Kimi K3.1 Pro memiliki performa yang sebanding dengan Claude Mythos 5 di cyber range baru kami",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "hn_url": "https://news.ycombinator.com/item?id=50826435",
    "source": "Hacker News",
-   "points": 389,
-   "comments": 342
+   "points": 435,
+   "comments": 146
   },
   {
    "no": 14,
    "score": 8,
-   "title": "State of AI, 2026",
-   "title_id": "Kondisi AI, 2026",
-   "url": "https://openrouter.ai/state-of-ai/2026",
-   "hn_url": "https://news.ycombinator.com/item?id=50810899",
+   "title": "How much water and electricity does AI use?",
+   "title_id": "Berapa banyak air dan listrik yang digunakan AI?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "hn_url": "https://news.ycombinator.com/item?id=50828791",
    "source": "Hacker News",
-   "points": 484,
-   "comments": 165
+   "points": 249,
+   "comments": 265
   },
   {
    "no": 15,
-   "score": 8,
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "title_id": "Un cri de Cœur chiffré: membatasi penggunaan LLM untuk penelitian kriptografi adalah hal yang buruk",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50813672",
+   "score": 7,
+   "title": "Anthropic tries to block Claude from being used to crack security systems",
+   "title_id": "Anthropic berupaya mencegah Claude digunakan untuk membobol sistem keamanan",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "hn_url": "https://news.ycombinator.com/item?id=50825328",
    "source": "Hacker News",
-   "points": 363,
-   "comments": 145
+   "points": 232,
+   "comments": 199
   },
   {
    "no": 16,
-   "score": 7,
-   "title": "Copilot Fusion",
-   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "hn_url": "https://news.ycombinator.com/item?id=50811663",
+   "score": 6,
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "title_id": "Anthropic mengumumkan Explore, toko aplikasi artefak Claude",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "hn_url": "https://news.ycombinator.com/item?id=50829443",
    "source": "Hacker News",
-   "points": 203,
-   "comments": 123
+   "points": 151,
+   "comments": 103
   },
   {
    "no": 17,
-   "score": 7,
-   "title": "I am curious about the anti-AI motivations",
-   "title_id": "Saya penasaran dengan motivasi anti-AI",
-   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-   "hn_url": "https://news.ycombinator.com/item?id=50812260",
+   "score": 6,
+   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+   "title_id": "Nvidia Baru Saja Memberikan Sejumlah Peringatan Baru Tentang Masalah-Masalah dalam Bisnisnya",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "hn_url": "https://news.ycombinator.com/item?id=50831621",
    "source": "Hacker News",
-   "points": 183,
-   "comments": 394
+   "points": 145,
+   "comments": 65
   },
   {
    "no": 18,
    "score": 6,
-   "title": "Anthropic makes first payment in record £1.1B settlement",
-   "title_id": "Anthropic melakukan pembayaran pertama dalam penyelesaian senilai £1,1 miliar yang memecahkan rekor",
-   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50809692",
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "source": "Hacker News",
-   "points": 154,
-   "comments": 103
+   "points": 144,
+   "comments": 29
   }
  ]
 }
