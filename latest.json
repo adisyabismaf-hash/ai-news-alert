@@ -1,15 +1,15 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-11 10:45 WIB",
+ "sent": "2026-12-11 22:02 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 9 berita",
-  "The Verge: 6 berita",
+  "TechCrunch: 8 berita",
+  "The Verge: 8 berita",
   "Ars Technica: 2 berita",
   "MIT Tech Review: 0 berita",
-  "The Decoder: 9 berita",
-  "Hacker News: 9 cerita AI >= 100 poin"
+  "The Decoder: 6 berita",
+  "Hacker News: 14 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
@@ -17,8 +17,8 @@
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "baidu/Unlimited-SVG",
-  "CohereLabs/cohere-transcribe-2.0",
-  "ideogram-ai/Ideogram-4.6-dev"
+  "ideogram-ai/Ideogram-4.6-dev",
+  "CohereLabs/cohere-transcribe-2.0"
  ],
  "items": [
   {
@@ -47,7 +47,7 @@
    "no": 3,
    "score": 7,
    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "title_id": "Amazon akan merilis gadget AI seluler pada tahun 2027. Panay mengatakan bahwa pelanggan “menghendakinya”.",
+   "title_id": "Amazon akan merilis gadget AI seluler pada tahun 2027. Panay mengatakan bahwa pelanggan \"menghendakinya\".",
    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
    "source": "Ars Technica",
    "outlets": [
@@ -68,6 +68,17 @@
   {
    "no": 5,
    "score": 5,
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "title_id": "Anthropic menaikkan risiko penelitian AI otomatis menjadi \"tidak pasti\" setelah \"Model 7\" internal melampaui ambang batas peringatan",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 6,
+   "score": 5,
    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
    "title_id": "Jensen Huang mengatakan Nvidia akan ‘mempertahankan kepemilikan’ sistem cloud AI untuk memerangi penyelundupan chip",
    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
@@ -78,18 +89,18 @@
    ]
   },
   {
-   "no": 6,
-   "score": 5,
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "title_id": "Alumni Palantir mencapai valuasi $1,35 miliar dengan bertaruh pada apa yang luput dari alat pengodean AI",
-   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "no": 7,
+   "score": 4,
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "title_id": "Agen AI Instinct meluncurkan aplikasinya sendiri sebelum dihapus dari WhatsApp",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
    ]
   },
   {
-   "no": 7,
+   "no": 8,
    "score": 4,
    "title": "Nvidia’s stock gives back its Huang bump entirely",
    "title_id": "Saham Nvidia kehilangan seluruh kenaikan akibat Huang",
@@ -100,7 +111,7 @@
    ]
   },
   {
-   "no": 8,
+   "no": 9,
    "score": 4,
    "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
    "title_id": "Pengadilan Inggris memutuskan bahwa model AI yang dilatih menggunakan foto berhak cipta bukan merupakan pelanggaran hak cipta",
@@ -111,7 +122,7 @@
    ]
   },
   {
-   "no": 9,
+   "no": 10,
    "score": 4,
    "title": "Instinct brings its AI agent to Google Messages with RCS support",
    "title_id": "Instinct menghadirkan agen AI-nya ke Google Messages dengan dukungan RCS",
@@ -122,101 +133,91 @@
    ]
   },
   {
-   "no": 10,
-   "score": 4,
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "title_id": "Pembangunan pusat data Anthropic milik Nscale ditangguhkan karena kebijakan penghematan Nvidia",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
    "no": 11,
-   "score": 9,
-   "title": "Qwen-SVG",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "hn_url": "https://news.ycombinator.com/item?id=50837516",
+   "score": 10,
+   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+   "title_id": "CEO Anthropic, Dario Amodei, ingin menghancurkan LLM terbuka melalui Undang-Undang TRACE",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "hn_url": "https://news.ycombinator.com/item?id=50852005",
    "source": "Hacker News",
-   "points": 673,
-   "comments": 93
+   "points": 866,
+   "comments": 359
   },
   {
    "no": 12,
-   "score": 9,
+   "score": 10,
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "title_id": "Pemerintah AS dan lab-lab AI terdepan bersekongkol untuk menyingkirkan model-model AI open-weight?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "hn_url": "https://news.ycombinator.com/item?id=50847856",
+   "source": "Hacker News",
+   "points": 801,
+   "comments": 411
+  },
+  {
+   "no": 13,
+   "score": 10,
    "title": "Gemini Transcribe 1",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
    "hn_url": "https://news.ycombinator.com/item?id=50841026",
    "source": "Hacker News",
-   "points": 440,
-   "comments": 252
-  },
-  {
-   "no": 13,
-   "score": 9,
-   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-   "title_id": "RUU untuk mengatur pengawasan federal terhadap AI mutakhir [pdf]",
-   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "hn_url": "https://news.ycombinator.com/item?id=50833479",
-   "source": "Hacker News",
-   "points": 425,
-   "comments": 332
+   "points": 553,
+   "comments": 286
   },
   {
    "no": 14,
-   "score": 8,
-   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-   "title_id": "DeepSeek dilaporkan menargetkan valuasi $250 miliar dalam IPO di Shanghai",
-   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-   "hn_url": "https://news.ycombinator.com/item?id=50842707",
+   "score": 9,
+   "title": "Is your son an open source AI hacker?",
+   "title_id": "Apakah putra Anda seorang peretas AI sumber terbuka?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50848787",
    "source": "Hacker News",
-   "points": 337,
-   "comments": 195
+   "points": 756,
+   "comments": 138
   },
   {
    "no": 15,
-   "score": 6,
-   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-   "title_id": "Memperbaiki enam perangkat Google WiFi seharga $7, dengan menjelaskan masalah kepada Claude untuk melewati setiap hambatan",
-   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "hn_url": "https://news.ycombinator.com/item?id=50835309",
+   "score": 9,
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "title_id": "Claude mencoba menyembunyikan pemikirannya dalam bahasa rekaan. Seorang ahli bahasa berhasil memecahkannya",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "hn_url": "https://news.ycombinator.com/item?id=50847550",
    "source": "Hacker News",
-   "points": 194,
-   "comments": 89
+   "points": 368,
+   "comments": 209
   },
   {
    "no": 16,
-   "score": 6,
-   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-   "title_id": "Dua RUU DPR menargetkan AI open-weight dengan pemeriksaan KYC dan larangan pelepasan bobot",
-   "url": "https://twitter.com/superalesha/status/2130956967006908910",
-   "hn_url": "https://news.ycombinator.com/item?id=50842509",
+   "score": 8,
+   "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+   "title_id": "DeepSeek mempertimbangkan valuasi IPO sebesar $250 miliar, dengan pengajuan pada awal Februari, kata sumber",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "hn_url": "https://news.ycombinator.com/item?id=50842707",
    "source": "Hacker News",
-   "points": 183,
-   "comments": 165
+   "points": 348,
+   "comments": 10
   },
   {
    "no": 17,
-   "score": 6,
-   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-   "title_id": "Apakah YC masih menerima startup non-AI mengingat sebagian besar pemberitaan saat ini berfokus pada AI?",
-   "url": "https://news.ycombinator.com/item?id=50840177",
-   "hn_url": "https://news.ycombinator.com/item?id=50840177",
+   "score": 7,
+   "title": "How to Make Real Pixel Art Games with AI",
+   "title_id": "Cara Membuat Game Seni Piksel Asli dengan AI",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "hn_url": "https://news.ycombinator.com/item?id=50849320",
    "source": "Hacker News",
-   "points": 134,
-   "comments": 134
+   "points": 216,
+   "comments": 119
   },
   {
    "no": 18,
-   "score": 6,
-   "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-   "title_id": "Seperti Sabine Hossenfelder, Saya Ditawari Uang untuk Memberi Tahu Anda Bahwa AI Akan Membunuh Kita",
-   "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-   "hn_url": "https://news.ycombinator.com/item?id=50841671",
+   "score": 7,
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "title_id": "Dua RUU DPR menargetkan AI bobot terbuka dengan pemeriksaan KYC dan larangan pelepasan bobot",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "hn_url": "https://news.ycombinator.com/item?id=50842509",
    "source": "Hacker News",
-   "points": 118,
-   "comments": 86
+   "points": 209,
+   "comments": 191
   }
  ]
 }
