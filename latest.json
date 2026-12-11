@@ -1,13 +1,13 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-10 21:27 WIB",
+ "sent": "2026-12-11 10:45 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 16 berita",
-  "The Verge: 5 berita",
-  "Ars Technica: 1 berita",
-  "MIT Tech Review: 1 berita",
+  "TechCrunch: 9 berita",
+  "The Verge: 6 berita",
+  "Ars Technica: 2 berita",
+  "MIT Tech Review: 0 berita",
   "The Decoder: 9 berita",
   "Hacker News: 9 cerita AI >= 100 poin"
  ],
@@ -17,50 +17,71 @@
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "baidu/Unlimited-SVG",
-  "Amazon-FMR/Ergo",
-  "CohereLabs/cohere-transcribe-2.0"
+  "CohereLabs/cohere-transcribe-2.0",
+  "ideogram-ai/Ideogram-4.6-dev"
  ],
  "items": [
   {
    "no": 1,
-   "score": 9,
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "title_id": "Google meluncurkan Gemini Mini, asisten imut seperti Dots dan Muse yang dirancang untuk membantu Anda bekerja",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "source": "TechCrunch",
+   "score": 7,
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "title_id": "Google merilis Gemini Transcribe 1 dan Gemini Transcribe Live 1 dengan harga lebih murah dan lebih sedikit kesalahan",
+   "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch",
-    "The Decoder",
-    "The Verge"
+    "The Decoder"
    ]
   },
   {
    "no": 2,
    "score": 7,
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "title_id": "World Mechanics diluncurkan dengan dana $30 juta untuk meneliti AI yang menjadi tenaga penggerak robot",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "source": "TechCrunch",
+   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+   "title_id": "Anthropic secara resmi meluncurkan Claude Duet di lebih dari 150 negara tanpa daftar tunggu",
+   "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 3,
-   "score": 6,
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "title_id": "Mantan kepala produk di X meluncurkan startup infrastruktur kepercayaan bernama Foil",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "source": "TechCrunch",
+   "score": 7,
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "title_id": "Amazon akan merilis gadget AI seluler pada tahun 2027. Panay mengatakan bahwa pelanggan “menghendakinya”.",
+   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "source": "Ars Technica",
    "outlets": [
-    "TechCrunch"
+    "Ars Technica"
    ]
   },
   {
    "no": 4,
+   "score": 7,
+   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+   "title_id": "Black Forest Labs merilis Flung 8B, model bahasa pertamanya yang dibangun dengan teknik pembuatan gambar Flux",
+   "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 5,
+   "score": 5,
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "title_id": "Jensen Huang mengatakan Nvidia akan ‘mempertahankan kepemilikan’ sistem cloud AI untuk memerangi penyelundupan chip",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "source": "The Verge",
+   "outlets": [
+    "TechCrunch",
+    "The Verge"
+   ]
+  },
+  {
+   "no": 6,
    "score": 5,
    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "title_id": "Alumni Palantir mencapai valuasi $1,35 miliar dengan bertaruh pada apa yang luput dari perhatian alat pengodean AI",
+   "title_id": "Alumni Palantir mencapai valuasi $1,35 miliar dengan bertaruh pada apa yang luput dari alat pengodean AI",
    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
    "source": "TechCrunch",
    "outlets": [
@@ -68,33 +89,11 @@
    ]
   },
   {
-   "no": 5,
-   "score": 5,
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "title_id": "Startup penemuan obat berbasis AI, Valkai, mencapai valuasi $1,5 miliar setelah mendapatkan pendanaan dari Sequoia, Index, a16z",
-   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 6,
-   "score": 5,
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "title_id": "Nvidia telah menurunkan gaji CEO Jensen Huang menjadi $1",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
    "no": 7,
-   "score": 5,
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "title_id": "Pendiri yang menjual Fig kepada Amazon mengumpulkan dana $41 juta untuk menghadirkan pengodean vibe ke dunia bisnis",
-   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "score": 4,
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "title_id": "Saham Nvidia kehilangan seluruh kenaikan akibat Huang",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -102,21 +101,21 @@
   },
   {
    "no": 8,
-   "score": 5,
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "title_id": "AgentPhone mengumpulkan dana $4,5 juta untuk memberikan nomor telepon sendiri kepada agen AI",
-   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "source": "TechCrunch",
+   "score": 4,
+   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+   "title_id": "Pengadilan Inggris memutuskan bahwa model AI yang dilatih menggunakan foto berhak cipta bukan merupakan pelanggaran hak cipta",
+   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 9,
    "score": 4,
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "title_id": "Nvidia baru saja mengeluarkan sejumlah peringatan baru tentang masalah dalam bisnisnya",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "title_id": "Instinct menghadirkan agen AI-nya ke Google Messages dengan dukungan RCS",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -125,100 +124,99 @@
   {
    "no": 10,
    "score": 4,
-   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "title_id": "Teks yang dibuka menunjukkan dugaan peran Alice Huang dalam menyelundupkan chip Nvidia ke Tiongkok",
-   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "source": "Ars Technica",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "title_id": "Pembangunan pusat data Anthropic milik Nscale ditangguhkan karena kebijakan penghematan Nvidia",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source": "TechCrunch",
    "outlets": [
-    "Ars Technica"
+    "TechCrunch"
    ]
   },
   {
    "no": 11,
    "score": 9,
-   "title": "Theta – A foundation model trained on neural network weights directly",
-   "title_id": "Theta – Model dasar yang dilatih langsung pada bobot jaringan saraf",
-   "url": "https://weightspacelabs.ai/theta/",
-   "hn_url": "https://news.ycombinator.com/item?id=50823377",
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "source": "Hacker News",
-   "points": 574,
-   "comments": 185
+   "points": 673,
+   "comments": 93
   },
   {
    "no": 12,
+   "score": 9,
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "hn_url": "https://news.ycombinator.com/item?id=50841026",
+   "source": "Hacker News",
+   "points": 440,
+   "comments": 252
+  },
+  {
+   "no": 13,
    "score": 9,
    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
    "title_id": "RUU untuk mengatur pengawasan federal terhadap AI mutakhir [pdf]",
    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
    "hn_url": "https://news.ycombinator.com/item?id=50833479",
    "source": "Hacker News",
-   "points": 388,
-   "comments": 281
-  },
-  {
-   "no": 13,
-   "score": 8,
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "title_id": "Kimi K3.1 Pro memiliki performa yang sebanding dengan Claude Mythos 5 di cyber range baru kami",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "hn_url": "https://news.ycombinator.com/item?id=50826435",
-   "source": "Hacker News",
-   "points": 435,
-   "comments": 146
+   "points": 425,
+   "comments": 332
   },
   {
    "no": 14,
    "score": 8,
-   "title": "How much water and electricity does AI use?",
-   "title_id": "Berapa banyak air dan listrik yang digunakan AI?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "hn_url": "https://news.ycombinator.com/item?id=50828791",
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "title_id": "DeepSeek dilaporkan menargetkan valuasi $250 miliar dalam IPO di Shanghai",
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "hn_url": "https://news.ycombinator.com/item?id=50842707",
    "source": "Hacker News",
-   "points": 249,
-   "comments": 265
+   "points": 337,
+   "comments": 195
   },
   {
    "no": 15,
-   "score": 7,
-   "title": "Anthropic tries to block Claude from being used to crack security systems",
-   "title_id": "Anthropic berupaya mencegah Claude digunakan untuk membobol sistem keamanan",
-   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-   "hn_url": "https://news.ycombinator.com/item?id=50825328",
+   "score": 6,
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "title_id": "Memperbaiki enam perangkat Google WiFi seharga $7, dengan menjelaskan masalah kepada Claude untuk melewati setiap hambatan",
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "hn_url": "https://news.ycombinator.com/item?id=50835309",
    "source": "Hacker News",
-   "points": 232,
-   "comments": 199
+   "points": 194,
+   "comments": 89
   },
   {
    "no": 16,
    "score": 6,
-   "title": "Anthropic announces Explore, a Claude artifacts app store",
-   "title_id": "Anthropic mengumumkan Explore, toko aplikasi artefak Claude",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "hn_url": "https://news.ycombinator.com/item?id=50829443",
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "title_id": "Dua RUU DPR menargetkan AI open-weight dengan pemeriksaan KYC dan larangan pelepasan bobot",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "hn_url": "https://news.ycombinator.com/item?id=50842509",
    "source": "Hacker News",
-   "points": 151,
-   "comments": 103
+   "points": 183,
+   "comments": 165
   },
   {
    "no": 17,
    "score": 6,
-   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-   "title_id": "Nvidia Baru Saja Memberikan Sejumlah Peringatan Baru Tentang Masalah-Masalah dalam Bisnisnya",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "hn_url": "https://news.ycombinator.com/item?id=50831621",
+   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+   "title_id": "Apakah YC masih menerima startup non-AI mengingat sebagian besar pemberitaan saat ini berfokus pada AI?",
+   "url": "https://news.ycombinator.com/item?id=50840177",
+   "hn_url": "https://news.ycombinator.com/item?id=50840177",
    "source": "Hacker News",
-   "points": 145,
-   "comments": 65
+   "points": 134,
+   "comments": 134
   },
   {
    "no": 18,
    "score": 6,
-   "title": "Qwen-SVG",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "hn_url": "https://news.ycombinator.com/item?id=50837516",
+   "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+   "title_id": "Seperti Sabine Hossenfelder, Saya Ditawari Uang untuk Memberi Tahu Anda Bahwa AI Akan Membunuh Kita",
+   "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+   "hn_url": "https://news.ycombinator.com/item?id=50841671",
    "source": "Hacker News",
-   "points": 144,
-   "comments": 29
+   "points": 118,
+   "comments": 86
   }
  ]
 }
