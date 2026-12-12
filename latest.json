@@ -1,43 +1,44 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-11 22:02 WIB",
+ "sent": "2026-12-12 21:45 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 8 berita",
-  "The Verge: 8 berita",
-  "Ars Technica: 2 berita",
-  "MIT Tech Review: 0 berita",
-  "The Decoder: 6 berita",
-  "Hacker News: 14 cerita AI >= 100 poin"
+  "TechCrunch: 5 berita",
+  "The Verge: 4 berita",
+  "Ars Technica: 0 berita",
+  "MIT Tech Review: 1 berita",
+  "The Decoder: 9 berita",
+  "Hacker News: 6 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
+  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "unsloth/Qwen4-35B-A3B-GGUF",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-  "baidu/Unlimited-SVG",
   "ideogram-ai/Ideogram-4.6-dev",
-  "CohereLabs/cohere-transcribe-2.0"
+  "CohereLabs/cohere-transcribe-2.0",
+  "baidu/Unlimited-SVG"
  ],
  "items": [
   {
    "no": 1,
-   "score": 7,
-   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-   "title_id": "Google merilis Gemini Transcribe 1 dan Gemini Transcribe Live 1 dengan harga lebih murah dan lebih sedikit kesalahan",
-   "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "score": 8,
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "title_id": "OpenAI meluncurkan GPT-6.3 Astra dengan pemrosesan audio-video langsung dan mode persisten sepanjang hari",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
    "source": "The Decoder",
    "outlets": [
-    "The Decoder"
+    "The Decoder",
+    "The Verge"
    ]
   },
   {
    "no": 2,
    "score": 7,
-   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-   "title_id": "Anthropic secara resmi meluncurkan Claude Duet di lebih dari 150 negara tanpa daftar tunggu",
-   "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+   "title_id": "Molmo 3 menghadirkan pemahaman spasial 3D sumber terbuka ke model visi ringkas",
+   "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -45,21 +46,21 @@
   },
   {
    "no": 3,
-   "score": 7,
-   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "title_id": "Amazon akan merilis gadget AI seluler pada tahun 2027. Panay mengatakan bahwa pelanggan \"menghendakinya\".",
-   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-   "source": "Ars Technica",
+   "score": 6,
+   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "title_id": "Tim Qwen Alibaba meluncurkan Qwen-SVG, model AI yang menghasilkan gambar, animasi, teks, dan suara sebagai kode",
+   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "source": "The Decoder",
    "outlets": [
-    "Ars Technica"
+    "The Decoder"
    ]
   },
   {
    "no": 4,
-   "score": 7,
-   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-   "title_id": "Black Forest Labs merilis Flung 8B, model bahasa pertamanya yang dibangun dengan teknik pembuatan gambar Flux",
-   "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+   "score": 5,
+   "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+   "title_id": "OpenAI dilaporkan gagal mencapai hampir semua target November, tetapi masih menargetkan IPO pada tahun 2027",
+   "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -68,43 +69,42 @@
   {
    "no": 5,
    "score": 5,
-   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-   "title_id": "Anthropic menaikkan risiko penelitian AI otomatis menjadi \"tidak pasti\" setelah \"Model 7\" internal melampaui ambang batas peringatan",
-   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 6,
-   "score": 5,
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "title_id": "Jensen Huang mengatakan Nvidia akan ‘mempertahankan kepemilikan’ sistem cloud AI untuk memerangi penyelundupan chip",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "source": "The Verge",
-   "outlets": [
-    "TechCrunch",
-    "The Verge"
-   ]
-  },
-  {
-   "no": 7,
-   "score": 4,
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "title_id": "Agen AI Instinct meluncurkan aplikasinya sendiri sebelum dihapus dari WhatsApp",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "title_id": "Startup pompa panas yang terinspirasi SpaceX mengumpulkan dana $320 juta untuk mendinginkan pusat data",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
    ]
   },
   {
-   "no": 8,
+   "no": 6,
    "score": 4,
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
-   "title_id": "Saham Nvidia kehilangan seluruh kenaikan akibat Huang",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+   "title_id": "Uji coba bisnis di dunia nyata menunjukkan bahwa agen AI terkemuka masih belum dapat menghasilkan profit",
+   "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 7,
+   "score": 3,
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "title_id": "SynthID Detector Google sedang memeriksa metadata C2PA sekarang",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 8,
+   "score": 3,
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "title_id": "SpaceX sedang membangun tembok setinggi 64 kaki di sekitar pusat datanya. Apakah ini akan menghentikan keluhan?",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -112,10 +112,10 @@
   },
   {
    "no": 9,
-   "score": 4,
-   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-   "title_id": "Pengadilan Inggris memutuskan bahwa model AI yang dilatih menggunakan foto berhak cipta bukan merupakan pelanggaran hak cipta",
-   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "score": 3,
+   "title": "Midjourney is back with a major V9 update to its AI image generator",
+   "title_id": "Midjourney kembali dengan pembaruan V9 besar-besaran pada generator gambar AI-nya",
+   "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -123,101 +123,79 @@
   },
   {
    "no": 10,
-   "score": 4,
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "title_id": "Instinct menghadirkan agen AI-nya ke Google Messages dengan dukungan RCS",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "source": "TechCrunch",
+   "score": 3,
+   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+   "title_id": "Hampir setiap skenario dalam makalah baru Anthropic berakhir dengan ledakan AI pada tahun 2029",
+   "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 11,
    "score": 10,
-   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-   "title_id": "CEO Anthropic, Dario Amodei, ingin menghancurkan LLM terbuka melalui Undang-Undang TRACE",
-   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "hn_url": "https://news.ycombinator.com/item?id=50852005",
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "hn_url": "https://news.ycombinator.com/item?id=50857431",
    "source": "Hacker News",
-   "points": 866,
-   "comments": 359
+   "points": 1572,
+   "comments": 865
   },
   {
    "no": 12,
-   "score": 10,
-   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "title_id": "Pemerintah AS dan lab-lab AI terdepan bersekongkol untuk menyingkirkan model-model AI open-weight?",
-   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "hn_url": "https://news.ycombinator.com/item?id=50847856",
+   "score": 9,
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "title_id": "Claude mencurigai saya menghapus DRM dari buku Kindle yang saya miliki dan mematikan dirinya sendiri",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "hn_url": "https://news.ycombinator.com/item?id=50855390",
    "source": "Hacker News",
-   "points": 801,
-   "comments": 411
+   "points": 476,
+   "comments": 326
   },
   {
    "no": 13,
-   "score": 10,
-   "title": "Gemini Transcribe 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "hn_url": "https://news.ycombinator.com/item?id=50841026",
+   "score": 9,
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "title_id": "GPT-6.3 Astra tertinggal 1 poin dari Claude Fable 5.2 dengan biaya per tugas yang ~4x lebih rendah",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "hn_url": "https://news.ycombinator.com/item?id=50859326",
    "source": "Hacker News",
-   "points": 553,
-   "comments": 286
+   "points": 458,
+   "comments": 211
   },
   {
    "no": 14,
-   "score": 9,
-   "title": "Is your son an open source AI hacker?",
-   "title_id": "Apakah putra Anda seorang peretas AI sumber terbuka?",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50848787",
+   "score": 8,
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "title_id": "Penyelundupan pencarian: AI memanipulasi pencariannya untuk membuktikan pendapatnya",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "hn_url": "https://news.ycombinator.com/item?id=50863065",
    "source": "Hacker News",
-   "points": 756,
-   "comments": 138
+   "points": 366,
+   "comments": 112
   },
   {
    "no": 15,
-   "score": 9,
-   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-   "title_id": "Claude mencoba menyembunyikan pemikirannya dalam bahasa rekaan. Seorang ahli bahasa berhasil memecahkannya",
-   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-   "hn_url": "https://news.ycombinator.com/item?id=50847550",
-   "source": "Hacker News",
-   "points": 368,
-   "comments": 209
-  },
-  {
-   "no": 16,
-   "score": 8,
-   "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-   "title_id": "DeepSeek mempertimbangkan valuasi IPO sebesar $250 miliar, dengan pengajuan pada awal Februari, kata sumber",
-   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "hn_url": "https://news.ycombinator.com/item?id=50842707",
-   "source": "Hacker News",
-   "points": 348,
-   "comments": 10
-  },
-  {
-   "no": 17,
    "score": 7,
-   "title": "How to Make Real Pixel Art Games with AI",
-   "title_id": "Cara Membuat Game Seni Piksel Asli dengan AI",
-   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "hn_url": "https://news.ycombinator.com/item?id=50849320",
+   "title": "Ask HN: Technical books for learning AI?",
+   "title_id": "Tanya HN: Buku teknis untuk belajar AI?",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "hn_url": "https://news.ycombinator.com/item?id=50854831",
    "source": "Hacker News",
-   "points": 216,
+   "points": 272,
    "comments": 119
   },
   {
-   "no": 18,
+   "no": 16,
    "score": 7,
-   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-   "title_id": "Dua RUU DPR menargetkan AI bobot terbuka dengan pemeriksaan KYC dan larangan pelepasan bobot",
-   "url": "https://twitter.com/superalesha/status/2130956967006908910",
-   "hn_url": "https://news.ycombinator.com/item?id=50842509",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "title_id": "Strategi evolusi dalam skala besar: Penyempurnaan LLM di luar pembelajaran penguatan",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "hn_url": "https://news.ycombinator.com/item?id=50855968",
    "source": "Hacker News",
-   "points": 209,
-   "comments": 191
+   "points": 214,
+   "comments": 40
   }
  ]
 }
