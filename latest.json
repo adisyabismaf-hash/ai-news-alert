@@ -1,15 +1,15 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-13 07:50 WIB",
+ "sent": "2026-12-13 20:26 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 3 berita",
-  "The Verge: 3 berita",
+  "The Verge: 2 berita",
   "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
-  "The Decoder: 6 berita",
-  "Hacker News: 3 cerita AI >= 100 poin"
+  "The Decoder: 5 berita",
+  "Hacker News: 2 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
@@ -23,10 +23,10 @@
  "items": [
   {
    "no": 1,
-   "score": 7,
-   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-   "title_id": "Molmo 3 menghadirkan pemahaman spasial 3D sumber terbuka ke model visi ringkas",
-   "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "score": 4,
+   "title": "How decades of human management research could guide the design of AI agent teams",
+   "title_id": "Bagaimana penelitian manajemen manusia selama beberapa dekade dapat memandu perancangan tim agen AI",
+   "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -34,10 +34,10 @@
   },
   {
    "no": 2,
-   "score": 5,
-   "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-   "title_id": "OpenAI dilaporkan gagal mencapai hampir semua target November, tetapi masih menargetkan IPO pada tahun 2027",
-   "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+   "score": 3,
+   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+   "title_id": "OpenAI merinci Mode Persisten Codex untuk menjaga GPT-6.3 Astra tetap berfungsi tanpa perintah berulang",
+   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -45,10 +45,10 @@
   },
   {
    "no": 3,
-   "score": 4,
-   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-   "title_id": "Uji bisnis di dunia nyata menunjukkan bahwa agen AI terkemuka masih belum bisa menghasilkan profit",
-   "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+   "score": 2,
+   "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+   "title_id": "Tugas yang rumit dan terbuka mungkin bukan hambatan permanen bagi AI seperti yang diperkirakan para kritikus",
+   "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -56,10 +56,10 @@
   },
   {
    "no": 4,
-   "score": 3,
-   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-   "title_id": "OpenAI merinci Mode Persisten Codex untuk menjaga GPT-6.3 Astra tetap berfungsi tanpa perintah berulang",
-   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "score": 2,
+   "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+   "title_id": "Profesor matematika menyebut bukti hipotesis Riemann diperluas baru OpenAI sebagai \"mimpi psikedelik yang diciptakan oleh AI supercanggih\"",
+   "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -91,7 +91,7 @@
    "no": 7,
    "score": 2,
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "title_id": "Mantan orang dalam bagian keselamatan OpenAI dan Anthropic meminta bantuan anggota parlemen untuk mengendalikan mantan pemberi kerja mereka",
+   "title_id": "Mantan orang dalam OpenAI dan Anthropic yang menangani masalah keamanan beralih ke anggota parlemen untuk mengekang mantan pemberi kerja mereka",
    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
    "source": "TechCrunch",
    "outlets": [
@@ -113,7 +113,7 @@
    "no": 9,
    "score": 2,
    "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "title_id": "Angka konsumsi air dan listrik OpenAI yang baru tidak mempertimbangkan gambaran besarnya",
+   "title_id": "Angka konsumsi air dan listrik terbaru OpenAI tidak mempertimbangkan gambaran besarnya",
    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
    "source": "The Verge",
    "outlets": [
@@ -133,36 +133,25 @@
   },
   {
    "no": 11,
-   "score": 9,
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "title_id": "Penyelundupan pencarian: AI memanipulasi pencariannya untuk membuktikan pendapatnya",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "hn_url": "https://news.ycombinator.com/item?id=50863065",
-   "source": "Hacker News",
-   "points": 699,
-   "comments": 198
-  },
-  {
-   "no": 12,
    "score": 6,
    "title": "OpenAI reportedly sees major revenue slowdown",
    "title_id": "OpenAI dilaporkan mengalami penurunan pendapatan yang signifikan",
    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
    "hn_url": "https://news.ycombinator.com/item?id=50869544",
    "source": "Hacker News",
-   "points": 107,
-   "comments": 74
+   "points": 183,
+   "comments": 155
   },
   {
-   "no": 13,
+   "no": 12,
    "score": 6,
    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
    "title_id": "OpenAI mengklaim bukti dari dugaan Schanuel [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
    "hn_url": "https://news.ycombinator.com/item?id=50869920",
    "source": "Hacker News",
-   "points": 104,
-   "comments": 60
+   "points": 120,
+   "comments": 79
   }
  ]
 }
