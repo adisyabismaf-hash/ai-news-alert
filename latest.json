@@ -1,15 +1,15 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-12 21:45 WIB",
+ "sent": "2026-12-13 07:50 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 5 berita",
-  "The Verge: 4 berita",
+  "TechCrunch: 3 berita",
+  "The Verge: 3 berita",
   "Ars Technica: 0 berita",
-  "MIT Tech Review: 1 berita",
-  "The Decoder: 9 berita",
-  "Hacker News: 6 cerita AI >= 100 poin"
+  "MIT Tech Review: 0 berita",
+  "The Decoder: 6 berita",
+  "Hacker News: 3 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
@@ -18,23 +18,11 @@
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ideogram-ai/Ideogram-4.6-dev",
   "CohereLabs/cohere-transcribe-2.0",
-  "baidu/Unlimited-SVG"
+  "Nanbeige/Nanbeige4.3-3B"
  ],
  "items": [
   {
    "no": 1,
-   "score": 8,
-   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-   "title_id": "OpenAI meluncurkan GPT-6.3 Astra dengan pemrosesan audio-video langsung dan mode persisten sepanjang hari",
-   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder",
-    "The Verge"
-   ]
-  },
-  {
-   "no": 2,
    "score": 7,
    "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
    "title_id": "Molmo 3 menghadirkan pemahaman spasial 3D sumber terbuka ke model visi ringkas",
@@ -45,18 +33,7 @@
    ]
   },
   {
-   "no": 3,
-   "score": 6,
-   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-   "title_id": "Tim Qwen Alibaba meluncurkan Qwen-SVG, model AI yang menghasilkan gambar, animasi, teks, dan suara sebagai kode",
-   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 4,
+   "no": 2,
    "score": 5,
    "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
    "title_id": "OpenAI dilaporkan gagal mencapai hampir semua target November, tetapi masih menargetkan IPO pada tahun 2027",
@@ -67,21 +44,10 @@
    ]
   },
   {
-   "no": 5,
-   "score": 5,
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "title_id": "Startup pompa panas yang terinspirasi SpaceX mengumpulkan dana $320 juta untuk mendinginkan pusat data",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 6,
+   "no": 3,
    "score": 4,
    "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-   "title_id": "Uji coba bisnis di dunia nyata menunjukkan bahwa agen AI terkemuka masih belum dapat menghasilkan profit",
+   "title_id": "Uji bisnis di dunia nyata menunjukkan bahwa agen AI terkemuka masih belum bisa menghasilkan profit",
    "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
    "source": "The Decoder",
    "outlets": [
@@ -89,22 +55,55 @@
    ]
   },
   {
-   "no": 7,
+   "no": 4,
    "score": 3,
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "title_id": "SynthID Detector Google sedang memeriksa metadata C2PA sekarang",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+   "title_id": "OpenAI merinci Mode Persisten Codex untuk menjaga GPT-6.3 Astra tetap berfungsi tanpa perintah berulang",
+   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 5,
+   "score": 2,
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "title_id": "Google mungkin telah menghentikan sementara kerjasamanya dengan startup pelabelan data Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 6,
+   "score": 2,
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "title_id": "Para peneliti menggagalkan serangan dunia maya AI dengan video game",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
    "source": "The Verge",
    "outlets": [
     "The Verge"
    ]
   },
   {
+   "no": 7,
+   "score": 2,
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "title_id": "Mantan orang dalam bagian keselamatan OpenAI dan Anthropic meminta bantuan anggota parlemen untuk mengendalikan mantan pemberi kerja mereka",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
    "no": 8,
-   "score": 3,
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "title_id": "SpaceX sedang membangun tembok setinggi 64 kaki di sekitar pusat datanya. Apakah ini akan menghentikan keluhan?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "score": 2,
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "title_id": "OpenAI dilaporkan mengalami penurunan pendapatan yang signifikan",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -112,21 +111,21 @@
   },
   {
    "no": 9,
-   "score": 3,
-   "title": "Midjourney is back with a major V9 update to its AI image generator",
-   "title_id": "Midjourney kembali dengan pembaruan V9 besar-besaran pada generator gambar AI-nya",
-   "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-   "source": "The Decoder",
+   "score": 2,
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "title_id": "Angka konsumsi air dan listrik OpenAI yang baru tidak mempertimbangkan gambaran besarnya",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source": "The Verge",
    "outlets": [
-    "The Decoder"
+    "The Verge"
    ]
   },
   {
    "no": 10,
-   "score": 3,
-   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-   "title_id": "Hampir setiap skenario dalam makalah baru Anthropic berakhir dengan ledakan AI pada tahun 2029",
-   "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+   "score": 2,
+   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+   "title_id": "Badan pengawas keamanan AI Inggris merilis panduan pertama untuk model-model mutakhir",
+   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -134,68 +133,36 @@
   },
   {
    "no": 11,
-   "score": 10,
-   "title": "GPT-6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "hn_url": "https://news.ycombinator.com/item?id=50857431",
-   "source": "Hacker News",
-   "points": 1572,
-   "comments": 865
-  },
-  {
-   "no": 12,
    "score": 9,
-   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-   "title_id": "Claude mencurigai saya menghapus DRM dari buku Kindle yang saya miliki dan mematikan dirinya sendiri",
-   "url": "https://twitter.com/jcenters/status/2131159012800626885",
-   "hn_url": "https://news.ycombinator.com/item?id=50855390",
-   "source": "Hacker News",
-   "points": 476,
-   "comments": 326
-  },
-  {
-   "no": 13,
-   "score": 9,
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "title_id": "GPT-6.3 Astra tertinggal 1 poin dari Claude Fable 5.2 dengan biaya per tugas yang ~4x lebih rendah",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "hn_url": "https://news.ycombinator.com/item?id=50859326",
-   "source": "Hacker News",
-   "points": 458,
-   "comments": 211
-  },
-  {
-   "no": 14,
-   "score": 8,
    "title": "Search smuggling: AI rigs its research to prove its point",
    "title_id": "Penyelundupan pencarian: AI memanipulasi pencariannya untuk membuktikan pendapatnya",
    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
    "hn_url": "https://news.ycombinator.com/item?id=50863065",
    "source": "Hacker News",
-   "points": 366,
-   "comments": 112
+   "points": 699,
+   "comments": 198
   },
   {
-   "no": 15,
-   "score": 7,
-   "title": "Ask HN: Technical books for learning AI?",
-   "title_id": "Tanya HN: Buku teknis untuk belajar AI?",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "hn_url": "https://news.ycombinator.com/item?id=50854831",
+   "no": 12,
+   "score": 6,
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "title_id": "OpenAI dilaporkan mengalami penurunan pendapatan yang signifikan",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "hn_url": "https://news.ycombinator.com/item?id=50869544",
    "source": "Hacker News",
-   "points": 272,
-   "comments": 119
+   "points": 107,
+   "comments": 74
   },
   {
-   "no": 16,
-   "score": 7,
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-   "title_id": "Strategi evolusi dalam skala besar: Penyempurnaan LLM di luar pembelajaran penguatan",
-   "url": "https://arxiv.org/abs/2509.24372",
-   "hn_url": "https://news.ycombinator.com/item?id=50855968",
+   "no": 13,
+   "score": 6,
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "title_id": "OpenAI mengklaim bukti dari dugaan Schanuel [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "hn_url": "https://news.ycombinator.com/item?id=50869920",
    "source": "Hacker News",
-   "points": 214,
-   "comments": 40
+   "points": 104,
+   "comments": 60
   }
  ]
 }
