@@ -1,43 +1,43 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-13 20:26 WIB",
+ "sent": "2026-12-14 20:59 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 3 berita",
-  "The Verge: 2 berita",
-  "Ars Technica: 0 berita",
-  "MIT Tech Review: 0 berita",
+  "TechCrunch: 4 berita",
+  "The Verge: 0 berita",
+  "Ars Technica: 1 berita",
+  "MIT Tech Review: 1 berita",
   "The Decoder: 5 berita",
-  "Hacker News: 2 cerita AI >= 100 poin"
+  "Hacker News: 4 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
-  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "unsloth/Qwen4-35B-A3B-GGUF",
+  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ideogram-ai/Ideogram-4.6-dev",
-  "CohereLabs/cohere-transcribe-2.0",
-  "Nanbeige/Nanbeige4.3-3B"
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "CohereLabs/cohere-transcribe-2.0"
  ],
  "items": [
   {
    "no": 1,
-   "score": 4,
-   "title": "How decades of human management research could guide the design of AI agent teams",
-   "title_id": "Bagaimana penelitian manajemen manusia selama beberapa dekade dapat memandu perancangan tim agen AI",
-   "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-   "source": "The Decoder",
+   "score": 7,
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "title_id": "Pada tahun 2027, Apple bisa meluncurkan kacamata pintar dan begitu banyak iPhone",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 2,
-   "score": 3,
-   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-   "title_id": "OpenAI merinci Mode Persisten Codex untuk menjaga GPT-6.3 Astra tetap berfungsi tanpa perintah berulang",
-   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "score": 4,
+   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "title_id": "Nanolize dari Nvidia menggunakan agen AI untuk membangun kembali basis kode yang membengkak dari awal",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -45,21 +45,21 @@
   },
   {
    "no": 3,
-   "score": 2,
-   "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
-   "title_id": "Tugas yang rumit dan terbuka mungkin bukan hambatan permanen bagi AI seperti yang diperkirakan para kritikus",
-   "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
-   "source": "The Decoder",
+   "score": 3,
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "title_id": "Dokter dibayar $500 per jam untuk membuat klon AI dari diri mereka sendiri",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "MIT Tech Review",
    "outlets": [
-    "The Decoder"
+    "MIT Tech Review"
    ]
   },
   {
    "no": 4,
-   "score": 2,
-   "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-   "title_id": "Profesor matematika menyebut bukti hipotesis Riemann diperluas baru OpenAI sebagai \"mimpi psikedelik yang diciptakan oleh AI supercanggih\"",
-   "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+   "score": 3,
+   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+   "title_id": "GPT-6.3 Astra belajar mengoperasikan pemindai mikrofilm robotik dalam 20 menit",
+   "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -68,42 +68,42 @@
   {
    "no": 5,
    "score": 2,
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "title_id": "Google mungkin telah menghentikan sementara kerjasamanya dengan startup pelabelan data Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "source": "TechCrunch",
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "title_id": "Burung pemakan bangkai AI melahap sisa-sisa perusahaan yang bangkrut dan berpesta dengan data karyawan",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "source": "Ars Technica",
    "outlets": [
-    "TechCrunch"
+    "Ars Technica"
    ]
   },
   {
    "no": 6,
    "score": 2,
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "title_id": "Para peneliti menggagalkan serangan dunia maya AI dengan video game",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "source": "The Verge",
+   "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+   "title_id": "Jebakan video game dapat menunda peretas AI otonom, meskipun model-model yang lebih baru sudah menemukan cara untuk mengatasinya",
+   "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+   "source": "The Decoder",
    "outlets": [
-    "The Verge"
+    "The Decoder"
    ]
   },
   {
    "no": 7,
    "score": 2,
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "title_id": "Mantan orang dalam OpenAI dan Anthropic yang menangani masalah keamanan beralih ke anggota parlemen untuk mengekang mantan pemberi kerja mereka",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "source": "TechCrunch",
+   "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+   "title_id": "Apa yang terjadi ketika industri AI Shanghai berkembang terlalu cepat sehingga partai tidak bisa mengikutinya",
+   "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 8,
    "score": 2,
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "title_id": "OpenAI dilaporkan mengalami penurunan pendapatan yang signifikan",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "title": "Claude users’ biggest request is AI safety",
+   "title_id": "Permintaan terbesar pengguna Claude adalah keamanan AI",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -112,46 +112,67 @@
   {
    "no": 9,
    "score": 2,
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "title_id": "Angka konsumsi air dan listrik terbaru OpenAI tidak mempertimbangkan gambaran besarnya",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "source": "The Verge",
-   "outlets": [
-    "The Verge"
-   ]
-  },
-  {
-   "no": 10,
-   "score": 2,
-   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-   "title_id": "Badan pengawas keamanan AI Inggris merilis panduan pertama untuk model-model mutakhir",
-   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+   "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+   "title_id": "Survei Anthropic menemukan bahwa orang-orang khawatir mereka akan lupa cara berpikir sendiri",
+   "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
    ]
   },
   {
+   "no": 10,
+   "score": 2,
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "title_id": "Ada lebih banyak lagi konten AI viking yang beredar di internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
    "no": 11,
-   "score": 6,
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "title_id": "OpenAI dilaporkan mengalami penurunan pendapatan yang signifikan",
-   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "hn_url": "https://news.ycombinator.com/item?id=50869544",
+   "score": 10,
+   "title": "Young viewers are losing interest in AI-made content",
+   "title_id": "Pemirsa muda kehilangan minat pada konten buatan AI",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "hn_url": "https://news.ycombinator.com/item?id=50883914",
    "source": "Hacker News",
-   "points": 183,
-   "comments": 155
+   "points": 536,
+   "comments": 673
   },
   {
    "no": 12,
-   "score": 6,
-   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-   "title_id": "OpenAI mengklaim bukti dari dugaan Schanuel [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "hn_url": "https://news.ycombinator.com/item?id=50869920",
+   "score": 9,
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "title_id": "AI menulis konten yang setara dengan internet publik setiap 15 hari",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "hn_url": "https://news.ycombinator.com/item?id=50879862",
    "source": "Hacker News",
-   "points": 120,
-   "comments": 79
+   "points": 422,
+   "comments": 277
+  },
+  {
+   "no": 13,
+   "score": 8,
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "hn_url": "https://news.ycombinator.com/item?id=50889013",
+   "source": "Hacker News",
+   "points": 399,
+   "comments": 179
+  },
+  {
+   "no": 14,
+   "score": 6,
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "title_id": "AI Hulud: Kampanye Berbahaya Langsung yang Menyasar Agen AI Sedang Menyebar",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "hn_url": "https://news.ycombinator.com/item?id=50879674",
+   "source": "Hacker News",
+   "points": 103,
+   "comments": 70
   }
  ]
 }
