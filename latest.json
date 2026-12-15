@@ -1,87 +1,89 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-14 20:59 WIB",
+ "sent": "2026-12-15 07:45 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 4 berita",
-  "The Verge: 0 berita",
-  "Ars Technica: 1 berita",
-  "MIT Tech Review: 1 berita",
-  "The Decoder: 5 berita",
-  "Hacker News: 4 cerita AI >= 100 poin"
+  "TechCrunch: 5 berita",
+  "The Verge: 7 berita",
+  "Ars Technica: 2 berita",
+  "MIT Tech Review: 2 berita",
+  "The Decoder: 10 berita",
+  "Hacker News: 6 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "Qwen/Qwen4-35B-A3B",
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "unsloth/Qwen4-35B-A3B-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-  "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ideogram-ai/Ideogram-4.6-dev",
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "CohereLabs/cohere-transcribe-2.0"
+  "ACE-Music/ACE-Music-V1-Flash"
  ],
  "items": [
   {
    "no": 1,
    "score": 7,
-   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "title_id": "Pada tahun 2027, Apple bisa meluncurkan kacamata pintar dan begitu banyak iPhone",
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "title_id": "OpenAI meluncurkan Skydive agar ChatGPT dapat mengontrol komputer melalui video langsung",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder",
+    "The Verge"
+   ]
+  },
+  {
+   "no": 2,
+   "score": 6,
+   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "title_id": "Agen Gemini baru Google dan Gemini 4 Live mengubah AI menjadi asisten otonom",
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "source": "The Decoder",
+   "outlets": [
+    "TechCrunch",
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 3,
+   "score": 6,
+   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "title_id": "Korea Selatan meluncurkan layanan AI gratis yang didukung pemerintah untuk menyaingi ChatGPT",
+   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 4,
+   "score": 5,
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "title_id": "Perplexity mencapai valuasi $35 miliar dengan partisipasi dari Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
    ]
   },
   {
-   "no": 2,
-   "score": 4,
-   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-   "title_id": "Nanolize dari Nvidia menggunakan agen AI untuk membangun kembali basis kode yang membengkak dari awal",
-   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 3,
-   "score": 3,
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "title_id": "Dokter dibayar $500 per jam untuk membuat klon AI dari diri mereka sendiri",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "source": "MIT Tech Review",
-   "outlets": [
-    "MIT Tech Review"
-   ]
-  },
-  {
-   "no": 4,
-   "score": 3,
-   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-   "title_id": "GPT-6.3 Astra belajar mengoperasikan pemindai mikrofilm robotik dalam 20 menit",
-   "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
    "no": 5,
-   "score": 2,
-   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-   "title_id": "Burung pemakan bangkai AI melahap sisa-sisa perusahaan yang bangkrut dan berpesta dengan data karyawan",
-   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-   "source": "Ars Technica",
+   "score": 5,
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "title_id": "Kara mengumpulkan dana $8,2 juta untuk mendinginkan chip AI dengan berlian buatan laboratorium",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "source": "TechCrunch",
    "outlets": [
-    "Ars Technica"
+    "TechCrunch"
    ]
   },
   {
    "no": 6,
-   "score": 2,
-   "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-   "title_id": "Jebakan video game dapat menunda peretas AI otonom, meskipun model-model yang lebih baru sudah menemukan cara untuk mengatasinya",
-   "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+   "score": 5,
+   "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+   "title_id": "Pembaruan V4.1-Flash-1214 DeepSeek mempercepat agen dengan panggilan alat paralel dan kontrol komputer yang diperluas",
+   "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -89,10 +91,10 @@
   },
   {
    "no": 7,
-   "score": 2,
-   "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
-   "title_id": "Apa yang terjadi ketika industri AI Shanghai berkembang terlalu cepat sehingga partai tidak bisa mengikutinya",
-   "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+   "score": 4,
+   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+   "title_id": "OpenAI menggabungkan mode agen \"Work\" ChatGPT ke obrolan biasa",
+   "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -100,79 +102,103 @@
   },
   {
    "no": 8,
-   "score": 2,
-   "title": "Claude users’ biggest request is AI safety",
-   "title_id": "Permintaan terbesar pengguna Claude adalah keamanan AI",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "source": "TechCrunch",
+   "score": 4,
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "title_id": "Pembaruan iOS 27.3 Apple memperluas AI Siri",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source": "The Verge",
    "outlets": [
-    "TechCrunch"
+    "TechCrunch",
+    "The Verge"
    ]
   },
   {
    "no": 9,
-   "score": 2,
-   "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-   "title_id": "Survei Anthropic menemukan bahwa orang-orang khawatir mereka akan lupa cara berpikir sendiri",
-   "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-   "source": "The Decoder",
+   "score": 4,
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "title_id": "Gemini Agent gratis mulai diluncurkan di aplikasi Gemini hari ini",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "source": "Ars Technica",
    "outlets": [
-    "The Decoder"
+    "Ars Technica"
    ]
   },
   {
    "no": 10,
-   "score": 2,
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
-   "title_id": "Ada lebih banyak lagi konten AI viking yang beredar di internet",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "score": 3,
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "title_id": "Skydive dari OpenAI menawarkan penggunaan komputer berkecepatan tinggi yang dikendalikan suara",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
    "source": "TechCrunch",
    "outlets": [
-    "TechCrunch"
+    "TechCrunch",
+    "The Verge"
    ]
   },
   {
    "no": 11,
+   "score": 10,
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "hn_url": "https://news.ycombinator.com/item?id=50889013",
+   "source": "Hacker News",
+   "points": 1840,
+   "comments": 795
+  },
+  {
+   "no": 12,
    "score": 10,
    "title": "Young viewers are losing interest in AI-made content",
    "title_id": "Pemirsa muda kehilangan minat pada konten buatan AI",
    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
    "hn_url": "https://news.ycombinator.com/item?id=50883914",
    "source": "Hacker News",
-   "points": 536,
-   "comments": 673
-  },
-  {
-   "no": 12,
-   "score": 9,
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "title_id": "AI menulis konten yang setara dengan internet publik setiap 15 hari",
-   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "hn_url": "https://news.ycombinator.com/item?id=50879862",
-   "source": "Hacker News",
-   "points": 422,
-   "comments": 277
+   "points": 567,
+   "comments": 787
   },
   {
    "no": 13,
-   "score": 8,
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "hn_url": "https://news.ycombinator.com/item?id=50889013",
+   "score": 10,
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "title_id": "Tanya HN: Bagaimana Anda mengatasi kecemasan terkait AI?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "hn_url": "https://news.ycombinator.com/item?id=50890747",
    "source": "Hacker News",
-   "points": 399,
-   "comments": 179
+   "points": 502,
+   "comments": 630
   },
   {
    "no": 14,
-   "score": 6,
-   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-   "title_id": "AI Hulud: Kampanye Berbahaya Langsung yang Menyasar Agen AI Sedang Menyebar",
-   "url": "https://www.air.security/blog-posts/ai-hulud",
-   "hn_url": "https://news.ycombinator.com/item?id=50879674",
+   "score": 9,
+   "title": "Gemini Agent",
+   "title_id": "Agen Gemini",
+   "url": "https://gemini.google/overview/agent/",
+   "hn_url": "https://news.ycombinator.com/item?id=50893169",
    "source": "Hacker News",
-   "points": 103,
-   "comments": 70
+   "points": 386,
+   "comments": 204
+  },
+  {
+   "no": 15,
+   "score": 6,
+   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "title_id": "DeepSeek v4.1 Flash 1214 setelah satu jam penggunaan",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "hn_url": "https://news.ycombinator.com/item?id=50890044",
+   "source": "Hacker News",
+   "points": 167,
+   "comments": 59
+  },
+  {
+   "no": 16,
+   "score": 6,
+   "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+   "title_id": "Agent Orange dikaitkan dengan sindrom mielodisplastik yang lebih tinggi pada para veteran Vietnam",
+   "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+   "hn_url": "https://news.ycombinator.com/item?id=50892628",
+   "source": "Hacker News",
+   "points": 105,
+   "comments": 74
   }
  ]
 }
