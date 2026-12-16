@@ -1,21 +1,21 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-16 02:30 WIB",
+ "sent": "2026-12-16 18:43 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 9 berita",
-  "The Verge: 2 berita",
+  "TechCrunch: 12 berita",
+  "The Verge: 9 berita",
   "Ars Technica: 2 berita",
-  "MIT Tech Review: 1 berita",
+  "MIT Tech Review: 0 berita",
   "The Decoder: 10 berita",
-  "Hacker News: 4 cerita AI >= 100 poin"
+  "Hacker News: 8 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "Qwen/Qwen4-35B-A3B",
-  "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ideogram-ai/Ideogram-4.6-dev",
+  "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "unsloth/Qwen4-35B-A3B-GGUF",
   "ACE-Music/ACE-Music-V1-Flash"
@@ -34,6 +34,28 @@
   },
   {
    "no": 2,
+   "score": 6,
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "title_id": "Allstate akhirnya mengakui bahwa gangguan teknologi skala besar disebabkan oleh serangan dunia maya yang didorong oleh AI",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 3,
+   "score": 5,
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "title_id": "Goodfire, salah satu auditor keamanan OpenAI, mengumpulkan dana $200 juta dengan valuasi $2,1 miliar",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 4,
    "score": 5,
    "title": "Nvidia reportedly pauses AI chip shipments to China",
    "title_id": "Nvidia dilaporkan menunda pengiriman chip AI ke Tiongkok",
@@ -45,7 +67,7 @@
    ]
   },
   {
-   "no": 3,
+   "no": 5,
    "score": 5,
    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
    "title_id": "Freebuff mengumpulkan dana $15 juta karena yakin iklan dapat membiayai alat AI gratis",
@@ -56,77 +78,56 @@
    ]
   },
   {
-   "no": 4,
-   "score": 5,
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "title_id": "Perplexity mencapai valuasi $35 miliar dengan partisipasi dari Nvidia",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 5,
-   "score": 4,
-   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "title_id": "CMA Inggris memerintahkan WhatsApp untuk mengizinkan agen AI lain setelah memblokir Instinct",
-   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
    "no": 6,
    "score": 4,
-   "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-   "title_id": "Perplexity mengatakan bahwa memadukan AI yang kuat dengan AI yang murah lebih unggul daripada perute model otomatis dalam tugas agen",
-   "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+   "title_id": "Model musik baru Google, Lyria 4, dapat menyatukan riff gitar dan melodi yang Anda hum ke dalam lagu utuh",
+   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
    "source": "The Decoder",
    "outlets": [
+    "Ars Technica",
     "The Decoder"
    ]
   },
   {
    "no": 7,
    "score": 4,
-   "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
-   "title_id": "Pengembang ini mendapatkan ijazah perguruan tinggi sungguhan sementara agen AI mengerjakan tugas kuliah dan ujiannya",
-   "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
-   "source": "The Decoder",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "title_id": "Nvidia menjadi yang terbaru menantang Jev dengan model keputusan bobot terbuka pertamanya",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 8,
-   "score": 3,
-   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "title_id": "Google mengumumkan Lyria 4, AI musik dengan \"kontrol kreatif\" yang lebih besar",
-   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-   "source": "Ars Technica",
-   "outlets": [
-    "Ars Technica"
-   ]
-  },
-  {
-   "no": 9,
-   "score": 3,
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "title_id": "Pada tahun 2026, hiburan AI masih terlalu asal-asalan untuk kebaikannya sendiri",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "score": 4,
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "title_id": "The New York Times mencapai kesepakatan lisensi AI dengan Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
    "source": "The Verge",
    "outlets": [
     "The Verge"
    ]
   },
   {
+   "no": 9,
+   "score": 4,
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "title_id": "Jenis serangan dunia maya baru menargetkan agen pengodean",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
    "no": 10,
-   "score": 3,
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "title_id": "Oracle menantang para pesimis AI, mengatakan bahwa perusahaannya ‘terdanai penuh’ hingga tahun 2030 untuk pengembangan AI-nya",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "score": 4,
+   "title": "AI agents are running into a busywork problem",
+   "title_id": "Agen AI menghadapi masalah pekerjaan yang tidak produktif",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -135,46 +136,90 @@
   {
    "no": 11,
    "score": 10,
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "title_id": "GPT-6.3 Astra sangat hebat dalam pembuatan video dan pemodelan 3D",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "hn_url": "https://news.ycombinator.com/item?id=50899404",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "title_id": "Kami menyerukan kepada Kongres untuk melindungi AI sumber terbuka dan bobot terbuka.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "hn_url": "https://news.ycombinator.com/item?id=50913048",
    "source": "Hacker News",
-   "points": 879,
-   "comments": 409
+   "points": 865,
+   "comments": 293
   },
   {
    "no": 12,
-   "score": 6,
+   "score": 8,
    "title": "Go Contributions in the LLM Era",
    "title_id": "Kontribusi Go di Era LLM",
    "url": "https://go.dev/blog/llm-era",
    "hn_url": "https://news.ycombinator.com/item?id=50905666",
    "source": "Hacker News",
-   "points": 152,
-   "comments": 28
+   "points": 452,
+   "comments": 163
   },
   {
    "no": 13,
-   "score": 6,
-   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-   "title_id": "Verifikasi Bukti Alpöge–Anonymous–Claude Lean",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50899093",
+   "score": 8,
+   "title": "Gemini Decision 2",
+   "title_id": "Keputusan Gemini 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "hn_url": "https://news.ycombinator.com/item?id=50911482",
    "source": "Hacker News",
-   "points": 143,
-   "comments": 134
+   "points": 452,
+   "comments": 135
   },
   {
    "no": 14,
-   "score": 6,
-   "title": "Brazil's Nubank will provide an MCP server for AI agents",
-   "title_id": "Nubank Brasil akan menyediakan server MCP untuk agen AI",
-   "url": "https://nu-mcp.nubank.com.br/?lang=en",
-   "hn_url": "https://news.ycombinator.com/item?id=50899739",
+   "score": 8,
+   "title": "AI was cheap until we couldn't work without it",
+   "title_id": "AI murah sampai kita tidak bisa bekerja tanpanya",
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "hn_url": "https://news.ycombinator.com/item?id=50911359",
    "source": "Hacker News",
-   "points": 117,
-   "comments": 57
+   "points": 273,
+   "comments": 307
+  },
+  {
+   "no": 15,
+   "score": 7,
+   "title": "AI attack tools are making margin calls on tech debt",
+   "title_id": "Alat serangan AI membuat panggilan margin pada utang teknologi",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "hn_url": "https://news.ycombinator.com/item?id=50914441",
+   "source": "Hacker News",
+   "points": 253,
+   "comments": 174
+  },
+  {
+   "no": 16,
+   "score": 7,
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "title_id": "SDK Anthropic dan OpenAI membuat ukuran biner Go saya membengkak sebesar 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "hn_url": "https://news.ycombinator.com/item?id=50906767",
+   "source": "Hacker News",
+   "points": 229,
+   "comments": 119
+  },
+  {
+   "no": 17,
+   "score": 6,
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "title_id": "ChatGPT: Chat, Work, dan Codex kini memiliki batas penggunaan yang sama",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "hn_url": "https://news.ycombinator.com/item?id=50906936",
+   "source": "Hacker News",
+   "points": 151,
+   "comments": 103
+  },
+  {
+   "no": 18,
+   "score": 6,
+   "title": "Way faster lossless compression with LLMs",
+   "title_id": "Kompresi tanpa kehilangan kualitas yang jauh lebih cepat dengan LLM",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "hn_url": "https://news.ycombinator.com/item?id=50913660",
+   "source": "Hacker News",
+   "points": 145,
+   "comments": 73
   }
  ]
 }
