@@ -1,43 +1,43 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-16 18:43 WIB",
+ "sent": "2026-12-17 08:10 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 12 berita",
-  "The Verge: 9 berita",
-  "Ars Technica: 2 berita",
-  "MIT Tech Review: 0 berita",
-  "The Decoder: 10 berita",
-  "Hacker News: 8 cerita AI >= 100 poin"
+  "TechCrunch: 13 berita",
+  "The Verge: 7 berita",
+  "Ars Technica: 3 berita",
+  "MIT Tech Review: 3 berita",
+  "The Decoder: GAGAL (URLError)",
+  "Hacker News: 16 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "Qwen/Qwen4-35B-A3B",
-  "ideogram-ai/Ideogram-4.6-dev",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "ACE-Music/ACE-Music-V1-Flash",
   "unsloth/Qwen4-35B-A3B-GGUF",
-  "ACE-Music/ACE-Music-V1-Flash"
+  "ideogram-ai/Ideogram-4.6-dev"
  ],
  "items": [
   {
    "no": 1,
-   "score": 7,
-   "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-   "title_id": "Kling AI meluncurkan Kling 4.5 Preview, yang menghasilkan klip video AI berdurasi 45 detik dalam satu kali proses",
-   "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-   "source": "The Decoder",
+   "score": 10,
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "source": "Ars Technica",
    "outlets": [
-    "The Decoder"
+    "Ars Technica",
+    "TechCrunch",
+    "The Verge"
    ]
   },
   {
    "no": 2,
    "score": 6,
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "title_id": "Allstate akhirnya mengakui bahwa gangguan teknologi skala besar disebabkan oleh serangan dunia maya yang didorong oleh AI",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -45,10 +45,9 @@
   },
   {
    "no": 3,
-   "score": 5,
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "title_id": "Goodfire, salah satu auditor keamanan OpenAI, mengumpulkan dana $200 juta dengan valuasi $2,1 miliar",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "score": 6,
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -57,21 +56,18 @@
   {
    "no": 4,
    "score": 5,
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "title_id": "Nvidia dilaporkan menunda pengiriman chip AI ke Tiongkok",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
    "source": "TechCrunch",
    "outlets": [
-    "TechCrunch",
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 5,
    "score": 5,
-   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "title_id": "Freebuff mengumpulkan dana $15 juta karena yakin iklan dapat membiayai alat AI gratis",
-   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -80,43 +76,40 @@
   {
    "no": 6,
    "score": 4,
-   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-   "title_id": "Model musik baru Google, Lyria 4, dapat menyatukan riff gitar dan melodi yang Anda hum ke dalam lagu utuh",
-   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-   "source": "The Decoder",
-   "outlets": [
-    "Ars Technica",
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 7,
-   "score": 4,
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "title_id": "Nvidia menjadi yang terbaru menantang Jev dengan model keputusan bobot terbuka pertamanya",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 8,
-   "score": 4,
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "title_id": "The New York Times mencapai kesepakatan lisensi AI dengan Google",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
    "source": "The Verge",
    "outlets": [
     "The Verge"
    ]
   },
   {
+   "no": 7,
+   "score": 3,
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch",
+    "The Verge"
+   ]
+  },
+  {
+   "no": 8,
+   "score": 3,
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source": "The Verge",
+   "outlets": [
+    "TechCrunch",
+    "The Verge"
+   ]
+  },
+  {
    "no": 9,
-   "score": 4,
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "title_id": "Jenis serangan dunia maya baru menargetkan agen pengodean",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "score": 3,
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -124,10 +117,9 @@
   },
   {
    "no": 10,
-   "score": 4,
-   "title": "AI agents are running into a busywork problem",
-   "title_id": "Agen AI menghadapi masalah pekerjaan yang tidak produktif",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "score": 2,
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -136,90 +128,82 @@
   {
    "no": 11,
    "score": 10,
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "title_id": "Kami menyerukan kepada Kongres untuk melindungi AI sumber terbuka dan bobot terbuka.",
-   "url": "https://openintelligence.foundation/protect-open-models/",
-   "hn_url": "https://news.ycombinator.com/item?id=50913048",
+   "title": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "hn_url": "https://news.ycombinator.com/item?id=50921547",
    "source": "Hacker News",
-   "points": 865,
-   "comments": 293
+   "points": 631,
+   "comments": 301
   },
   {
    "no": 12,
-   "score": 8,
-   "title": "Go Contributions in the LLM Era",
-   "title_id": "Kontribusi Go di Era LLM",
-   "url": "https://go.dev/blog/llm-era",
-   "hn_url": "https://news.ycombinator.com/item?id=50905666",
+   "score": 10,
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "hn_url": "https://news.ycombinator.com/item?id=50927814",
    "source": "Hacker News",
-   "points": 452,
-   "comments": 163
+   "points": 626,
+   "comments": 283
   },
   {
    "no": 13,
-   "score": 8,
-   "title": "Gemini Decision 2",
-   "title_id": "Keputusan Gemini 2",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "hn_url": "https://news.ycombinator.com/item?id=50911482",
+   "score": 10,
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "hn_url": "https://news.ycombinator.com/item?id=50917761",
    "source": "Hacker News",
-   "points": 452,
-   "comments": 135
+   "points": 559,
+   "comments": 336
   },
   {
    "no": 14,
-   "score": 8,
-   "title": "AI was cheap until we couldn't work without it",
-   "title_id": "AI murah sampai kita tidak bisa bekerja tanpanya",
-   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "hn_url": "https://news.ycombinator.com/item?id=50911359",
+   "score": 10,
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "hn_url": "https://news.ycombinator.com/item?id=50921426",
    "source": "Hacker News",
-   "points": 273,
-   "comments": 307
+   "points": 556,
+   "comments": 222
   },
   {
    "no": 15,
-   "score": 7,
+   "score": 10,
    "title": "AI attack tools are making margin calls on tech debt",
-   "title_id": "Alat serangan AI membuat panggilan margin pada utang teknologi",
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "hn_url": "https://news.ycombinator.com/item?id=50914441",
    "source": "Hacker News",
-   "points": 253,
-   "comments": 174
+   "points": 500,
+   "comments": 288
   },
   {
    "no": 16,
-   "score": 7,
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "title_id": "SDK Anthropic dan OpenAI membuat ukuran biner Go saya membengkak sebesar 75 MB",
-   "url": "https://jo3-l.dev/posts/chonky-sdk/",
-   "hn_url": "https://news.ycombinator.com/item?id=50906767",
+   "score": 9,
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "hn_url": "https://news.ycombinator.com/item?id=50921788",
    "source": "Hacker News",
-   "points": 229,
-   "comments": 119
+   "points": 416,
+   "comments": 319
   },
   {
    "no": 17,
-   "score": 6,
-   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-   "title_id": "ChatGPT: Chat, Work, dan Codex kini memiliki batas penggunaan yang sama",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "hn_url": "https://news.ycombinator.com/item?id=50906936",
+   "score": 8,
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "hn_url": "https://news.ycombinator.com/item?id=50920909",
    "source": "Hacker News",
-   "points": 151,
-   "comments": 103
+   "points": 425,
+   "comments": 109
   },
   {
    "no": 18,
-   "score": 6,
-   "title": "Way faster lossless compression with LLMs",
-   "title_id": "Kompresi tanpa kehilangan kualitas yang jauh lebih cepat dengan LLM",
-   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-   "hn_url": "https://news.ycombinator.com/item?id=50913660",
+   "score": 8,
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "hn_url": "https://news.ycombinator.com/item?id=50921804",
    "source": "Hacker News",
-   "points": 145,
-   "comments": 73
+   "points": 363,
+   "comments": 161
   }
  ]
 }
