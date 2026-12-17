@@ -1,22 +1,22 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-17 08:10 WIB",
+ "sent": "2026-12-17 12:49 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 13 berita",
   "The Verge: 7 berita",
   "Ars Technica: 3 berita",
   "MIT Tech Review: 3 berita",
-  "The Decoder: GAGAL (URLError)",
-  "Hacker News: 16 cerita AI >= 100 poin"
+  "The Decoder: 8 berita",
+  "Hacker News: 15 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "Qwen/Qwen4-35B-A3B",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "ACE-Music/ACE-Music-V1-Flash",
+  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "unsloth/Qwen4-35B-A3B-GGUF",
   "ideogram-ai/Ideogram-4.6-dev"
  ],
@@ -25,6 +25,7 @@
    "no": 1,
    "score": 10,
    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "title_id": "Sikap keras Google terhadap pencarian AI di sekolah baru saja membuatnya rugi $1 miliar",
    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
    "source": "Ars Technica",
    "outlets": [
@@ -37,6 +38,7 @@
    "no": 2,
    "score": 6,
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "title_id": "Google meluncurkan Titanium, model dunia maya mutakhir khusus pertamanya",
    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
    "source": "TechCrunch",
    "outlets": [
@@ -47,6 +49,7 @@
    "no": 3,
    "score": 6,
    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "title_id": "Cognition mengakuisisi Zellic, akuisisi dunia maya keduanya dalam beberapa bulan terakhir",
    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
    "source": "TechCrunch",
    "outlets": [
@@ -57,6 +60,7 @@
    "no": 4,
    "score": 5,
    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "title_id": "Cyera, startup keamanan dunia maya yang berfokus pada keamanan agen, menggalang dana $1 miliar",
    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
    "source": "TechCrunch",
    "outlets": [
@@ -67,6 +71,7 @@
    "no": 5,
    "score": 5,
    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "title_id": "Valuasi Ramp hampir dua kali lipat dalam 6 bulan dengan pendanaan sebesar $3 miliar",
    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
    "source": "TechCrunch",
    "outlets": [
@@ -77,6 +82,7 @@
    "no": 6,
    "score": 4,
    "title": "OpenAI thinks AI agents need to get simpler",
+   "title_id": "OpenAI berpendapat bahwa agen AI perlu dibuat lebih sederhana",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
    "source": "The Verge",
    "outlets": [
@@ -87,6 +93,7 @@
    "no": 7,
    "score": 3,
    "title": "Muse arrives on Meta AI glasses in the US",
+   "title_id": "Muse hadir di kacamata Meta AI di AS",
    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
    "source": "TechCrunch",
    "outlets": [
@@ -97,7 +104,19 @@
   {
    "no": 8,
    "score": 3,
+   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+   "title_id": "Google Deepmind menghadirkan Gemini Titanium: Model keamanan siber baru yang menemukan lebih dari 100 kerentanan zero-day dalam 48 jam",
+   "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 9,
+   "score": 3,
    "title": "Photoshop and Lightroom will let you disable generative AI",
+   "title_id": "Photoshop dan Lightroom akan memungkinkan Anda menonaktifkan AI generatif",
    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
    "source": "The Verge",
    "outlets": [
@@ -106,20 +125,11 @@
    ]
   },
   {
-   "no": 9,
+   "no": 10,
    "score": 3,
    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "title_id": "Meta menambahkan fitur keselamatan remaja, termasuk pengingat jeda 15 menit, setelah penyelesaian senilai $18 miliar",
    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 10,
-   "score": 2,
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -128,82 +138,89 @@
   {
    "no": 11,
    "score": 10,
-   "title": "Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "hn_url": "https://news.ycombinator.com/item?id=50921547",
+   "title": "I don't want your goddamn Claude output",
+   "title_id": "Aku tidak mau hasil Claude-mu yang sialan itu",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "hn_url": "https://news.ycombinator.com/item?id=50927814",
    "source": "Hacker News",
-   "points": 631,
-   "comments": 301
+   "points": 1317,
+   "comments": 592
   },
   {
    "no": 12,
    "score": 10,
-   "title": "I don't want your goddamn Claude output",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "hn_url": "https://news.ycombinator.com/item?id=50927814",
+   "title": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "hn_url": "https://news.ycombinator.com/item?id=50921547",
    "source": "Hacker News",
-   "points": 626,
-   "comments": 283
+   "points": 672,
+   "comments": 310
   },
   {
    "no": 13,
    "score": 10,
-   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "hn_url": "https://news.ycombinator.com/item?id=50917761",
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "title_id": "Google akan membayar $1 miliar, mengizinkan sekolah menolak mode AI dalam penyelesaian FTC",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "hn_url": "https://news.ycombinator.com/item?id=50921426",
    "source": "Hacker News",
-   "points": 559,
-   "comments": 336
+   "points": 583,
+   "comments": 227
   },
   {
    "no": 14,
    "score": 10,
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "hn_url": "https://news.ycombinator.com/item?id=50921426",
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "title_id": "10 tahun setelah \"berhenti melatih radiolog\", AI gagal dalam 81-93% laporan CT lengkap",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "hn_url": "https://news.ycombinator.com/item?id=50917761",
    "source": "Hacker News",
-   "points": 556,
-   "comments": 222
+   "points": 564,
+   "comments": 343
   },
   {
    "no": 15,
-   "score": 10,
-   "title": "AI attack tools are making margin calls on tech debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "hn_url": "https://news.ycombinator.com/item?id=50914441",
-   "source": "Hacker News",
-   "points": 500,
-   "comments": 288
-  },
-  {
-   "no": 16,
    "score": 9,
    "title": "Allstate has been attacked almost continuously by AI tools",
+   "title_id": "Allstate hampir terus-menerus diserang oleh alat AI",
    "url": "https://www.allstate.com/serviceupdate",
    "hn_url": "https://news.ycombinator.com/item?id=50921788",
    "source": "Hacker News",
-   "points": 416,
-   "comments": 319
+   "points": 471,
+   "comments": 351
+  },
+  {
+   "no": 16,
+   "score": 8,
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "title_id": "Opensky – Alternatif sumber terbuka untuk OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "hn_url": "https://news.ycombinator.com/item?id=50920909",
+   "source": "Hacker News",
+   "points": 477,
+   "comments": 121
   },
   {
    "no": 17,
    "score": 8,
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "hn_url": "https://news.ycombinator.com/item?id=50920909",
+   "title": "AI undermines decades of research on effective problem solving",
+   "title_id": "AI merusak puluhan tahun penelitian tentang pemecahan masalah yang efektif",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "hn_url": "https://news.ycombinator.com/item?id=50921804",
    "source": "Hacker News",
-   "points": 425,
-   "comments": 109
+   "points": 435,
+   "comments": 193
   },
   {
    "no": 18,
    "score": 8,
-   "title": "AI undermines decades of research on effective problem solving",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "hn_url": "https://news.ycombinator.com/item?id=50921804",
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "title_id": "Pemanas air seharga $799 per bulan menggunakan dua RTX 4090 untuk memanaskan air pancuran Anda dan menjalankan AI",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50921838",
    "source": "Hacker News",
-   "points": 363,
-   "comments": 161
+   "points": 204,
+   "comments": 205
   }
  ]
 }
