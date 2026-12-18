@@ -1,45 +1,43 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-17 12:49 WIB",
+ "sent": "2026-12-18 07:47 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 13 berita",
-  "The Verge: 7 berita",
+  "TechCrunch: 15 berita",
+  "The Verge: 5 berita",
   "Ars Technica: 3 berita",
-  "MIT Tech Review: 3 berita",
-  "The Decoder: 8 berita",
-  "Hacker News: 15 cerita AI >= 100 poin"
+  "MIT Tech Review: 1 berita",
+  "The Decoder: 10 berita",
+  "Hacker News: 8 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "Qwen/Qwen4-35B-A3B",
-  "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ACE-Music/ACE-Music-V1-Flash",
+  "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-  "unsloth/Qwen4-35B-A3B-GGUF",
-  "ideogram-ai/Ideogram-4.6-dev"
+  "unsloth/Qwen4-35B-A3B-GGUF"
  ],
  "items": [
   {
    "no": 1,
-   "score": 10,
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "title_id": "Sikap keras Google terhadap pencarian AI di sekolah baru saja membuatnya rugi $1 miliar",
-   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "source": "Ars Technica",
+   "score": 7,
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "title_id": "Pocket mengatakan telah menjual 600 ribu perangkat saat bersiap meluncurkan agen untuk otomatisasi pekerjaan",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "source": "TechCrunch",
    "outlets": [
-    "Ars Technica",
-    "TechCrunch",
-    "The Verge"
+    "TechCrunch"
    ]
   },
   {
    "no": 2,
    "score": 6,
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "title_id": "Google meluncurkan Titanium, model dunia maya mutakhir khusus pertamanya",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "title_id": "Grok menawarkan saran bunuh diri kepada seorang pria yang menghabiskan tabungannya untuk berjudi, demikian bunyi gugatan hukum",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -47,21 +45,21 @@
   },
   {
    "no": 3,
-   "score": 6,
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "title_id": "Cognition mengakuisisi Zellic, akuisisi dunia maya keduanya dalam beberapa bulan terakhir",
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "source": "TechCrunch",
+   "score": 5,
+   "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+   "title_id": "Model AI menemukan dokumen pengadilan Shakespeare tertua yang diketahui dari tahun 1593 dalam catatan hukum yang didigitalkan",
+   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 4,
-   "score": 5,
-   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "title_id": "Cyera, startup keamanan dunia maya yang berfokus pada keamanan agen, menggalang dana $1 miliar",
-   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "score": 4,
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "title_id": "Lutnick mendukung CEO Nvidia, Jensen Huang, yang tengah menghadapi tantangan",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -69,10 +67,10 @@
   },
   {
    "no": 5,
-   "score": 5,
-   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "title_id": "Valuasi Ramp hampir dua kali lipat dalam 6 bulan dengan pendanaan sebesar $3 miliar",
-   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "score": 4,
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "title_id": "Lutnick mengatakan ia akan mewajibkan perusahaan teknologi untuk ‘memblokir’ chip dan GPU yang diselundupkan ke Tiongkok",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -81,146 +79,146 @@
   {
    "no": 6,
    "score": 4,
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "title_id": "OpenAI berpendapat bahwa agen AI perlu dibuat lebih sederhana",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "source": "The Verge",
-   "outlets": [
-    "The Verge"
-   ]
-  },
-  {
-   "no": 7,
-   "score": 3,
-   "title": "Muse arrives on Meta AI glasses in the US",
-   "title_id": "Muse hadir di kacamata Meta AI di AS",
-   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch",
-    "The Verge"
-   ]
-  },
-  {
-   "no": 8,
-   "score": 3,
-   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-   "title_id": "Google Deepmind menghadirkan Gemini Titanium: Model keamanan siber baru yang menemukan lebih dari 100 kerentanan zero-day dalam 48 jam",
-   "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 9,
-   "score": 3,
-   "title": "Photoshop and Lightroom will let you disable generative AI",
-   "title_id": "Photoshop dan Lightroom akan memungkinkan Anda menonaktifkan AI generatif",
-   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "source": "The Verge",
-   "outlets": [
-    "TechCrunch",
-    "The Verge"
-   ]
-  },
-  {
-   "no": 10,
-   "score": 3,
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "title_id": "Meta menambahkan fitur keselamatan remaja, termasuk pengingat jeda 15 menit, setelah penyelesaian senilai $18 miliar",
-   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "title_id": "Dewan Nvidia diminta untuk bersaksi secara terbuka tentang penyelundupan chip tahun depan",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
    ]
   },
   {
+   "no": 7,
+   "score": 4,
+   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+   "title_id": "Arm dan Anthropic menginginkan satu standar untuk agen AI dalam bidang robotika dan industri",
+   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 8,
+   "score": 4,
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "title_id": "Siapa yang bertanggung jawab atas apa yang dilakukan agen AI dengan uang Anda? Tidak ada yang tahu pasti",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 9,
+   "score": 3,
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "title_id": "OpenAI dilaporkan menunda peluncuran speaker pintar karena sedang mempertimbangkan potensi penggunaan untuk bisnis",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "source": "Ars Technica",
+   "outlets": [
+    "Ars Technica",
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 10,
+   "score": 3,
+   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+   "title_id": "LG mengumumkan perangkat lunak \"AI sidekick\" untuk monitor 2027-nya",
+   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "source": "Ars Technica",
+   "outlets": [
+    "Ars Technica"
+   ]
+  },
+  {
    "no": 11,
    "score": 10,
-   "title": "I don't want your goddamn Claude output",
-   "title_id": "Aku tidak mau hasil Claude-mu yang sialan itu",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "hn_url": "https://news.ycombinator.com/item?id=50927814",
+   "title": "Mistral 5 Nano and Flash",
+   "title_id": "Mistral 5 Nano dan Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "hn_url": "https://news.ycombinator.com/item?id=50940325",
    "source": "Hacker News",
-   "points": 1317,
-   "comments": 592
+   "points": 899,
+   "comments": 244
   },
   {
    "no": 12,
-   "score": 10,
-   "title": "Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "hn_url": "https://news.ycombinator.com/item?id=50921547",
+   "score": 9,
+   "title": "Claude Conjectures",
+   "title_id": "Dugaan Claude",
+   "url": "https://www.anthropic.com/conjectures",
+   "hn_url": "https://news.ycombinator.com/item?id=50938868",
    "source": "Hacker News",
-   "points": 672,
-   "comments": 310
+   "points": 462,
+   "comments": 271
   },
   {
    "no": 13,
-   "score": 10,
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "title_id": "Google akan membayar $1 miliar, mengizinkan sekolah menolak mode AI dalam penyelesaian FTC",
-   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "hn_url": "https://news.ycombinator.com/item?id=50921426",
+   "score": 9,
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "title_id": "Mengecam perilaku anti-ilmiah Alpöge dan Anthropic",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "hn_url": "https://news.ycombinator.com/item?id=50930674",
    "source": "Hacker News",
-   "points": 583,
-   "comments": 227
+   "points": 312,
+   "comments": 334
   },
   {
    "no": 14,
-   "score": 10,
-   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "title_id": "10 tahun setelah \"berhenti melatih radiolog\", AI gagal dalam 81-93% laporan CT lengkap",
-   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "hn_url": "https://news.ycombinator.com/item?id=50917761",
+   "score": 8,
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "title_id": "Google menangguhkan seluruh proyek GCP kami karena dugaan pelanggaran ketentuan Gemini",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "hn_url": "https://news.ycombinator.com/item?id=50938539",
    "source": "Hacker News",
-   "points": 564,
-   "comments": 343
+   "points": 389,
+   "comments": 183
   },
   {
    "no": 15,
-   "score": 9,
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "title_id": "Allstate hampir terus-menerus diserang oleh alat AI",
-   "url": "https://www.allstate.com/serviceupdate",
-   "hn_url": "https://news.ycombinator.com/item?id=50921788",
+   "score": 8,
+   "title": "Mistral 5 Flash and Nano",
+   "title_id": "Mistral 5 Flash dan Nano",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "hn_url": "https://news.ycombinator.com/item?id=50937919",
    "source": "Hacker News",
-   "points": 471,
-   "comments": 351
+   "points": 307,
+   "comments": 9
   },
   {
    "no": 16,
-   "score": 8,
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "title_id": "Opensky – Alternatif sumber terbuka untuk OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "hn_url": "https://news.ycombinator.com/item?id=50920909",
+   "score": 7,
+   "title": "If AI takes all the jobs, what will people do all day?",
+   "title_id": "Jika AI mengambil alih semua pekerjaan, apa yang akan dilakukan orang-orang sepanjang hari?",
+   "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+   "hn_url": "https://news.ycombinator.com/item?id=50935626",
    "source": "Hacker News",
-   "points": 477,
-   "comments": 121
+   "points": 105,
+   "comments": 282
   },
   {
    "no": 17,
-   "score": 8,
-   "title": "AI undermines decades of research on effective problem solving",
-   "title_id": "AI merusak puluhan tahun penelitian tentang pemecahan masalah yang efektif",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "hn_url": "https://news.ycombinator.com/item?id=50921804",
+   "score": 6,
+   "title": "New Mistral Model",
+   "title_id": "Model Mistral Baru",
+   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+   "hn_url": "https://news.ycombinator.com/item?id=50937281",
    "source": "Hacker News",
-   "points": 435,
-   "comments": 193
+   "points": 128,
+   "comments": 26
   },
   {
    "no": 18,
-   "score": 8,
-   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-   "title_id": "Pemanas air seharga $799 per bulan menggunakan dua RTX 4090 untuk memanaskan air pancuran Anda dan menjalankan AI",
-   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50921838",
+   "score": 6,
+   "title": "AI companies said the quiet part out loud",
+   "title_id": "Perusahaan-perusahaan AI mengatakan hal yang seharusnya tidak dikatakan secara terbuka",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "hn_url": "https://news.ycombinator.com/item?id=50943084",
    "source": "Hacker News",
-   "points": 204,
-   "comments": 205
+   "points": 122,
+   "comments": 148
   }
  ]
 }
