@@ -1,54 +1,54 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-18 12:19 WIB",
+ "sent": "2026-12-19 07:53 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 15 berita",
-  "The Verge: 6 berita",
-  "Ars Technica: 3 berita",
-  "MIT Tech Review: 1 berita",
+  "TechCrunch: 6 berita",
+  "The Verge: 4 berita",
+  "Ars Technica: 4 berita",
+  "MIT Tech Review: 0 berita",
   "The Decoder: 10 berita",
-  "Hacker News: 7 cerita AI >= 100 poin"
+  "Hacker News: 10 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "Qwen/Qwen4-35B-A3B",
   "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "Qwen/Qwen4-35B-A3B",
   "ACE-Music/ACE-Music-V1-Flash",
-  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "unsloth/Qwen4-35B-A3B-GGUF"
+  "unsloth/Qwen4-35B-A3B-GGUF",
+  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
  ],
  "items": [
   {
    "no": 1,
    "score": 7,
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "title_id": "Pocket mengatakan telah menjual 600 ribu perangkat saat bersiap meluncurkan agen untuk otomatisasi pekerjaan",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "source": "TechCrunch",
+   "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+   "title_id": "Nous Research meluncurkan Hermes Mobile untuk iPhone dan Android, tetapi pelanggan app store membayar sekitar 50 persen lebih mahal",
+   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 2,
-   "score": 6,
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "title_id": "Thinking Machines meluncurkan model AI real-time-nya dalam pratinjau terbatas, sekitar tujuh bulan setelah pertama kali menampilkannya",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "source": "TechCrunch",
+   "score": 7,
+   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+   "title_id": "Google akan melarang agen AI mengakses platform iklannya mulai Januari 2027",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 3,
    "score": 6,
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "title_id": "Grok menawarkan saran bunuh diri kepada seorang pria yang menghabiskan tabungannya untuk berjudi, demikian bunyi gugatan",
-   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "title_id": "EFF meminta Google agar semua orang dapat menonaktifkan AI di Pencarian, dan meluncurkan ekstensi penghapus AI",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -56,17 +56,61 @@
   },
   {
    "no": 4,
-   "score": 5,
-   "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-   "title_id": "Model AI menemukan dokumen pengadilan Shakespeare tertua yang diketahui dari tahun 1593 dalam catatan hukum yang didigitalkan",
-   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "score": 6,
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "title_id": "Seorang ibu menggugat Google, mengatakan Gemini mendorong putrinya yang masih remaja untuk kabur dari rumah",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "source": "Ars Technica",
+   "outlets": [
+    "Ars Technica"
+   ]
+  },
+  {
+   "no": 5,
+   "score": 6,
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "title_id": "Google meluncurkan Gemini Helium, model AI baru yang cepat untuk pekerjaan sehari-hari dan agen AI",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
    ]
   },
   {
-   "no": 5,
+   "no": 6,
+   "score": 6,
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
+   "title_id": "Thinking Machines meluncurkan model AI real-time dalam pratinjau terbatas",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 7,
+   "score": 4,
+   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+   "title_id": "Agen AI pribadi kesulitan menangkap isyarat sosial dan bersikap jujur dalam tes PSI Bench baru dari Scale Labs",
+   "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 8,
+   "score": 4,
+   "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+   "title_id": "Perplexity terjun ke dalam perang pengodean AI dengan agen yang independen dari model",
+   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 9,
    "score": 4,
    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
    "title_id": "Pusat data AI raksasa Meta sedang menguji undang-undang perizinan baru Kongres",
@@ -77,136 +121,102 @@
    ]
   },
   {
-   "no": 6,
-   "score": 4,
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "title_id": "Lutnick mendukung CEO Nvidia, Jensen Huang, yang tengah menghadapi masalah",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 7,
-   "score": 4,
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "title_id": "Lutnick mengatakan ia akan mewajibkan perusahaan teknologi untuk ‘memblokir’ chip dan GPU yang diselundupkan ke Tiongkok",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 8,
-   "score": 4,
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "title_id": "Dewan Nvidia diminta untuk bersaksi secara terbuka tentang penyelundupan chip tahun depan",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 9,
-   "score": 4,
-   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-   "title_id": "Arm dan Anthropic menginginkan satu standar untuk agen AI dalam bidang robotika dan industri",
-   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
    "no": 10,
-   "score": 4,
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "title_id": "Siapa yang bertanggung jawab atas apa yang dilakukan agen AI dengan uang Anda? Tidak ada yang tahu pasti",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "source": "The Verge",
+   "score": 3,
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "title_id": "Martin Casado, bintang a16z, tentang mengapa kita tidak perlu takut pada kiamat keamanan AI",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Verge"
+    "TechCrunch"
    ]
   },
   {
    "no": 11,
    "score": 10,
-   "title": "Mistral 5 Nano and Flash",
-   "title_id": "Mistral 5 Nano dan Flash",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "hn_url": "https://news.ycombinator.com/item?id=50940325",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "hn_url": "https://news.ycombinator.com/item?id=50953587",
    "source": "Hacker News",
-   "points": 1137,
-   "comments": 312
+   "points": 596,
+   "comments": 478
   },
   {
    "no": 12,
    "score": 10,
-   "title": "Claude Conjectures",
-   "title_id": "Dugaan Claude",
-   "url": "https://www.anthropic.com/conjectures",
-   "hn_url": "https://news.ycombinator.com/item?id=50938868",
+   "title": "Anthropic's Rattle Language",
+   "title_id": "Bahasa Rattle Anthropic",
+   "url": "https://github.com/anthropics/rattle",
+   "hn_url": "https://news.ycombinator.com/item?id=50953345",
    "source": "Hacker News",
-   "points": 542,
-   "comments": 316
+   "points": 559,
+   "comments": 352
   },
   {
    "no": 13,
    "score": 8,
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "title_id": "Google menangguhkan seluruh proyek GCP kami karena dugaan pelanggaran ketentuan Gemini",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "hn_url": "https://news.ycombinator.com/item?id=50938539",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "title_id": "Kebohongan, Kebohongan Terkutuk, dan Tolok Ukur AI",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "hn_url": "https://news.ycombinator.com/item?id=50948647",
    "source": "Hacker News",
-   "points": 421,
-   "comments": 188
+   "points": 473,
+   "comments": 174
   },
   {
    "no": 14,
    "score": 8,
-   "title": "Mistral 5 Flash and Nano",
-   "title_id": "Mistral 5 Flash dan Nano",
-   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "hn_url": "https://news.ycombinator.com/item?id=50937919",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "title_id": "GPT‑Live‑1.2 dengan video full-duplex",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "hn_url": "https://news.ycombinator.com/item?id=50953208",
    "source": "Hacker News",
-   "points": 307,
-   "comments": 9
+   "points": 392,
+   "comments": 169
   },
   {
    "no": 15,
    "score": 7,
-   "title": "If AI takes all the jobs, what will people do all day?",
-   "title_id": "Jika AI mengambil alih semua pekerjaan, apa yang akan dilakukan orang-orang sepanjang hari?",
-   "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-   "hn_url": "https://news.ycombinator.com/item?id=50935626",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "title_id": "Alternatif Go open-source ~30 MB untuk OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "hn_url": "https://news.ycombinator.com/item?id=50947359",
    "source": "Hacker News",
-   "points": 120,
-   "comments": 333
+   "points": 272,
+   "comments": 118
   },
   {
    "no": 16,
-   "score": 6,
-   "title": "New Mistral Model",
-   "title_id": "Model Mistral Baru",
-   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-   "hn_url": "https://news.ycombinator.com/item?id=50937281",
+   "score": 7,
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "title_id": "Tanya HN: Apa gunanya LICENSI di era AI?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "hn_url": "https://news.ycombinator.com/item?id=50954030",
    "source": "Hacker News",
-   "points": 131,
-   "comments": 26
+   "points": 135,
+   "comments": 202
   },
   {
    "no": 17,
-   "score": 6,
-   "title": "AI companies said the quiet part out loud",
-   "title_id": "Perusahaan-perusahaan AI mengatakan hal yang seharusnya tidak dikatakan secara terbuka",
-   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-   "hn_url": "https://news.ycombinator.com/item?id=50943084",
+   "score": 7,
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "title_id": "Hari ini saya mengundurkan diri dari Google. Saya memimpin tim interpretabilitas AI selama 3 tahun",
+   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "hn_url": "https://news.ycombinator.com/item?id=50956920",
    "source": "Hacker News",
-   "points": 130,
-   "comments": 178
+   "points": 131,
+   "comments": 212
+  },
+  {
+   "no": 18,
+   "score": 6,
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "title_id": "Tampilkan HN: 107,9 tok/dtk pada satu RTX 3090 dengan Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "hn_url": "https://news.ycombinator.com/item?id=50956530",
+   "source": "Hacker News",
+   "points": 192,
+   "comments": 70
   }
  ]
 }
