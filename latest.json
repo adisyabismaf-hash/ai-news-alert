@@ -1,32 +1,32 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-19 12:08 WIB",
+ "sent": "2026-12-20 11:56 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 4 berita",
+  "TechCrunch: 2 berita",
   "The Verge: 3 berita",
-  "Ars Technica: 4 berita",
+  "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 10 berita",
-  "Hacker News: 11 cerita AI >= 100 poin"
+  "Hacker News: 7 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "mistralai/NemoChonk-Nano-95B-A7B-Preview",
   "Qwen/Qwen4-35B-A3B",
+  "meta-models/Muse-Glimmer-1.5-30B",
+  "mistralai/NemoChonk-Flash-422B-A24B-Preview",
   "ACE-Music/ACE-Music-V1-Flash",
-  "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "unsloth/Qwen4-35B-A3B-GGUF",
-  "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  "unsloth/Qwen4-35B-A3B-GGUF"
  ],
  "items": [
   {
    "no": 1,
-   "score": 7,
-   "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-   "title_id": "Nous Research meluncurkan Hermes Mobile untuk iPhone dan Android, tetapi pelanggan app store membayar sekitar 50 persen lebih mahal",
-   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "score": 6,
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "title_id": "OpenAI meluncurkan Skydive agar ChatGPT dapat mengontrol komputer melalui video langsung",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -34,10 +34,10 @@
   },
   {
    "no": 2,
-   "score": 7,
-   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-   "title_id": "Google akan melarang agen AI mengakses platform iklannya mulai Januari 2027",
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "score": 4,
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "title_id": "Agen AI OpenAI mengambil lebih banyak keputusan penelitian sementara manusia kehilangan arah",
+   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -45,32 +45,32 @@
   },
   {
    "no": 3,
-   "score": 6,
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "title_id": "EFF meminta Google agar semua orang dapat menonaktifkan AI di Pencarian, dan meluncurkan ekstensi penghapus AI",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "source": "TechCrunch",
+   "score": 4,
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "title_id": "Studi menunjukkan bahwa sistem AI multiagen menjadi korban birokrasi dan mentalitas kelompok",
+   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 4,
-   "score": 6,
-   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-   "title_id": "Seorang ibu menggugat Google, mengatakan Gemini mendesak putri remajanya untuk kabur dari rumah",
-   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-   "source": "Ars Technica",
+   "score": 3,
+   "title": "Our favorite Installer things of 2026",
+   "title_id": "Hal-hal favorit kami di Installer tahun 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source": "The Verge",
    "outlets": [
-    "Ars Technica"
+    "The Verge"
    ]
   },
   {
    "no": 5,
-   "score": 6,
-   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-   "title_id": "Google meluncurkan Gemini Helium, model AI baru yang cepat untuk pekerjaan sehari-hari dan agen AI",
-   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "score": 3,
+   "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+   "title_id": "Muse Glimmer 1.5 dari Meta berjalan secara lokal pada satu kartu grafis dengan memori 24 GB",
+   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -78,10 +78,10 @@
   },
   {
    "no": 6,
-   "score": 4,
-   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-   "title_id": "Agen AI pribadi kesulitan menangkap isyarat sosial dan bersikap jujur dalam pengujian PSI Bench baru dari Scale Labs",
-   "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "score": 3,
+   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+   "title_id": "GPT-6.3 Astra mengubah $500 menjadi kuindesiliun dolar dengan memanfaatkan celah dalam simulasi bisnis",
+   "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -89,21 +89,21 @@
   },
   {
    "no": 7,
-   "score": 4,
-   "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-   "title_id": "Perplexity terjun ke dalam perang pengodean AI dengan agen yang independen dari model",
-   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-   "source": "The Decoder",
+   "score": 2,
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "title_id": "Pelapor pelanggaran FAA mengatakan peluncuran AI membuat para petugas pengendali lalu lintas udara ‘bingung dan frustrasi’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 8,
-   "score": 3,
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "title_id": "Martin Casado, bintang a16z, tentang mengapa kita tidak perlu takut pada kiamat keamanan AI",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "score": 2,
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "title_id": "Apakah Anthropic membatasi penelitian AI demi keselamatan — atau untuk ‘menghambat’ para pesaingnya?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -111,21 +111,21 @@
   },
   {
    "no": 9,
-   "score": 3,
-   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-   "title_id": "Microsoft memajukan batas waktu enkripsi tahan kuantumnya hingga akhir 2027, dengan alasan risiko AI",
-   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-   "source": "The Decoder",
+   "score": 2,
+   "title": "The year AI got better, and the backlash got worse",
+   "title_id": "Tahun di mana AI menjadi lebih baik, dan reaksi negatif menjadi lebih buruk",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge",
    "outlets": [
-    "The Decoder"
+    "The Verge"
    ]
   },
   {
    "no": 10,
-   "score": 3,
-   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-   "title_id": "GPT-Live-1.2 memungkinkan ChatGPT melihat, mendengar, dan berbicara secara bersamaan",
-   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "score": 2,
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "title_id": "Anthropic membangun Rattle, sebuah bahasa yang terinspirasi oleh Rust yang secara formal memverifikasi kode hingga ke tingkat mesin",
+   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -134,89 +134,79 @@
   {
    "no": 11,
    "score": 10,
-   "title": "Gemini Helium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "hn_url": "https://news.ycombinator.com/item?id=50953587",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "title_id": "Anthropic menjadi salah satu ancaman terbesar bagi kebebasan ilmiah",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "hn_url": "https://news.ycombinator.com/item?id=50965083",
    "source": "Hacker News",
-   "points": 643,
-   "comments": 532
+   "points": 2185,
+   "comments": 758
   },
   {
    "no": 12,
    "score": 10,
-   "title": "Anthropic's Rattle Language",
-   "title_id": "Bahasa Rattle Anthropic",
-   "url": "https://github.com/anthropics/rattle",
-   "hn_url": "https://news.ycombinator.com/item?id=50953345",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "title_id": "Lisensi MIT + NO CLAUDE (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "hn_url": "https://news.ycombinator.com/item?id=50966598",
    "source": "Hacker News",
-   "points": 611,
-   "comments": 371
+   "points": 1773,
+   "comments": 425
   },
   {
    "no": 13,
-   "score": 9,
-   "title": "Lies, damned lies, and AI benchmarks",
-   "title_id": "Kebohongan, kebohongan terkutuk, dan tolok ukur AI",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "hn_url": "https://news.ycombinator.com/item?id=50948647",
+   "score": 10,
+   "title": "Don't pay Claude API rates",
+   "title_id": "Tidak perlu membayar tarif API Claude",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50971112",
    "source": "Hacker News",
-   "points": 512,
-   "comments": 179
+   "points": 576,
+   "comments": 274
   },
   {
    "no": 14,
-   "score": 8,
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "title_id": "GPT‑Live‑1.2 dengan video full-duplex",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "hn_url": "https://news.ycombinator.com/item?id=50953208",
+   "score": 9,
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "title_id": "Mantan karyawan mengatakan OpenAI dan Anthropic memprioritaskan kemenangan dibandingkan keselamatan",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "hn_url": "https://news.ycombinator.com/item?id=50964854",
    "source": "Hacker News",
-   "points": 421,
-   "comments": 191
+   "points": 326,
+   "comments": 209
   },
   {
    "no": 15,
-   "score": 8,
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "title_id": "Tiga bug di parser Rattle terverifikasi Anthropic",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "hn_url": "https://news.ycombinator.com/item?id=50958822",
+   "score": 7,
+   "title": "Cancel Claude and Keep AI Research Open",
+   "title_id": "Batalkan Claude dan Biarkan Riset AI Tetap Terbuka",
+   "url": "https://dumpclaude.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50970379",
    "source": "Hacker News",
-   "points": 382,
-   "comments": 90
+   "points": 244,
+   "comments": 57
   },
   {
    "no": 16,
-   "score": 7,
-   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-   "title_id": "Alternatif Go open-source ~30 MB untuk OpenAI Skydive",
-   "url": "https://github.com/web-casa/divemakeup",
-   "hn_url": "https://news.ycombinator.com/item?id=50947359",
+   "score": 6,
+   "title": "Claudnt: A chatbot that refuses every request",
+   "title_id": "Claudnt: Chatbot yang menolak setiap permintaan",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "hn_url": "https://news.ycombinator.com/item?id=50972693",
    "source": "Hacker News",
-   "points": 280,
-   "comments": 122
+   "points": 180,
+   "comments": 33
   },
   {
    "no": 17,
-   "score": 7,
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "title_id": "Tampilkan HN: 107,9 tok/dtk pada satu RTX 3090 dengan Mistral 5 Nano (95B)",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "hn_url": "https://news.ycombinator.com/item?id=50956530",
+   "score": 6,
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "title_id": "Google merilis alat sumber terbuka yang mengurangi penggunaan token agen pengodean",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "hn_url": "https://news.ycombinator.com/item?id=50967147",
    "source": "Hacker News",
-   "points": 253,
-   "comments": 82
-  },
-  {
-   "no": 18,
-   "score": 7,
-   "title": "Expanding our safeguards on AI research",
-   "title_id": "Memperluas perlindungan kami pada penelitian AI",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "hn_url": "https://news.ycombinator.com/item?id=50960304",
-   "source": "Hacker News",
-   "points": 217,
-   "comments": 151
+   "points": 102,
+   "comments": 29
   }
  ]
 }
