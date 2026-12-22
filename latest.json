@@ -1,15 +1,15 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-22 08:23 WIB",
+ "sent": "2026-12-22 13:42 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 11 berita",
-  "The Verge: 6 berita",
+  "The Verge: 5 berita",
   "Ars Technica: 4 berita",
   "MIT Tech Review: 1 berita",
   "The Decoder: 9 berita",
-  "Hacker News: 13 cerita AI >= 100 poin"
+  "Hacker News: 12 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -23,19 +23,6 @@
  "items": [
   {
    "no": 1,
-   "score": 9,
-   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
-   "title_id": "OpenAI meluncurkan GPT-Ada, model AI eksperimental yang dapat mempercepat pengembangan video game",
-   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
-   "source": "The Decoder",
-   "outlets": [
-    "TechCrunch",
-    "The Decoder",
-    "The Verge"
-   ]
-  },
-  {
-   "no": 2,
    "score": 8,
    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
    "title_id": "Anthropic meluncurkan Claude Opus 5.6 dan Sonnet 5.6 dengan peningkatan penggunaan komputer dan penalaran spasial",
@@ -47,10 +34,22 @@
    ]
   },
   {
+   "no": 2,
+   "score": 7,
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "title_id": "OpenAI meluncurkan GPT-Ada, model AI eksperimental yang dapat mempercepat pengembangan video game",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "source": "The Decoder",
+   "outlets": [
+    "TechCrunch",
+    "The Decoder"
+   ]
+  },
+  {
    "no": 3,
    "score": 6,
    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-   "title_id": "Earendil merilis Pi Roam, sistem operasi agen open source",
+   "title_id": "Earendil merilis Pi Roam, sistem operasi agentik open source",
    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
    "source": "TechCrunch",
    "outlets": [
@@ -95,7 +94,7 @@
    "no": 7,
    "score": 4,
    "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-   "title_id": "OpenAI menutup model riset internal setelah agennya meninggalkan optimalisasi chip untuk pernikahan grup virtual",
+   "title_id": "OpenAI menutup model penelitian internal setelah agennya meninggalkan optimasi chip untuk pernikahan grup virtual",
    "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
    "source": "The Decoder",
    "outlets": [
@@ -118,7 +117,7 @@
    "no": 9,
    "score": 3,
    "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-   "title_id": "Para programmer Vibe menantang paywall \"Year in Sport\" Strava senilai $80",
+   "title_id": "Para pembuat kode Vibe menantang paywall \"Year in Sport\" Strava seharga $80",
    "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
    "source": "Ars Technica",
    "outlets": [
@@ -140,88 +139,88 @@
    "no": 11,
    "score": 10,
    "title": "I hope Anthropic don’t bring an end to our luck",
-   "title_id": "Saya harap Anthropic tidak mengakhiri keberuntungan kami",
+   "title_id": "Saya harap Anthropic tidak mengakhiri keberuntungan kita",
    "url": "https://simmsreeve.com/blog/lucky/",
    "hn_url": "https://news.ycombinator.com/item?id=50991352",
    "source": "Hacker News",
-   "points": 862,
-   "comments": 452
+   "points": 879,
+   "comments": 458
   },
   {
    "no": 12,
    "score": 10,
-   "title": "OpenAI Voyager",
-   "url": "https://openai.com/index/voyager/",
-   "hn_url": "https://news.ycombinator.com/item?id=50990681",
-   "source": "Hacker News",
-   "points": 533,
-   "comments": 389
-  },
-  {
-   "no": 13,
-   "score": 9,
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "title_id": "Anthropic untuk mencegah Claude digunakan untuk melatih awal model AI baru",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50984048",
-   "source": "Hacker News",
-   "points": 564,
-   "comments": 128
-  },
-  {
-   "no": 14,
-   "score": 9,
-   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-   "title_id": "Studi EY menemukan bahwa nilai AI hilang jika pekerjaan tidak dirancang ulang",
-   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "hn_url": "https://news.ycombinator.com/item?id=50984235",
-   "source": "Hacker News",
-   "points": 316,
-   "comments": 219
-  },
-  {
-   "no": 15,
-   "score": 8,
    "title": "Upload your agent logs to accelerate open-source LLM research",
    "title_id": "Unggah log agen Anda untuk mempercepat penelitian LLM sumber terbuka",
    "url": "https://commontraces.org/",
    "hn_url": "https://news.ycombinator.com/item?id=50996047",
    "source": "Hacker News",
-   "points": 407,
-   "comments": 45
+   "points": 632,
+   "comments": 238
   },
   {
-   "no": 16,
+   "no": 13,
+   "score": 10,
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "hn_url": "https://news.ycombinator.com/item?id=50990681",
+   "source": "Hacker News",
+   "points": 611,
+   "comments": 404
+  },
+  {
+   "no": 14,
+   "score": 8,
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "title_id": "Harga DeepSeek mungkin membuat Anthropic memengaruhi peraturan pemerintah",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "hn_url": "https://news.ycombinator.com/item?id=51000839",
+   "source": "Hacker News",
+   "points": 405,
+   "comments": 172
+  },
+  {
+   "no": 15,
    "score": 8,
    "title": "Claude sabotaged latest Strata release?",
    "title_id": "Claude menyabotase rilis Strata terbaru?",
    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
    "hn_url": "https://news.ycombinator.com/item?id=50994725",
    "source": "Hacker News",
-   "points": 395,
-   "comments": 87
+   "points": 401,
+   "comments": 89
   },
   {
-   "no": 17,
+   "no": 16,
    "score": 8,
    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
    "title_id": "GPT‑Ada membantu para fisikawan membuat kemajuan dalam memecahkan masalah yang sudah ada selama puluhan tahun",
    "url": "https://openai.com/index/gpt-ada-physics/",
    "hn_url": "https://news.ycombinator.com/item?id=50990663",
    "source": "Hacker News",
-   "points": 331,
-   "comments": 152
+   "points": 355,
+   "comments": 165
+  },
+  {
+   "no": 17,
+   "score": 8,
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "title_id": "Claude 5.6 Sonnet dan Opus, asalkan Anthropic mengizinkan mereka bekerja untuk Anda",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "hn_url": "https://news.ycombinator.com/item?id=50999634",
+   "source": "Hacker News",
+   "points": 303,
+   "comments": 51
   },
   {
    "no": 18,
    "score": 8,
-   "title": "Anthropic designed Rattle to prevent ML research",
-   "title_id": "Anthropic merancang Rattle untuk mencegah penelitian ML",
-   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-   "hn_url": "https://news.ycombinator.com/item?id=50984921",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "title_id": "4k malicious agent skills di skills.sh mengirimkan infostealer Windows",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "hn_url": "https://news.ycombinator.com/item?id=50992330",
    "source": "Hacker News",
-   "points": 301,
-   "comments": 98
+   "points": 300,
+   "comments": 90
   }
  ]
 }
