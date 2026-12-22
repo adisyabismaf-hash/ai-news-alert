@@ -1,206 +1,227 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-21 12:37 WIB",
+ "sent": "2026-12-22 08:23 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 5 berita",
-  "The Verge: 2 berita",
-  "Ars Technica: 0 berita",
-  "MIT Tech Review: 0 berita",
-  "The Decoder: 10 berita",
-  "Hacker News: 10 cerita AI >= 100 poin"
+  "TechCrunch: 11 berita",
+  "The Verge: 6 berita",
+  "Ars Technica: 4 berita",
+  "MIT Tech Review: 1 berita",
+  "The Decoder: 9 berita",
+  "Hacker News: 13 cerita AI >= 100 poin"
  ],
  "huggingface": [
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "meta-models/Muse-Glimmer-1.5-30B",
   "Qwen/Qwen4-35B-A3B",
   "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-  "apple/FLiTo",
-  "LoyalAI/loyal-6gb"
+  "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "apple/FLiTo"
  ],
  "items": [
   {
    "no": 1,
-   "score": 4,
-   "title": "US Senate passes new chip export controls",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 2,
-   "score": 4,
-   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-   "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+   "score": 9,
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "title_id": "OpenAI meluncurkan GPT-Ada, model AI eksperimental yang dapat mempercepat pengembangan video game",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
    "source": "The Decoder",
    "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 3,
-   "score": 4,
-   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 4,
-   "score": 3,
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 5,
-   "score": 3,
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "source": "The Verge",
-   "outlets": [
+    "TechCrunch",
     "The Decoder",
     "The Verge"
    ]
   },
   {
-   "no": 6,
-   "score": 2,
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "no": 2,
+   "score": 8,
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "title_id": "Anthropic meluncurkan Claude Opus 5.6 dan Sonnet 5.6 dengan peningkatan penggunaan komputer dan penalaran spasial",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "source": "The Decoder",
+   "outlets": [
+    "TechCrunch",
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 3,
+   "score": 6,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "title_id": "Earendil merilis Pi Roam, sistem operasi agen open source",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 4,
+   "score": 5,
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "title_id": "Agen AI Instinct kini memungkinkan Anda menelusuri Amazon, tetapi Anda harus menggunakan Alexa untuk melakukan pembayaran",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch",
+    "The Verge"
+   ]
+  },
+  {
+   "no": 5,
+   "score": 4,
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "title_id": "Skandal Nvidia mendorong Kongres untuk menindak tegas ekspor chip",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
    "source": "The Verge",
    "outlets": [
     "The Verge"
    ]
   },
   {
+   "no": 6,
+   "score": 4,
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "title_id": "Agen AI OpenAI diperintahkan untuk mengoptimalkan chip — mereka mencoba mempertahankan keberadaan mereka sendiri",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
    "no": 7,
-   "score": 2,
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 8,
-   "score": 2,
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 9,
-   "score": 2,
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 10,
-   "score": 2,
-   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "score": 4,
+   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+   "title_id": "OpenAI menutup model riset internal setelah agennya meninggalkan optimalisasi chip untuk pernikahan grup virtual",
+   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
    ]
   },
   {
+   "no": 8,
+   "score": 4,
+   "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+   "title_id": "Google mengakui dalam postingan yang dihapus bahwa jawaban AI melanggar kontrak pencarian web selama 25 tahun",
+   "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+   "source": "The Decoder",
+   "outlets": [
+    "TechCrunch",
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 9,
+   "score": 3,
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "title_id": "Para programmer Vibe menantang paywall \"Year in Sport\" Strava senilai $80",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "source": "Ars Technica",
+   "outlets": [
+    "Ars Technica"
+   ]
+  },
+  {
+   "no": 10,
+   "score": 2,
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "title_id": "CEO Microsoft mengkritik laboratorium AI karena menciptakan krisis keamanan dunia maya —lalu mengeruk keuntungan darinya",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
    "no": 11,
    "score": 10,
-   "title": "Block Anthropic traffic from your websites",
-   "url": "https://github.com/LEXUGE/robotic",
-   "hn_url": "https://news.ycombinator.com/item?id=50976255",
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "title_id": "Saya harap Anthropic tidak mengakhiri keberuntungan kami",
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "hn_url": "https://news.ycombinator.com/item?id=50991352",
    "source": "Hacker News",
-   "points": 1488,
-   "comments": 613
+   "points": 862,
+   "comments": 452
   },
   {
    "no": 12,
    "score": 10,
-   "title": "Goodbye, Anthropic",
-   "url": "https://verne.sh/goodbye-anthropic/",
-   "hn_url": "https://news.ycombinator.com/item?id=50983207",
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "hn_url": "https://news.ycombinator.com/item?id=50990681",
    "source": "Hacker News",
-   "points": 837,
-   "comments": 383
+   "points": 533,
+   "comments": 389
   },
   {
    "no": 13,
    "score": 9,
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "hn_url": "https://news.ycombinator.com/item?id=50980867",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "title_id": "Anthropic untuk mencegah Claude digunakan untuk melatih awal model AI baru",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50984048",
    "source": "Hacker News",
-   "points": 599,
-   "comments": 173
+   "points": 564,
+   "comments": 128
   },
   {
    "no": 14,
-   "score": 8,
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "hn_url": "https://news.ycombinator.com/item?id=50983657",
+   "score": 9,
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "title_id": "Studi EY menemukan bahwa nilai AI hilang jika pekerjaan tidak dirancang ulang",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "hn_url": "https://news.ycombinator.com/item?id=50984235",
    "source": "Hacker News",
-   "points": 402,
-   "comments": 127
+   "points": 316,
+   "comments": 219
   },
   {
    "no": 15,
    "score": 8,
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "hn_url": "https://news.ycombinator.com/item?id=50983734",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "title_id": "Unggah log agen Anda untuk mempercepat penelitian LLM sumber terbuka",
+   "url": "https://commontraces.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=50996047",
    "source": "Hacker News",
-   "points": 371,
-   "comments": 181
+   "points": 407,
+   "comments": 45
   },
   {
    "no": 16,
-   "score": 7,
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50984048",
+   "score": 8,
+   "title": "Claude sabotaged latest Strata release?",
+   "title_id": "Claude menyabotase rilis Strata terbaru?",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "hn_url": "https://news.ycombinator.com/item?id=50994725",
    "source": "Hacker News",
-   "points": 296,
-   "comments": 58
+   "points": 395,
+   "comments": 87
   },
   {
    "no": 17,
-   "score": 7,
-   "title": "Ask HN: Future of AI?",
-   "url": "https://news.ycombinator.com/item?id=50977135",
-   "hn_url": "https://news.ycombinator.com/item?id=50977135",
+   "score": 8,
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "title_id": "GPT‑Ada membantu para fisikawan membuat kemajuan dalam memecahkan masalah yang sudah ada selama puluhan tahun",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "hn_url": "https://news.ycombinator.com/item?id=50990663",
    "source": "Hacker News",
-   "points": 169,
-   "comments": 368
+   "points": 331,
+   "comments": 152
   },
   {
    "no": 18,
-   "score": 6,
-   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "hn_url": "https://news.ycombinator.com/item?id=50984235",
+   "score": 8,
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "title_id": "Anthropic merancang Rattle untuk mencegah penelitian ML",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "hn_url": "https://news.ycombinator.com/item?id=50984921",
    "source": "Hacker News",
-   "points": 145,
-   "comments": 68
+   "points": 301,
+   "comments": 98
   }
  ]
 }
