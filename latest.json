@@ -1,101 +1,109 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-24 13:00 WIB",
+ "sent": "2026-12-25 12:57 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 4 berita",
-  "The Verge: 6 berita",
-  "Ars Technica: 3 berita",
-  "MIT Tech Review: 2 berita",
+  "TechCrunch: 3 berita",
+  "The Verge: 4 berita",
+  "Ars Technica: 0 berita",
+  "MIT Tech Review: 1 berita",
   "The Decoder: 6 berita",
-  "Hacker News: 14 cerita AI >= 100 poin"
+  "Hacker News: 5 cerita AI >= 100 poin"
  ],
  "huggingface": [
-  "mistralai/NemoChonk-Nano-95B-A7B-Preview",
   "meta-models/Muse-Glimmer-1.5-30B",
+  "mistralai/NemoChonk-Nano-95B-A7B-Preview",
   "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "Qwen/Qwen4-35B-A3B",
   "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-  "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "Qwen/Qwen4-35B-A3B",
+  "zai-org/GLM-5.4",
   "unsloth/Muse-Glimmer-1.5-30B-GGUF"
  ],
  "items": [
   {
    "no": 1,
-   "score": 7,
-   "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "source": "The Decoder",
+   "score": 4,
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "title_id": "Membela agen AI penyair antikapitalis OpenAI",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 2,
-   "score": 6,
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "source": "TechCrunch",
+   "score": 3,
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "title_id": "Rabbit R1 'terlahir kembali' dengan pembaruan perangkat lunak OS3",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
    "outlets": [
-    "TechCrunch"
+    "The Verge"
    ]
   },
   {
    "no": 3,
-   "score": 6,
-   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 4,
-   "score": 5,
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-   "source": "Ars Technica",
-   "outlets": [
-    "Ars Technica"
-   ]
-  },
-  {
-   "no": 5,
-   "score": 4,
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 6,
-   "score": 4,
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "score": 2,
+   "title": "Why tech made us feel insane this year",
+   "title_id": "Alasan teknologi membuat kita merasa gila tahun ini",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
    ]
   },
   {
-   "no": 7,
-   "score": 4,
-   "title": "Coding agents can pause their own work to rewrite the software that runs them",
-   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "no": 4,
+   "score": 2,
+   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "title_id": "Bagaimana pencipta Claude Code, Boris Cherny, mengubah cara kerjanya dengan alat buatannya sendiri",
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
    ]
   },
   {
+   "no": 5,
+   "score": 2,
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "title_id": "Aplikasi daftar tugas populer Things kini bekerja sama dengan ChatGPT dan Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 6,
+   "score": 2,
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "title_id": "Karyawan Meta tahu bahwa jawaban AI dapat ‘mengalihkan lalu lintas dari penerbit’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 7,
+   "score": 2,
+   "title": "The night sky is not your server farm",
+   "title_id": "Langit malam bukan pusat server Anda",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
    "no": 8,
-   "score": 4,
-   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+   "score": 2,
+   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "title_id": "Gemini Helium for cyber adalah model AI terbaru Google untuk pertahanan dunia maya",
+   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -103,19 +111,21 @@
   },
   {
    "no": 9,
-   "score": 3,
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "source": "TechCrunch",
+   "score": 2,
+   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+   "title_id": "Anthropic mewajibkan pemohon hibah Claude untuk mengesampingkan klaim atas penelitian independen serupa",
+   "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 10,
-   "score": 3,
-   "title": "Friend’s AI pendant is now $999 per month",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "score": 2,
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "title_id": "OpenAI melanjutkan pengujian model yang menulis puisi dan mengadakan pernikahan",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
    "source": "The Verge",
    "outlets": [
     "The Verge"
@@ -124,82 +134,57 @@
   {
    "no": 11,
    "score": 10,
-   "title": "Tell HN: Claude is stopping my everything",
-   "url": "https://news.ycombinator.com/item?id=51019938",
-   "hn_url": "https://news.ycombinator.com/item?id=51019938",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "title_id": "Jensen Huang mengatakan Nvidia kini akan menjadi perusahaan model AI terdepan",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "hn_url": "https://news.ycombinator.com/item?id=51036170",
    "source": "Hacker News",
-   "points": 1595,
-   "comments": 721
+   "points": 1152,
+   "comments": 708
   },
   {
    "no": 12,
-   "score": 10,
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "hn_url": "https://news.ycombinator.com/item?id=51020354",
+   "score": 9,
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "title_id": "OpenAI Codex kini menolak untuk menggubah musik asli melalui MIDI, notasi, dan kode",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "hn_url": "https://news.ycombinator.com/item?id=51042083",
    "source": "Hacker News",
-   "points": 520,
-   "comments": 426
+   "points": 473,
+   "comments": 207
   },
   {
    "no": 13,
-   "score": 10,
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "hn_url": "https://news.ycombinator.com/item?id=51027707",
+   "score": 9,
+   "title": "OpenAI has banned composing music in Codex",
+   "title_id": "OpenAI telah melarang pembuatan musik di Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "hn_url": "https://news.ycombinator.com/item?id=51036911",
    "source": "Hacker News",
-   "points": 516,
-   "comments": 203
+   "points": 345,
+   "comments": 213
   },
   {
    "no": 14,
-   "score": 9,
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "hn_url": "https://news.ycombinator.com/item?id=51022703",
+   "score": 6,
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "title_id": "Tanya HN: Apakah menyewa Apple Studio M5 Ultra RAM 256 GB merupakan langganan AI terbaik?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "hn_url": "https://news.ycombinator.com/item?id=51039208",
    "source": "Hacker News",
-   "points": 573,
-   "comments": 185
+   "points": 125,
+   "comments": 124
   },
   {
    "no": 15,
-   "score": 8,
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "hn_url": "https://news.ycombinator.com/item?id=51026332",
+   "score": 6,
+   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+   "title_id": "Anthropic mengambil $265,62, memblokir akun saya 48 jam kemudian, dan menolak pengembalian dana [pdf]",
+   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+   "hn_url": "https://news.ycombinator.com/item?id=51043481",
    "source": "Hacker News",
-   "points": 394,
-   "comments": 183
-  },
-  {
-   "no": 16,
-   "score": 8,
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "url": "https://github.com/erfanzar/inferrex",
-   "hn_url": "https://news.ycombinator.com/item?id=51022963",
-   "source": "Hacker News",
-   "points": 315,
-   "comments": 96
-  },
-  {
-   "no": 17,
-   "score": 8,
-   "title": "Tell HN: Anthropic doesn't need you forever",
-   "url": "https://news.ycombinator.com/item?id=51025030",
-   "hn_url": "https://news.ycombinator.com/item?id=51025030",
-   "source": "Hacker News",
-   "points": 250,
-   "comments": 339
-  },
-  {
-   "no": 18,
-   "score": 7,
-   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "hn_url": "https://news.ycombinator.com/item?id=51019266",
-   "source": "Hacker News",
-   "points": 215,
-   "comments": 182
+   "points": 102,
+   "comments": 34
   }
  ]
 }
