@@ -1,65 +1,65 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-25 12:57 WIB",
+ "sent": "2026-12-26 12:50 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 3 berita",
-  "The Verge: 4 berita",
+  "TechCrunch: 1 berita",
+  "The Verge: 1 berita",
   "Ars Technica: 0 berita",
-  "MIT Tech Review: 1 berita",
-  "The Decoder: 6 berita",
-  "Hacker News: 5 cerita AI >= 100 poin"
+  "MIT Tech Review: 0 berita",
+  "The Decoder: 7 berita",
+  "Hacker News: 4 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "meta-models/Muse-Glimmer-1.5-30B",
   "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-  "Qwen/Qwen4-35B-A3B",
   "zai-org/GLM-5.4",
+  "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "Qwen/Qwen4-35B-A3B",
   "unsloth/Muse-Glimmer-1.5-30B-GGUF"
  ],
  "items": [
   {
    "no": 1,
-   "score": 4,
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "title_id": "Membela agen AI penyair antikapitalis OpenAI",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "source": "TechCrunch",
+   "score": 7,
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "title_id": "Agen nano-code2video open-source Nvidia mengubah kode menjadi adegan 3D yang dapat diedit",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 2,
-   "score": 3,
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "title_id": "Rabbit R1 'terlahir kembali' dengan pembaruan perangkat lunak OS3",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "source": "The Verge",
+   "score": 6,
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "title_id": "FlashCUA adalah alternatif open-source yang cepat untuk Skydive dari OpenAI untuk penggunaan komputer",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "source": "The Decoder",
    "outlets": [
-    "The Verge"
+    "The Decoder"
    ]
   },
   {
    "no": 3,
-   "score": 2,
-   "title": "Why tech made us feel insane this year",
-   "title_id": "Alasan teknologi membuat kita merasa gila tahun ini",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "source": "TechCrunch",
+   "score": 4,
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "title_id": "Pengadilan Belanda memerintahkan Meta untuk segera berhenti menjual kacamata pintar AI-nya",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 4,
-   "score": 2,
-   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-   "title_id": "Bagaimana pencipta Claude Code, Boris Cherny, mengubah cara kerjanya dengan alat buatannya sendiri",
-   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "score": 4,
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "title_id": "Studi menunjukkan bahwa agen AI masih kesulitan mengubah video rapat menjadi file editan jadi",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -67,54 +67,54 @@
   },
   {
    "no": 5,
-   "score": 2,
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "title_id": "Aplikasi daftar tugas populer Things kini bekerja sama dengan ChatGPT dan Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 6,
-   "score": 2,
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "title_id": "Karyawan Meta tahu bahwa jawaban AI dapat ‘mengalihkan lalu lintas dari penerbit’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge",
-   "outlets": [
-    "The Verge"
-   ]
-  },
-  {
-   "no": 7,
-   "score": 2,
-   "title": "The night sky is not your server farm",
-   "title_id": "Langit malam bukan pusat server Anda",
-   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "source": "The Verge",
-   "outlets": [
-    "The Verge"
-   ]
-  },
-  {
-   "no": 8,
-   "score": 2,
-   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-   "title_id": "Gemini Helium for cyber adalah model AI terbaru Google untuk pertahanan dunia maya",
-   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "score": 4,
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "title_id": "Bahkan agen AI terbaik masih melewatkan hampir sepertiga tugas sehari-hari, menurut temuan tolok ukur baru Google Deepmind",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
    ]
   },
   {
+   "no": 6,
+   "score": 3,
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "title_id": "Tahun 2026 adalah tahun di mana berhenti mengejar AI menjadi tren",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 7,
+   "score": 2,
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "title_id": "OpenAI menjelaskan bagaimana data pribadi Anda membentuk apa yang ditemukan ChatGPT di web",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "source": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ]
+  },
+  {
+   "no": 8,
+   "score": 2,
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "title_id": "Jensen Huang dan sisi gelap mitos pendiri",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
    "no": 9,
    "score": 2,
-   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-   "title_id": "Anthropic mewajibkan pemohon hibah Claude untuk mengesampingkan klaim atas penelitian independen serupa",
-   "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "title_id": "Model teks baru bertujuan untuk mengelabui detektor AI agar mengira teks tersebut ditulis oleh manusia",
+   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -122,69 +122,47 @@
   },
   {
    "no": 10,
-   "score": 2,
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "title_id": "OpenAI melanjutkan pengujian model yang menulis puisi dan mengadakan pernikahan",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge",
-   "outlets": [
-    "The Verge"
-   ]
+   "score": 8,
+   "title": "Inference Cooperative",
+   "title_id": "Inferensi Kooperatif",
+   "url": "https://docs.inference.coop/",
+   "hn_url": "https://news.ycombinator.com/item?id=51050669",
+   "source": "Hacker News",
+   "points": 332,
+   "comments": 117
   },
   {
    "no": 11,
-   "score": 10,
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "title_id": "Jensen Huang mengatakan Nvidia kini akan menjadi perusahaan model AI terdepan",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "hn_url": "https://news.ycombinator.com/item?id=51036170",
+   "score": 7,
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "title_id": "Karyawan Anthropic mengonfirmasi paranoia Opus 5.6 tentang aturan dan pembatas",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "hn_url": "https://news.ycombinator.com/item?id=51053188",
    "source": "Hacker News",
-   "points": 1152,
-   "comments": 708
+   "points": 294,
+   "comments": 174
   },
   {
    "no": 12,
-   "score": 9,
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-   "title_id": "OpenAI Codex kini menolak untuk menggubah musik asli melalui MIDI, notasi, dan kode",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "hn_url": "https://news.ycombinator.com/item?id=51042083",
+   "score": 7,
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "title_id": "Tanya HN: Apakah Anthropic menggunakan jejak Claude yang sudah memilih untuk tidak ikut serta untuk membangun lingkungan RL?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "hn_url": "https://news.ycombinator.com/item?id=51050528",
    "source": "Hacker News",
-   "points": 473,
-   "comments": 207
+   "points": 283,
+   "comments": 191
   },
   {
    "no": 13,
-   "score": 9,
-   "title": "OpenAI has banned composing music in Codex",
-   "title_id": "OpenAI telah melarang pembuatan musik di Codex",
-   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-   "hn_url": "https://news.ycombinator.com/item?id=51036911",
-   "source": "Hacker News",
-   "points": 345,
-   "comments": 213
-  },
-  {
-   "no": 14,
    "score": 6,
-   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-   "title_id": "Tanya HN: Apakah menyewa Apple Studio M5 Ultra RAM 256 GB merupakan langganan AI terbaik?",
-   "url": "https://news.ycombinator.com/item?id=51039208",
-   "hn_url": "https://news.ycombinator.com/item?id=51039208",
+   "title": "Evil Attractor States in LLMs",
+   "title_id": "Keadaan Penarik Buruk dalam LLM",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "hn_url": "https://news.ycombinator.com/item?id=51054983",
    "source": "Hacker News",
-   "points": 125,
-   "comments": 124
-  },
-  {
-   "no": 15,
-   "score": 6,
-   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-   "title_id": "Anthropic mengambil $265,62, memblokir akun saya 48 jam kemudian, dan menolak pengembalian dana [pdf]",
-   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-   "hn_url": "https://news.ycombinator.com/item?id=51043481",
-   "source": "Hacker News",
-   "points": 102,
-   "comments": 34
+   "points": 154,
+   "comments": 99
   }
  ]
 }
