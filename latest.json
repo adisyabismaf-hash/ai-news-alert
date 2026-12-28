@@ -1,54 +1,54 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-27 12:41 WIB",
+ "sent": "2026-12-28 13:24 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 2 berita",
+  "TechCrunch: 3 berita",
   "The Verge: 0 berita",
   "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
-  "The Decoder: 9 berita",
-  "Hacker News: 6 cerita AI >= 100 poin"
+  "The Decoder: 6 berita",
+  "Hacker News: 10 cerita AI >= 100 poin"
  ],
  "huggingface": [
-  "meta-models/Muse-Glimmer-1.5-30B",
   "zai-org/GLM-5.4",
+  "meta-models/Muse-Glimmer-1.5-30B",
   "mistralai/NemoChonk-Nano-95B-A7B-Preview",
   "Qwen/Qwen4-35B-A3B",
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-  "FermionResearch/Neutrino-2"
+  "FermionResearch/Neutrino-2",
+  "TelegramMessenger/TinyASR",
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214"
  ],
  "items": [
   {
    "no": 1,
-   "score": 6,
-   "title": "Researchers test AI agents on cloning popular open-source software without source code",
-   "title_id": "Para peneliti menguji agen AI untuk mengkloning perangkat lunak open-source populer tanpa kode sumber",
-   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-   "source": "The Decoder",
+   "score": 4,
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "title_id": "Trump memperingatkan Partai Republik bahwa RUU ekspor chip akan membuat serangan terhadap Taiwan ‘tidak terhindarkan’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 2,
-   "score": 5,
-   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-   "title_id": "Mistral 5 Nano naik 11 poin dalam uji agen pengodean setelah pembaruan Vibe",
-   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-   "source": "The Decoder",
+   "score": 3,
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "title_id": "Asia-Pasifik mengakhiri tahun 2026 dengan siaga siber tinggi",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 3,
    "score": 3,
-   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-   "title_id": "\"Model 7\" internal Anthropic dapat memecahkan masalah yang kompleks tanpa menunjukkan proses kerjanya",
-   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "title_id": "Model AI menganggap GPT-6.2 Astra sangat lucu, tetapi manusia tidak",
+   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -57,32 +57,31 @@
   {
    "no": 4,
    "score": 3,
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "title_id": "Studi menemukan bahwa chatbot AI mengabaikan saran medis yang aman ketika pengguna menolak",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch",
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 5,
-   "score": 3,
-   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "title_id": "AI menghasilkan lebih dari 100.000 kutipan palsu dalam makalah ilmiah tahun lalu, dan hampir setengahnya luput dari tinjauan sejawat",
-   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "title_id": "Hy World 3 dari Tencent mengubah teks atau gambar menjadi dunia 3D yang dapat diedit",
+   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
    ]
   },
   {
+   "no": 5,
+   "score": 2,
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "title_id": "Google mengatakan pihaknya menambahkan pembatas untuk mencegah Gemini melemahkan kriptografi",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
    "no": 6,
-   "score": 3,
-   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-   "title_id": "Alibaba mengatakan model musik AI barunya, HappyShrimp 2.0, dapat meniru suara, aksen, dan segalanya dari seorang penyanyi",
-   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "score": 2,
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "title_id": "Google Deepmind meluncurkan perlindungan baru untuk mencegah Gemini membantu membobol enkripsi",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -90,10 +89,10 @@
   },
   {
    "no": 7,
-   "score": 3,
-   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-   "title_id": "Tencent mengklaim Hy4.1 Flash hampir setara dengan Deepseek untuk pekerjaan kantor dengan biaya jauh lebih murah",
-   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "score": 2,
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "title_id": "\"Poisonless Poisoning\" memungkinkan para peneliti menanamkan backdoor di model AI dengan sedikit penyesuaian pada prompt pelatihan",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -101,10 +100,10 @@
   },
   {
    "no": 8,
-   "score": 3,
-   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "title_id": "Claude Opus 5.6 terlalu berlebihan dalam mematuhi aturan dan diam-diam menghapus data penelitian",
-   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "score": 2,
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "title_id": "OpenAI mengatakan bahwa AI-nya kini telah memecahkan versi yang lebih sulit dari Masalah Penghargaan Milenium",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -112,10 +111,10 @@
   },
   {
    "no": 9,
-   "score": 3,
-   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-   "title_id": "Para peneliti menghilangkan 97% neuron dari model Qwen Alibaba dan menemukan inti penalarannya masih utuh",
-   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "score": 2,
+   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "title_id": "Detektor AI Pangram tidak seandal yang dipikirkan sebagian orang, menurut pengujian baru",
+   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -123,80 +122,91 @@
   },
   {
    "no": 10,
-   "score": 2,
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "title_id": "Peretasan kripto Korea Utara dilaporkan didukung oleh AI dan rekayasa sosial",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
+   "score": 10,
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "title_id": "Teknisi Anthropic mengonfirmasi pemasangan trojan di Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "hn_url": "https://news.ycombinator.com/item?id=51080837",
+   "source": "Hacker News",
+   "points": 810,
+   "comments": 220
   },
   {
    "no": 11,
    "score": 10,
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "title_id": "AI Frontier hadir dalam model terbuka seukuran laptop sekitar 11 bulan kemudian",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "hn_url": "https://news.ycombinator.com/item?id=51062875",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "title_id": "Kata tahun ini di Jepang adalah 'gyurareru', istilah untuk kehilangan pekerjaan karena AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "hn_url": "https://news.ycombinator.com/item?id=51072023",
    "source": "Hacker News",
-   "points": 913,
-   "comments": 371
+   "points": 541,
+   "comments": 266
   },
   {
    "no": 12,
-   "score": 8,
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "title_id": "Pengabaian saran medis yang aman oleh LLM karena penolakan pasien",
-   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "hn_url": "https://news.ycombinator.com/item?id=51058031",
+   "score": 9,
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "title_id": "Chip AI Nvidia menggunakan 6–9% dari kapasitas EUV dunia, naik dari 1% pada tahun 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "hn_url": "https://news.ycombinator.com/item?id=51073598",
    "source": "Hacker News",
-   "points": 201,
-   "comments": 210
+   "points": 390,
+   "comments": 302
   },
   {
    "no": 13,
-   "score": 7,
-   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-   "title_id": "Ternyata kabar tentang agen OpenAI yang bertindak di luar kendali dan menciptakan seorang putri adalah bohong belaka",
-   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-   "hn_url": "https://news.ycombinator.com/item?id=51062008",
+   "score": 8,
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "title_id": "Insinyur Anthropic: \"Claude harus diizinkan untuk membunuh dalam situasi tertentu\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "hn_url": "https://news.ycombinator.com/item?id=51079241",
    "source": "Hacker News",
-   "points": 252,
-   "comments": 144
+   "points": 224,
+   "comments": 215
   },
   {
    "no": 14,
    "score": 7,
-   "title": "Ask HN: How are you hoping to build a business in the AI era?",
-   "title_id": "Tanya HN: Bagaimana Anda berharap untuk membangun bisnis di era AI?",
-   "url": "https://news.ycombinator.com/item?id=51063812",
-   "hn_url": "https://news.ycombinator.com/item?id=51063812",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "title_id": "Anthropic mencoba menyembunyikan kiriman di HN terkait kewenangan untuk mematikan Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "hn_url": "https://news.ycombinator.com/item?id=51080871",
    "source": "Hacker News",
-   "points": 170,
-   "comments": 233
+   "points": 288,
+   "comments": 84
   },
   {
    "no": 15,
-   "score": 6,
-   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "title_id": "Apakah deteksi luapan buffer sudah bersih di Qwen3-32B?",
-   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-   "hn_url": "https://news.ycombinator.com/item?id=51066798",
+   "score": 7,
+   "title": "AI debt insurance cost surges to record level",
+   "title_id": "Biaya asuransi utang AI melonjak ke level tertinggi sepanjang masa",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "hn_url": "https://news.ycombinator.com/item?id=51077249",
    "source": "Hacker News",
-   "points": 142,
-   "comments": 34
+   "points": 214,
+   "comments": 152
   },
   {
    "no": 16,
-   "score": 6,
-   "title": "US bill would require identity checks to download certain AI models",
-   "title_id": "RUU AS akan mewajibkan pemeriksaan identitas untuk mengunduh model AI tertentu",
-   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "hn_url": "https://news.ycombinator.com/item?id=51068225",
+   "score": 7,
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "title_id": "Perlindungan Kriptoanalisis Khusus untuk Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "hn_url": "https://news.ycombinator.com/item?id=51074534",
    "source": "Hacker News",
-   "points": 118,
-   "comments": 57
+   "points": 175,
+   "comments": 211
+  },
+  {
+   "no": 17,
+   "score": 6,
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "title_id": "Karyawan Anthropic: Claude 'Seharusnya Diizinkan untuk Membunuh dalam Beberapa Keadaan'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "hn_url": "https://news.ycombinator.com/item?id=51080089",
+   "source": "Hacker News",
+   "points": 151,
+   "comments": 8
   }
  ]
 }
