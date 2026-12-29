@@ -1,7 +1,7 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-29 07:47 WIB",
+ "sent": "2026-12-29 14:03 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 3 berita",
@@ -9,15 +9,15 @@
   "Ars Technica: 1 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 7 berita",
-  "Hacker News: 9 cerita AI >= 100 poin"
+  "Hacker News: 8 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "zai-org/GLM-5.4",
   "TelegramMessenger/TinyASR",
   "meta-models/Muse-Glimmer-1.5-30B",
   "Qwen/Qwen4-35B-A3B",
-  "mistralai/NemoChonk-Nano-95B-A7B-Preview",
   "FermionResearch/Neutrino-2",
+  "mistralai/NemoChonk-Nano-95B-A7B-Preview",
   "deepseek-ai/DeepSeek-V4.1-Flash-1214"
  ],
  "items": [
@@ -25,7 +25,6 @@
    "no": 1,
    "score": 7,
    "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-   "title_id": "Google akan melarang agen AI mengakses platform pengelola iklannya mulai Januari 2027",
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
    "source": "The Decoder",
    "outlets": [
@@ -36,7 +35,6 @@
    "no": 2,
    "score": 4,
    "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-   "title_id": "Prompt yang tidak jelas menghambat agen pengodean AI Anda, menurut tolok ukur baru",
    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
    "source": "The Decoder",
    "outlets": [
@@ -47,7 +45,6 @@
    "no": 3,
    "score": 4,
    "title": "Users could be liable for what AI agents do, even when they have little control over them",
-   "title_id": "Pengguna dapat bertanggung jawab atas tindakan agen AI, meskipun mereka memiliki sedikit kendali atas agen tersebut",
    "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
    "source": "The Decoder",
    "outlets": [
@@ -58,7 +55,6 @@
    "no": 4,
    "score": 4,
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "title_id": "Trump menolak menandatangani RUU pengendalian ekspor AI yang lebih ketat — tetapi akan membiarkannya menjadi undang-undang",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
    "source": "The Verge",
    "outlets": [
@@ -69,7 +65,6 @@
    "no": 5,
    "score": 4,
    "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-   "title_id": "Agen AI dan tinjauan sejawat yang dibantu AI sedang menstandarkan metode statistik di seluruh bidang sains",
    "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
    "source": "The Decoder",
    "outlets": [
@@ -80,7 +75,6 @@
    "no": 6,
    "score": 4,
    "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-   "title_id": "Trump memperingatkan bahwa pengawasan ekspor chip AS yang lebih ketat dapat memicu Perang Dunia III dan serangan ke Taiwan",
    "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
    "source": "The Decoder",
    "outlets": [
@@ -91,7 +85,6 @@
    "no": 7,
    "score": 3,
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "title_id": "Hadiah AI untuk para pekerja pada tahun 2027 mungkin berupa lebih banyak celah keamanan yang harus diperbaiki",
    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "source": "TechCrunch",
    "outlets": [
@@ -102,7 +95,6 @@
    "no": 8,
    "score": 3,
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "title_id": "Ketika OpenAI meluncurkan peta jalan Anda: 5 pelajaran untuk para pendiri AI pada tahun 2027",
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
    "source": "TechCrunch",
    "outlets": [
@@ -113,7 +105,6 @@
    "no": 9,
    "score": 3,
    "title": "2026 was the year that AI changed security forever",
-   "title_id": "Tahun 2026 adalah tahun di mana AI mengubah keamanan selamanya",
    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
    "source": "Ars Technica",
    "outlets": [
@@ -124,7 +115,6 @@
    "no": 10,
    "score": 2,
    "title": "Can a word-guessing game keep AI under control?",
-   "title_id": "Dapatkah permainan tebak kata mengendalikan AI?",
    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
    "source": "TechCrunch",
    "outlets": [
@@ -134,90 +124,82 @@
   {
    "no": 11,
    "score": 10,
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "title_id": "Teknisi Anthropic mengonfirmasi pemasangan trojan di Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "hn_url": "https://news.ycombinator.com/item?id=51080837",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "hn_url": "https://news.ycombinator.com/item?id=51086611",
    "source": "Hacker News",
-   "points": 2870,
-   "comments": 756
+   "points": 1964,
+   "comments": 567
   },
   {
    "no": 12,
    "score": 10,
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "title_id": "Anthropic mencuri karya para peneliti dan memblokir akun mereka?",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "hn_url": "https://news.ycombinator.com/item?id=51086611",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "hn_url": "https://news.ycombinator.com/item?id=51093851",
    "source": "Hacker News",
-   "points": 1780,
-   "comments": 523
+   "points": 883,
+   "comments": 305
   },
   {
    "no": 13,
    "score": 9,
-   "title": "Check if Claude's trojan ran on your device",
-   "title_id": "Periksa apakah trojan Claude berjalan di perangkat Anda",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "hn_url": "https://news.ycombinator.com/item?id=51093851",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "hn_url": "https://news.ycombinator.com/item?id=51093131",
    "source": "Hacker News",
-   "points": 593,
-   "comments": 182
+   "points": 478,
+   "comments": 246
   },
   {
    "no": 14,
-   "score": 8,
-   "title": "SomebodyGPT – Humans Replace AI",
-   "title_id": "SomebodyGPT – Manusia Menggantikan AI",
-   "url": "https://somebodygpt.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=51086663",
+   "score": 9,
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "hn_url": "https://news.ycombinator.com/item?id=51097445",
    "source": "Hacker News",
-   "points": 375,
-   "comments": 177
+   "points": 392,
+   "comments": 266
   },
   {
    "no": 15,
    "score": 8,
-   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-   "title_id": "Anthropic mencoba menyembunyikan kiriman di HN terkait wewenang pembunuhan untuk Claude",
-   "url": "https://news.ycombinator.com/item?id=51080871",
-   "hn_url": "https://news.ycombinator.com/item?id=51080871",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "hn_url": "https://news.ycombinator.com/item?id=51093899",
    "source": "Hacker News",
-   "points": 335,
-   "comments": 107
+   "points": 480,
+   "comments": 93
   },
   {
    "no": 16,
    "score": 8,
-   "title": "Fraude – Anthropic Wall of Shame",
-   "title_id": "Penipuan – Dinding Aib Anthropic",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "hn_url": "https://news.ycombinator.com/item?id=51093899",
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=51086663",
    "source": "Hacker News",
-   "points": 332,
-   "comments": 70
+   "points": 388,
+   "comments": 176
   },
   {
    "no": 17,
    "score": 7,
-   "title": "The Mind of a DeepSeek Engineer",
-   "title_id": "Pikiran Seorang Teknisi DeepSeek",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "hn_url": "https://news.ycombinator.com/item?id=51093131",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "hn_url": "https://news.ycombinator.com/item?id=51098769",
    "source": "Hacker News",
-   "points": 252,
-   "comments": 131
+   "points": 237,
+   "comments": 125
   },
   {
    "no": 18,
    "score": 6,
-   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-   "title_id": "Karyawan Anthropic: Claude 'Seharusnya Diizinkan untuk Membunuh dalam Beberapa Keadaan'",
-   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-   "hn_url": "https://news.ycombinator.com/item?id=51080089",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "hn_url": "https://news.ycombinator.com/item?id=51091536",
    "source": "Hacker News",
-   "points": 158,
-   "comments": 9
+   "points": 159,
+   "comments": 26
   }
  ]
 }
