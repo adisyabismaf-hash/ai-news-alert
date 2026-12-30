@@ -1,41 +1,43 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-29 14:03 WIB",
+ "sent": "2026-12-30 10:28 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 3 berita",
-  "The Verge: 4 berita",
-  "Ars Technica: 1 berita",
+  "TechCrunch: 5 berita",
+  "The Verge: 5 berita",
+  "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 7 berita",
-  "Hacker News: 8 cerita AI >= 100 poin"
+  "Hacker News: 11 cerita AI >= 100 poin"
  ],
  "huggingface": [
-  "zai-org/GLM-5.4",
   "TelegramMessenger/TinyASR",
+  "zai-org/GLM-5.4",
+  "FermionResearch/Neutrino-2",
   "meta-models/Muse-Glimmer-1.5-30B",
   "Qwen/Qwen4-35B-A3B",
-  "FermionResearch/Neutrino-2",
   "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  "neuphonic/neutts-mini-1"
  ],
  "items": [
   {
    "no": 1,
-   "score": 7,
-   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "source": "The Decoder",
+   "score": 5,
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "title_id": "Taruhan startup terbesar Nvidia sejak 2023, mulai dari lab AI hingga robot",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch",
    "outlets": [
-    "The Decoder"
+    "TechCrunch"
    ]
   },
   {
    "no": 2,
    "score": 4,
-   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "title_id": "OpenAI memprioritaskan pendapatan dan efisiensi di atas pertumbuhan pengguna menjelang IPO yang direncanakannya",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -44,8 +46,9 @@
   {
    "no": 3,
    "score": 4,
-   "title": "Users could be liable for what AI agents do, even when they have little control over them",
-   "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "title_id": "Agen pengodean AI bekerja lebih baik dan lebih murah ketika Anda memecat bos mereka, demikian saran dari pengujian Microsoft",
+   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -53,49 +56,54 @@
   },
   {
    "no": 4,
-   "score": 4,
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "source": "The Verge",
-   "outlets": [
-    "The Verge"
-   ]
-  },
-  {
-   "no": 5,
-   "score": 4,
-   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 6,
-   "score": 4,
-   "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-   "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-   "source": "The Decoder",
-   "outlets": [
-    "The Decoder"
-   ]
-  },
-  {
-   "no": 7,
    "score": 3,
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "title_id": "Kami menggali, kami mendesak, kami memublikasikan: berita eksklusif favorit kami tahun 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
    ]
   },
   {
-   "no": 8,
+   "no": 5,
    "score": 3,
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "title_id": "Biaya penggunaan AI akan menjadi lebih murah, dan biaya pembuatannya akan menjadi lebih mahal, pada tahun 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 6,
+   "score": 2,
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "title_id": "Meta telah menjual cerita indah tentang AI, tetapi secara pribadi, kepala bagian AI-nya menggambarkan gambaran yang berbeda",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
+   "no": 7,
+   "score": 2,
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "title_id": "Kepala AI Meta menyebut manusia ‘bodoh’ dan memprediksi masyarakat pasca-AI di mana manusia tidak bekerja",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 8,
+   "score": 2,
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "title_id": "CEO XPeng mengatakan robot humanoid bisa menjadi lebih menguntungkan daripada mobilnya",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
    "source": "TechCrunch",
    "outlets": [
     "TechCrunch"
@@ -103,103 +111,113 @@
   },
   {
    "no": 9,
-   "score": 3,
-   "title": "2026 was the year that AI changed security forever",
-   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "source": "Ars Technica",
+   "score": 2,
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "title_id": "Seseorang mungkin telah membuktikan sebagian dari \"teori kesatuan besar matematika\" dengan AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "source": "The Decoder",
    "outlets": [
-    "Ars Technica"
+    "The Decoder"
    ]
   },
   {
    "no": 10,
    "score": 2,
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch",
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "title_id": "Peretas mencuri kode dari dua model AI Gemini milik Google",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "source": "The Decoder",
    "outlets": [
-    "TechCrunch"
+    "The Decoder"
    ]
   },
   {
    "no": 11,
    "score": 10,
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "hn_url": "https://news.ycombinator.com/item?id=51086611",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "title_id": "Saya mulai merasa perlu ada pengacara saat berbicara dengan Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "hn_url": "https://news.ycombinator.com/item?id=51104148",
    "source": "Hacker News",
-   "points": 1964,
-   "comments": 567
+   "points": 913,
+   "comments": 409
   },
   {
    "no": 12,
    "score": 10,
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "hn_url": "https://news.ycombinator.com/item?id=51093851",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "title_id": "Sony memperbarui kebijakan privasi PlayStation dengan aturan AI yang tidak dapat ditolak oleh pengguna",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51102198",
    "source": "Hacker News",
-   "points": 883,
-   "comments": 305
+   "points": 699,
+   "comments": 397
   },
   {
    "no": 13,
-   "score": 9,
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "hn_url": "https://news.ycombinator.com/item?id=51093131",
+   "score": 10,
+   "title": "Why Anthropic is a bad company",
+   "title_id": "Alasan Anthropic adalah perusahaan yang buruk",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "hn_url": "https://news.ycombinator.com/item?id=51107845",
    "source": "Hacker News",
-   "points": 478,
-   "comments": 246
+   "points": 649,
+   "comments": 291
   },
   {
    "no": 14,
-   "score": 9,
-   "title": "Removing a fraud prevention test from Claude",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "hn_url": "https://news.ycombinator.com/item?id=51097445",
+   "score": 10,
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "title_id": "Anthropic menghapus fitur Claude yang diam-diam memindai perangkat Anda",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "hn_url": "https://news.ycombinator.com/item?id=51101985",
    "source": "Hacker News",
-   "points": 392,
-   "comments": 266
+   "points": 630,
+   "comments": 254
   },
   {
    "no": 15,
-   "score": 8,
-   "title": "Fraude – Anthropic Wall of Shame",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "hn_url": "https://news.ycombinator.com/item?id=51093899",
+   "score": 9,
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "title_id": "Setiap insiden \"AI nakal\" dipicu untuk menjadi nakal",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "hn_url": "https://news.ycombinator.com/item?id=51098769",
    "source": "Hacker News",
-   "points": 480,
-   "comments": 93
+   "points": 462,
+   "comments": 234
   },
   {
    "no": 16,
    "score": 8,
-   "title": "SomebodyGPT – Humans Replace AI",
-   "url": "https://somebodygpt.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=51086663",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "title_id": "Marlin-4B, model 2,6 GB yang mengalahkan Mistral 24B dan Gemma 12B pada 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "hn_url": "https://news.ycombinator.com/item?id=51105330",
    "source": "Hacker News",
-   "points": 388,
-   "comments": 176
+   "points": 465,
+   "comments": 119
   },
   {
    "no": 17,
    "score": 7,
-   "title": "Every \"rogue AI\" incident was prompted to go rogue",
-   "url": "https://emeraldbook.org/news/dec-2526-2/",
-   "hn_url": "https://news.ycombinator.com/item?id=51098769",
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "title_id": "Tampilkan HN: Kanti TTS – 254KB Hanya CPU, Model TTS Neural Open-Source",
+   "url": "https://kantiai.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=51104266",
    "source": "Hacker News",
-   "points": 237,
-   "comments": 125
+   "points": 215,
+   "comments": 78
   },
   {
    "no": 18,
    "score": 6,
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "hn_url": "https://news.ycombinator.com/item?id=51091536",
+   "title": "Anthropic has lost the plot",
+   "title_id": "Anthropic sudah kehilangan arah",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "hn_url": "https://news.ycombinator.com/item?id=51101800",
    "source": "Hacker News",
-   "points": 159,
-   "comments": 26
+   "points": 192,
+   "comments": 47
   }
  ]
 }
