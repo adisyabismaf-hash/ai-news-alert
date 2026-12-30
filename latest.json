@@ -1,7 +1,7 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-30 10:28 WIB",
+ "sent": "2026-12-30 13:19 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 5 berita",
@@ -9,7 +9,7 @@
   "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 7 berita",
-  "Hacker News: 11 cerita AI >= 100 poin"
+  "Hacker News: 10 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "TelegramMessenger/TinyASR",
@@ -36,7 +36,7 @@
    "no": 2,
    "score": 4,
    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-   "title_id": "OpenAI memprioritaskan pendapatan dan efisiensi di atas pertumbuhan pengguna menjelang IPO yang direncanakannya",
+   "title_id": "OpenAI memprioritaskan pendapatan dan efisiensi dibandingkan pertumbuhan pengguna menjelang IPO yang direncanakannya",
    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
    "source": "The Decoder",
    "outlets": [
@@ -58,7 +58,7 @@
    "no": 4,
    "score": 3,
    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "title_id": "Kami menggali, kami mendesak, kami memublikasikan: berita eksklusif favorit kami tahun 2026",
+   "title_id": "Kami menggali, kami terus berusaha, kami memublikasikan: berita eksklusif favorit kami tahun 2026",
    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
    "source": "TechCrunch",
    "outlets": [
@@ -113,7 +113,7 @@
    "no": 9,
    "score": 2,
    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-   "title_id": "Seseorang mungkin telah membuktikan sebagian dari \"teori kesatuan besar matematika\" dengan AI",
+   "title_id": "Seseorang mungkin telah membuktikan bagian dari \"teori kesatuan besar matematika\" dengan AI",
    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
    "source": "The Decoder",
    "outlets": [
@@ -139,8 +139,8 @@
    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
    "hn_url": "https://news.ycombinator.com/item?id=51104148",
    "source": "Hacker News",
-   "points": 913,
-   "comments": 409
+   "points": 929,
+   "comments": 413
   },
   {
    "no": 12,
@@ -150,8 +150,8 @@
    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "hn_url": "https://news.ycombinator.com/item?id=51102198",
    "source": "Hacker News",
-   "points": 699,
-   "comments": 397
+   "points": 704,
+   "comments": 405
   },
   {
    "no": 13,
@@ -161,8 +161,8 @@
    "url": "https://osano.ai/words/anthropic-is-evil",
    "hn_url": "https://news.ycombinator.com/item?id=51107845",
    "source": "Hacker News",
-   "points": 649,
-   "comments": 291
+   "points": 675,
+   "comments": 308
   },
   {
    "no": 14,
@@ -172,41 +172,41 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "hn_url": "https://news.ycombinator.com/item?id=51101985",
    "source": "Hacker News",
-   "points": 630,
+   "points": 642,
    "comments": 254
   },
   {
    "no": 15,
-   "score": 9,
-   "title": "Every \"rogue AI\" incident was prompted to go rogue",
-   "title_id": "Setiap insiden \"AI nakal\" dipicu untuk menjadi nakal",
-   "url": "https://emeraldbook.org/news/dec-2526-2/",
-   "hn_url": "https://news.ycombinator.com/item?id=51098769",
-   "source": "Hacker News",
-   "points": 462,
-   "comments": 234
-  },
-  {
-   "no": 16,
    "score": 8,
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "title_id": "Marlin-4B, model 2,6 GB yang mengalahkan Mistral 24B dan Gemma 12B pada 115T/s",
    "url": "https://github.com/simeronAI/marlin",
    "hn_url": "https://news.ycombinator.com/item?id=51105330",
    "source": "Hacker News",
-   "points": 465,
-   "comments": 119
+   "points": 495,
+   "comments": 124
   },
   {
-   "no": 17,
+   "no": 16,
    "score": 7,
    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
    "title_id": "Tampilkan HN: Kanti TTS – 254KB Hanya CPU, Model TTS Neural Open-Source",
    "url": "https://kantiai.com/",
    "hn_url": "https://news.ycombinator.com/item?id=51104266",
    "source": "Hacker News",
-   "points": 215,
-   "comments": 78
+   "points": 217,
+   "comments": 79
+  },
+  {
+   "no": 17,
+   "score": 7,
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "title_id": "Apa itu \"Glistening Summit\"? Bukti lebih banyak pengambilan sidik jari di dalam Claude?",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "hn_url": "https://news.ycombinator.com/item?id=51104907",
+   "source": "Hacker News",
+   "points": 201,
+   "comments": 27
   },
   {
    "no": 18,
@@ -216,8 +216,8 @@
    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
    "hn_url": "https://news.ycombinator.com/item?id=51101800",
    "source": "Hacker News",
-   "points": 192,
-   "comments": 47
+   "points": 193,
+   "comments": 50
   }
  ]
 }
