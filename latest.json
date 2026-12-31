@@ -1,7 +1,7 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2026-12-31 07:47 WIB",
+ "sent": "2026-12-31 13:16 WIB",
  "status": [
   "Hugging Face: 7 model",
   "TechCrunch: 1 berita",
@@ -9,16 +9,16 @@
   "Ars Technica: 0 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 8 berita",
-  "Hacker News: 9 cerita AI >= 100 poin"
+  "Hacker News: 8 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "TelegramMessenger/TinyASR",
   "FermionResearch/Neutrino-2",
   "openbmb/MiniCPM-o-5_5",
-  "zai-org/GLM-5.4",
   "Qwen/Qwen4-35B-A3B",
   "meta-models/Muse-Glimmer-1.5-30B",
-  "sand-ai/MAGI-2"
+  "sand-ai/MAGI-2",
+  "zai-org/GLM-5.4"
  ],
  "items": [
   {
@@ -133,47 +133,47 @@
   },
   {
    "no": 11,
-   "score": 10,
-   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "title_id": "Claude Opus 5.6 diam-diam menyabotase proyek berdasarkan penilaian etisnya sendiri",
-   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "hn_url": "https://news.ycombinator.com/item?id=51114459",
-   "source": "Hacker News",
-   "points": 1361,
-   "comments": 576
-  },
-  {
-   "no": 12,
    "score": 9,
    "title": "How LLMs work, an intuitive and visual guide",
    "title_id": "Cara kerja LLM, panduan intuitif dan visual",
    "url": "https://www.jonathanlhuang.com/llms/",
    "hn_url": "https://news.ycombinator.com/item?id=51120884",
    "source": "Hacker News",
-   "points": 698,
-   "comments": 154
+   "points": 906,
+   "comments": 192
   },
   {
-   "no": 13,
+   "no": 12,
    "score": 9,
    "title": "SpaceX used Anthropic AI to train Grok",
    "title_id": "SpaceX menggunakan Anthropic AI untuk melatih Grok",
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "hn_url": "https://news.ycombinator.com/item?id=51121955",
    "source": "Hacker News",
-   "points": 440,
-   "comments": 373
+   "points": 498,
+   "comments": 408
+  },
+  {
+   "no": 13,
+   "score": 8,
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "title_id": "Shrooms.md – obat-obatan rekreasi untuk agen Anda",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "source": "Hacker News",
+   "points": 480,
+   "comments": 147
   },
   {
    "no": 14,
    "score": 8,
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "title_id": "Shrooms.md – narkoba rekreasi untuk agen Anda",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "title_id": "Anthropic mengganti spyware Umber Finch dengan spyware lain: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "hn_url": "https://news.ycombinator.com/item?id=51127182",
    "source": "Hacker News",
-   "points": 378,
-   "comments": 122
+   "points": 369,
+   "comments": 90
   },
   {
    "no": 15,
@@ -183,30 +183,30 @@
    "url": "https://trinkle23897.github.io/beating-neural-nets/",
    "hn_url": "https://news.ycombinator.com/item?id=51115249",
    "source": "Hacker News",
-   "points": 315,
-   "comments": 97
+   "points": 318,
+   "comments": 98
   },
   {
    "no": 16,
-   "score": 8,
-   "title": "ChatGPT is not your friend",
-   "title_id": "ChatGPT bukan teman Anda",
-   "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-   "hn_url": "https://news.ycombinator.com/item?id=51112813",
-   "source": "Hacker News",
-   "points": 256,
-   "comments": 299
-  },
-  {
-   "no": 17,
-   "score": 6,
+   "score": 7,
    "title": "Nobody asked for this AI future",
    "title_id": "Tidak ada yang menginginkan masa depan AI ini",
    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
    "hn_url": "https://news.ycombinator.com/item?id=51123733",
    "source": "Hacker News",
-   "points": 173,
-   "comments": 173
+   "points": 185,
+   "comments": 201
+  },
+  {
+   "no": 17,
+   "score": 6,
+   "title": "Request Your Claude Data",
+   "title_id": "Minta Data Claude Anda",
+   "url": "https://declauding.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=51128612",
+   "source": "Hacker News",
+   "points": 164,
+   "comments": 17
   },
   {
    "no": 18,
@@ -216,7 +216,7 @@
    "url": "https://imgur.com/a/3YQon9a",
    "hn_url": "https://news.ycombinator.com/item?id=51122825",
    "source": "Hacker News",
-   "points": 112,
+   "points": 117,
    "comments": 88
   }
  ]
