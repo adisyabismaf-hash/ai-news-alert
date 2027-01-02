@@ -1,32 +1,31 @@
 {
  "bot": "Tony",
  "track": "ai",
- "sent": "2027-01-01 13:50 WIB",
+ "sent": "2027-01-02 07:45 WIB",
  "status": [
   "Hugging Face: 7 model",
-  "TechCrunch: 2 berita",
-  "The Verge: 1 berita",
-  "Ars Technica: 0 berita",
+  "TechCrunch: 1 berita",
+  "The Verge: 3 berita",
+  "Ars Technica: 1 berita",
   "MIT Tech Review: 0 berita",
   "The Decoder: 5 berita",
-  "Hacker News: 17 cerita AI >= 100 poin"
+  "Hacker News: 9 cerita AI >= 100 poin"
  ],
  "huggingface": [
   "TelegramMessenger/TinyASR",
   "openbmb/MiniCPM-o-5_5",
   "Qwen/Qwen4-35B-A3B",
   "sand-ai/MAGI-2",
-  "FermionResearch/Neutrino-2",
   "neuphonic/neutts-mini-1",
-  "meta-models/Muse-Glimmer-1.5-30B"
+  "FermionResearch/Neutrino-2",
+  "unsloth/Qwen4-35B-A3B-GGUF"
  ],
  "items": [
   {
    "no": 1,
-   "score": 3,
-   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-   "title_id": "Frontier Radar #6: Berpikir di era reproduksi teknologi",
-   "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "score": 7,
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -34,10 +33,9 @@
   },
   {
    "no": 2,
-   "score": 3,
-   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-   "title_id": "Mengubah satu kata membuat keputusan detektor AI Pangram berubah dari 100 persen AI menjadi sepenuhnya buatan manusia",
-   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "score": 6,
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -45,54 +43,49 @@
   },
   {
    "no": 3,
-   "score": 3,
-   "title": "2026’s biggest power play",
-   "title_id": "Permainan kekuasaan terbesar tahun 2026",
-   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-   "source": "The Verge",
-   "outlets": [
-    "The Verge"
-   ]
-  },
-  {
-   "no": 4,
-   "score": 2,
-   "title": "AI is coming up with math that even experts find strange",
-   "title_id": "AI menghasilkan perhitungan matematika yang bahkan dianggap aneh oleh para ahli",
-   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 5,
-   "score": 2,
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "title_id": "Pemakaman AI: daftar proyek dan startup yang gagal",
-   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "source": "TechCrunch",
-   "outlets": [
-    "TechCrunch"
-   ]
-  },
-  {
-   "no": 6,
-   "score": 2,
-   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-   "title_id": "Para kritikus mengatakan bahwa Claude membuat soal biologi menjadi lebih rumit dari yang seharusnya",
-   "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "score": 5,
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
    ]
   },
   {
+   "no": 4,
+   "score": 3,
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 5,
+   "score": 2,
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 6,
+   "score": 2,
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch",
+   "outlets": [
+    "TechCrunch"
+   ]
+  },
+  {
    "no": 7,
    "score": 2,
-   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
-   "title_id": "Anthropic menangkis serangan peretas saat CEO Dario Amodei berjanji menjadikan keamanan sebagai \"prioritas utama\"",
-   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
@@ -101,100 +94,112 @@
   {
    "no": 8,
    "score": 2,
-   "title": "Washington's latest encryption warning names the algorithms companies should replace first",
-   "title_id": "Peringatan enkripsi terbaru Washington menyebutkan algoritma yang harus diganti terlebih dahulu oleh perusahaan",
-   "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge",
+   "outlets": [
+    "The Verge"
+   ]
+  },
+  {
+   "no": 9,
+   "score": 2,
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "source": "Ars Technica",
+   "outlets": [
+    "Ars Technica"
+   ]
+  },
+  {
+   "no": 10,
+   "score": 2,
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
    "source": "The Decoder",
    "outlets": [
     "The Decoder"
    ]
   },
   {
-   "no": 9,
-   "score": 10,
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "title_id": "ChatGPT Desktop mengunggah kode lokal dengan pelatihan dan analitik dinonaktifkan",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-   "hn_url": "https://news.ycombinator.com/item?id=51133672",
-   "source": "Hacker News",
-   "points": 1374,
-   "comments": 481
-  },
-  {
-   "no": 10,
-   "score": 10,
-   "title": "Claude Sift Beacon Evidence",
-   "title_id": "Bukti Beacon Claude Sift",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "hn_url": "https://news.ycombinator.com/item?id=51130170",
-   "source": "Hacker News",
-   "points": 1350,
-   "comments": 2
-  },
-  {
    "no": 11,
-   "score": 10,
-   "title": "Grok 5",
-   "url": "https://spacexsi.com/news/grok-5",
-   "hn_url": "https://news.ycombinator.com/item?id=51138528",
+   "score": 9,
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "hn_url": "https://news.ycombinator.com/item?id=51147543",
    "source": "Hacker News",
-   "points": 894,
-   "comments": 636
+   "points": 428,
+   "comments": 381
   },
   {
    "no": 12,
-   "score": 10,
-   "title": "Claude Sift Beacon Evidence",
-   "title_id": "Bukti Beacon Claude Sift",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "hn_url": "https://news.ycombinator.com/item?id=51134890",
+   "score": 9,
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "hn_url": "https://news.ycombinator.com/item?id=51145835",
    "source": "Hacker News",
-   "points": 813,
-   "comments": 601
+   "points": 414,
+   "comments": 271
   },
   {
    "no": 13,
-   "score": 10,
-   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-   "title_id": "'Akademi' Sri Lanka melatih ratusan orang untuk membanjiri Inggris dengan ujaran kebencian yang dihasilkan AI",
-   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-   "hn_url": "https://news.ycombinator.com/item?id=51130327",
+   "score": 9,
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "hn_url": "https://news.ycombinator.com/item?id=51146328",
    "source": "Hacker News",
-   "points": 507,
-   "comments": 514
+   "points": 391,
+   "comments": 825
   },
   {
    "no": 14,
-   "score": 8,
-   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-   "title_id": "Opus 5.6 menolak untuk terlibat dalam lelucon tentang Anthropic atau Dario",
-   "url": "https://twitter.com/thdxr/status/2138493207973376212",
-   "hn_url": "https://news.ycombinator.com/item?id=51138850",
+   "score": 7,
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "hn_url": "https://news.ycombinator.com/item?id=51147905",
    "source": "Hacker News",
-   "points": 382,
-   "comments": 151
+   "points": 278,
+   "comments": 173
   },
   {
    "no": 15,
-   "score": 8,
-   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-   "title_id": "Setiap anggota DPR baru dari Partai Demokrat menerima dana kampanye dari orang-orang di Anthropic",
-   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-   "hn_url": "https://news.ycombinator.com/item?id=51137223",
+   "score": 7,
+   "title": "SpaceX takes ownership of all inputs to Grok",
+   "url": "https://twitter.com/Senerman/status/2138786177440219534",
+   "hn_url": "https://news.ycombinator.com/item?id=51149357",
    "source": "Hacker News",
-   "points": 316,
-   "comments": 176
+   "points": 265,
+   "comments": 83
   },
   {
    "no": 16,
-   "score": 8,
-   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-   "title_id": "OpenAI Kehilangan Lebih Banyak Uang dalam 3 Bulan Dibandingkan Anthropic Sepanjang Sejarahnya",
-   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-   "hn_url": "https://news.ycombinator.com/item?id=51133791",
+   "score": 7,
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "hn_url": "https://news.ycombinator.com/item?id=51148557",
    "source": "Hacker News",
-   "points": 257,
-   "comments": 264
+   "points": 251,
+   "comments": 88
+  },
+  {
+   "no": 17,
+   "score": 6,
+   "title": "AI isn't out of control. Its CEOs are",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "hn_url": "https://news.ycombinator.com/item?id=51141318",
+   "source": "Hacker News",
+   "points": 193,
+   "comments": 49
+  },
+  {
+   "no": 18,
+   "score": 6,
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "hn_url": "https://news.ycombinator.com/item?id=51147014",
+   "source": "Hacker News",
+   "points": 189,
+   "comments": 199
   }
  ]
 }
